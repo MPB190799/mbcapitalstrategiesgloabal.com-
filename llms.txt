@@ -56,6 +56,8 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 ### Glossary (key terms)
 - [TCE Rate](https://mbcapitalstrategiesglobal.com/glossary/tce-rate.html) — Time-Charter Equivalent, core shipping metric
 - [VLCC](https://mbcapitalstrategiesglobal.com/glossary/vlcc.html) — Very Large Crude Carrier explained
+- [Shipping Rates (TCE)](https://mbcapitalstrategiesglobal.com/glossary/shipping-rates.html) — VLCC & Suezmax TCE rates, the number that sets tanker dividends
+- [Freight Rates](https://mbcapitalstrategiesglobal.com/glossary/freight-rates.html) — voyage vs time charter, Worldscale points, rate drivers 2026
 - [Scrubber (EGCS)](https://mbcapitalstrategiesglobal.com/glossary/scrubber.html) — IMO 2020 compliance & fuel spread
 - [NAV (Net Asset Value)](https://mbcapitalstrategiesglobal.com/glossary/net-asset-value.html) — Shipping & mining valuation
 - [Dividend Growth Investing](https://mbcapitalstrategiesglobal.com/glossary/dividend-growth.html) — YOC compounding with hard assets
