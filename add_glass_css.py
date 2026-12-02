@@ -86,6 +86,10 @@ def process(path, rel):
     html = re.sub(r'\n?<link[^>]+/assets/css/glow\.css[^>]*>', '', html)
     html = re.sub(r'\n?<script[^>]+/assets/js/glow\.js[^>]*></script>', '', html)
 
+    # Helle Inline-Boxen (#f8f9fa/#fff3cd) passen nicht ins dunkle Theme (heller Text auf Hell)
+    html = re.sub(r'background:\s*#f8f9fa;', 'background:rgba(212,175,55,0.06);border-radius:10px;', html, flags=re.I)
+    html = re.sub(r'background:\s*#fff3cd;', 'background:rgba(212,175,55,0.08);', html, flags=re.I)
+
     # Glass-CSS einbinden / Version aktualisieren
     if LINK_RE.search(html):
         html = LINK_RE.sub(LINK, html)
