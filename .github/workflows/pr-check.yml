@@ -45,3 +45,10 @@ jobs:
       - name: Validieren
         if: steps.changed.outputs.files != ''
         run: python3 .github/scripts/validate-changed.py ${{ steps.changed.outputs.files }}
+
+      # R23 (02.12.2026): Quartalsdetail (EPS, Q-Umsatz, Konsens mit Zahl) nur fuer Paid-Abonnenten, oeffentlich erst
+      # nach der Sperrfrist oder mit noindex. Der lokale pre-push-Riegel greift bei PR-Merges nicht - am 02.12. gingen
+      # so 4 Seiten mit Quartalsdetail live (#90, #99, #100). Kopie des Waechters: scripts/r23-guard-verteilen.sh.
+      - name: R23 - kein Quartalsdetail vor Ablauf der Sperrfrist
+        if: steps.changed.outputs.files != ''
+        run: python3 .github/scripts/r23-guard.py --files ${{ steps.changed.outputs.files }}
