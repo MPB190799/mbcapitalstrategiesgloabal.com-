@@ -409,6 +409,9 @@ html body nav.nav, html body header.nav { padding-top: 0; padding-bottom: 0; min
    clip statt hidden: position:sticky der Navigation funktioniert weiter. */
 html { overflow-x: clip; }
 html body { overflow-x: clip; }
+/* "My Position"-Kasten: style.css/blog/styles.css definieren .my-position als kleine
+   Inline-Badge (inline-flex) → die Absätze des großen Kastens zerfielen in Spalten. */
+html body section.my-position { display: block; }
 @media (max-width: 699px) {
   /* Alle Tabellen auf dem Handy horizontal scrollbar statt seitensprengend */
   html body table:not(.no-scroll) {
