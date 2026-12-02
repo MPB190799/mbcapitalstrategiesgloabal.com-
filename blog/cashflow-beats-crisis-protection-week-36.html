@@ -177,8 +177,8 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
   <style>ins.adsbygoogle:empty{min-height:250px;display:block}@media(max-width:480px){ins.adsbygoogle:empty{min-height:280px}}</style>
 <!-- AdSense loader disabled 2026-07-11 web-design-agent: EN AdSense not yet approved; unconditional loader was still triggering Google Funding Choices CMP full-page consent modal (wrong-language on many browsers) for ZERO ad revenue -- GA4 confirms 100% bounce/0s engagement on affected pages. Re-enable together with ins units once EN AdSense approval is granted. ORIGINAL: -->
 
-<link rel="stylesheet" href="/assets/css/glow.css?v=1" data-mbg>
 <style>.mbcs-cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#0f1219;border-top:1px solid rgba(212,175,55,.35);padding:14px 18px;display:none;box-shadow:0 -4px 18px rgba(0,0,0,.4)}.mbcs-cookie-banner.show{display:block}.mbcs-cookie-inner{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between}.mbcs-cookie-text{color:#d0d3e2;font-size:.82rem;line-height:1.5;margin:0;flex:1;min-width:220px}.mbcs-cookie-text a{color:#D4AF37;text-decoration:underline}.mbcs-cookie-buttons{display:flex;gap:10px;flex-shrink:0}.mbcs-cookie-btn{padding:8px 18px;border-radius:6px;font-size:.82rem;font-weight:700;cursor:pointer;border:1px solid transparent}.mbcs-cookie-btn-accept{background:#D4AF37;color:#0a0e14;border-color:#D4AF37}.mbcs-cookie-btn-reject{background:transparent;color:#d0d3e2;border-color:#3a3f4d}.mbcs-cookie-inner{flex-direction:column;align-items:stretch}.mbcs-cookie-buttons{justify-content:flex-end}</style>
+<link rel="stylesheet" href="/css/glass-global.css?v=1">
 </head>
 
 <body>
@@ -187,29 +187,53 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
 <!-- AdSense push disabled
 -->
 
-<header class="nav">
-  <div class="nav-inner">
-    <a href="/" class="nav-brand">
-      <picture><source srcset="/Logo.webp" type="image/webp"><img src="/Logo.webp" alt="MB Capital Strategies Global" width="40" height="40" fetchpriority="high"></picture>
-      <span>MB Capital Strategies</span>
-    </a>
-    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="/">Home</a>
-      <a href="/blog/">Blog</a>
-      <a href="../pages/toolbox.html">Toolbox</a>
+<nav class="navbar mbg-sticky" id="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <picture><source srcset="/Logo.webp" type="image/webp"><img src="/Logo.webp" alt="MB Capital Strategies" class="nav-logo-img" width="auto" height="40" style="height:40px;margin-right:10px;" fetchpriority="high"></picture>
+                <span class="logo-mb">MB</span>
+                <span class="logo-text">Capital Strategies<span class="logo-global">Global</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Portfolio Strategy</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/portfolio.html">My Portfolio</a></li>
+                        <li><a href="/pages/strategy.html">80/20 Strategy</a></li>
+                        <li><a href="/pages/dividend-strategy.html">Dividend Strategy</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="/pages/hard-asset-guide.html" class="nav-link">Hard Asset Guide</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Sectors</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/shipping.html">Shipping</a></li>
+                        <li><a href="/pages/pipelines.html">Pipelines &amp; Midstream</a></li>
+                        <li><a href="/pages/mining.html">Mining</a></li>
+                        <li><a href="/pages/energy.html">Energy &amp; Upstream</a></li>
+                        <li><a href="/pages/upstream.html">Upstream Producers</a></li>
+                        <li><a href="/pages/high-yield.html">High-Yield &amp; BDCs</a></li>
+                        <li><a href="/pages/supercycles.html">Commodity Supercycles</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Best-of 2026</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/best-lng.html">Best LNG Stocks</a></li>
+                        <li><a href="/pages/best-tanker.html">Best Tanker Stocks</a></li>
+                        <li><a href="/pages/best-high-yield.html">Top High-Yield</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="/pages/calculators.html" class="nav-link">Calculators</a></li>
+                <li class="nav-item"><a href="/pages/podcast.html" class="nav-link">Podcast</a></li>
+                <li class="nav-item"><a href="/pages/glossary.html" class="nav-link">Glossary</a></li>
+                <li class="nav-item"><a href="/pages/blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="/pages/advertise.html" class="nav-link">Advertise</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span class="hamburger"></span></button>
+        </div>
     </nav>
-  </div>
-  <nav class="nav-mobile" id="navMobile" aria-label="Mobile Navigation">
-    <a href="/">Home</a>
-    <div class="mob-label">Topics</div>
-    <div class="mob-label">Content</div>
-    <a href="/blog/">📰 Blog</a>
-    <a href="../pages/toolbox.html">🧰 Toolbox</a>
-  </nav>
-</header>
 
 <nav class="breadcrumbs">
   <a href="/">Home</a> ›
@@ -344,6 +368,15 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
   </div>
 </div>
 <p class="footer-bmc" style="margin:14px 0 0;font-size:.85em;opacity:.85;text-align:center">☕ If these breakdowns help you, you can support them here: <a href="https://buymeacoffee.com/mbcapitalstrategies" target="_blank" rel="noopener" style="color:var(--gold,#D4AF37)">buymeacoffee.com/mbcapitalstrategies</a></p>
-<script src="/assets/js/glow.js?v=1" defer data-mbg></script>
+<script src="/js/mbg-nav.js" defer></script>
+<footer class="mbg-footer">
+  <div class="mbg-footer-inner">
+    <div><strong>MB Capital Strategies <span>Global</span></strong>
+      <p>Independent research on cash flow from shipping, mining, energy and pipelines. Not investment advice.</p></div>
+    <nav aria-label="Explore"><a href="/pages/blog.html">Research</a><a href="/pages/portfolio.html">Portfolio</a><a href="/pages/calculators.html">Calculators</a><a href="/pages/glossary.html">Glossary</a><a href="/pages/about.html">About</a></nav>
+    <nav aria-label="Legal"><a href="/pages/imprint.html">Imprint</a><a href="/pages/privacy.html">Privacy</a><a href="/pages/disclaimer.html">Disclaimer</a><a href="/pages/affiliate-disclosure.html">Affiliate disclosure</a></nav>
+  </div>
+  <div class="mbg-footer-bottom">&copy; 2026 MB Capital Strategies &middot; Marco Bozem &middot; Not investment advice. All information without guarantee.</div>
+</footer>
 </body>
 </html>

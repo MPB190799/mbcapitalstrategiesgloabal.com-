@@ -31,7 +31,7 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
 @media(max-width:768px){.nav-links{display:none}.nav-hamburger{display:flex}h1{font-size:1.6rem}}
 </style>
 <link rel="stylesheet" href="../css/style.min.css">
-  var mbcsEnExistingConsent = (function(){ try { return localStorage.getItem('cookie_consent'); } catch(e) { return null; } })();
+  <script>var mbcsEnExistingConsent = (function(){ try { return localStorage.getItem('cookie_consent'); } catch(e) { return null; } })();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FSW7J7QYL8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('consent','default',{'ad_storage':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'ad_user_data':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'ad_personalization':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'analytics_storage':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'functionality_storage':'granted','security_storage':'granted','wait_for_update':500});gtag('config','G-FSW7J7QYL8');</script>
 <meta property="og:title" content="NEM Stock 2026: 4% Dividend + Record FCF at $3,200 Gold"><meta property="og:description" content="Newmont 2026: 4% dividend yield at $3,200+ gold, record free cashflow after Newcrest integration. AISC $1,440-1,500/oz target. Is NEM still a buy at current valuations — or already priced in? My verdict."><meta property="og:url" content="https://mbcapitalstrategiesglobal.com/blog/newmont-mining-series-12.html"><meta property="og:image" content="https://mbcapitalstrategiesglobal.com/assets/og-mining.jpg"><meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
@@ -155,10 +155,56 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
   <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
 <!-- AdSense loader disabled 2026-07-11 web-design-agent: EN AdSense not yet approved; unconditional loader was still triggering Google Funding Choices CMP full-page consent modal (wrong-language on many browsers) for ZERO ad revenue -- GA4 confirms 100% bounce/0s engagement on affected pages (e.g. fomc-june-2026-hard-assets-interest-rates.html, 6 sessions). Re-enable together with ins units once EN AdSense approval is granted. ORIGINAL: -->
-<link rel="stylesheet" href="/assets/css/glow.css?v=1" data-mbg>
+<link rel="stylesheet" href="/css/glass-global.css?v=1">
 </head>
 <body>
-<nav class="navbar" id="navbar"><div class="nav-container"><a href="../index.html" class="nav-logo"><img src="../Logo.webp" onerror="this.src='../Logo.webp'" alt="MB Capital Strategies" class="nav-logo-img" width="auto" height="40" style="height:40px;margin-right:10px;"><span class="logo-mb">MB</span><span class="logo-text">Capital Strategies<span class="logo-global">Global</span></span></a><ul class="nav-menu" id="navMenu"><li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li><li class="nav-item"><a href="../pages/hard-asset-guide.html" class="nav-link">Hard Asset Guide</a></li><li class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle">Sectors</a><ul class="dropdown-menu"><li><a href="../pages/shipping.html">Shipping</a></li><li><a href="../pages/pipelines.html">Pipelines</a></li><li><a href="../pages/mining.html">Mining</a></li><li><a href="../pages/energy.html">Energy</a></li></ul></li><li class="nav-item"><a href="../pages/calculators.html" class="nav-link">Calculators</a></li><li class="nav-item"><a href="../pages/blog.html" class="nav-link active">Blog</a></li><li class="nav-item"><a href="../pages/advertise.html" class="nav-link">Advertise</a></li></ul><button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span class="hamburger"></span></button></div></nav>
+<nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <picture><source srcset="/Logo.webp" type="image/webp"><img src="/Logo.webp" alt="MB Capital Strategies" class="nav-logo-img" width="auto" height="40" style="height:40px;margin-right:10px;" fetchpriority="high"></picture>
+                <span class="logo-mb">MB</span>
+                <span class="logo-text">Capital Strategies<span class="logo-global">Global</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Portfolio Strategy</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/portfolio.html">My Portfolio</a></li>
+                        <li><a href="/pages/strategy.html">80/20 Strategy</a></li>
+                        <li><a href="/pages/dividend-strategy.html">Dividend Strategy</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="/pages/hard-asset-guide.html" class="nav-link">Hard Asset Guide</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Sectors</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/shipping.html">Shipping</a></li>
+                        <li><a href="/pages/pipelines.html">Pipelines &amp; Midstream</a></li>
+                        <li><a href="/pages/mining.html">Mining</a></li>
+                        <li><a href="/pages/energy.html">Energy &amp; Upstream</a></li>
+                        <li><a href="/pages/upstream.html">Upstream Producers</a></li>
+                        <li><a href="/pages/high-yield.html">High-Yield &amp; BDCs</a></li>
+                        <li><a href="/pages/supercycles.html">Commodity Supercycles</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Best-of 2026</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/best-lng.html">Best LNG Stocks</a></li>
+                        <li><a href="/pages/best-tanker.html">Best Tanker Stocks</a></li>
+                        <li><a href="/pages/best-high-yield.html">Top High-Yield</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="/pages/calculators.html" class="nav-link">Calculators</a></li>
+                <li class="nav-item"><a href="/pages/podcast.html" class="nav-link">Podcast</a></li>
+                <li class="nav-item"><a href="/pages/glossary.html" class="nav-link">Glossary</a></li>
+                <li class="nav-item"><a href="/pages/blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="/pages/advertise.html" class="nav-link">Advertise</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span class="hamburger"></span></button>
+        </div>
+    </nav>
 <section class="page-hero"><div class="container"><span class="hero-tag">Mining Analysis</span><h1>Newmont: 4% Dividend &amp; Record Cashflow | Mining #12</h1>
 <p class="post-meta" style="color:#9aa6c0;font-size:0.875rem;margin:0 0 20px;"><time datetime="2026-02-10">Published: February 10, 2026</time> &middot; By <a href="/pages/about.html" style="color:#D4AF37;text-decoration:none;">Marco Bozem</a> &middot; <em>Not financial advice.</em></p><p style="margin:6px 0;"><a href="/glossary/cost-of-capital.html" style="color:#D4AF37;">Cost of Capital Explained →</a></p><p style="margin:6px 0;"><a href="/pages/best-tanker.html" style="color:#D4AF37;">Best Tanker Stocks →</a></p>
 
@@ -356,5 +402,4 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
 })();
 </script>
 
-<script src="/assets/js/glow.js?v=1" defer data-mbg></script>
 </body></html>

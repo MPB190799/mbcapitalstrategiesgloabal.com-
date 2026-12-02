@@ -21,6 +21,9 @@ step "Firmennamen korrigieren"  python3 "$D/fix-names.py"
 # Design-Einbindung (apply-glow.py) bewusst NICHT automatisch: das Design wird
 # seitenweit über das Glass-Designsystem gesteuert (Entscheidung 02.12.2026).
 step "Quellen-Box ergänzen"     python3 "$D/add-sources.py"
+# Design system, canonical navbar, imprint footer, consent fix for new pages
+step "Apply design system"   python3 add_glass_css.py
+step "Unify navigation"      python3 unify_nav.py
 if [ -f blog/archiv.html ] && [ -f "$D/build-archiv.py" ]; then
   step "Blog-Archiv aktualisieren" python3 "$D/build-archiv.py"
 fi

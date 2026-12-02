@@ -104,21 +104,56 @@
 <link rel="preload" as="font" type="font/woff2" href="/fonts/gf-QGYvz_MVcBeNP4NJtEtq.woff2" crossorigin>
 <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
-<link rel="stylesheet" href="/assets/css/glow.css?v=1" data-mbg>
+<link rel="stylesheet" href="/css/glass-global.css?v=1">
 </head>
 <body>
-  <nav class="navbar">
-    <div class="nav-inner">
-      <a href="/" class="nav-logo">MB Capital Strategies Global</a>
-      <ul class="nav-links">
-        <li><a href="/blog/" rel="prev">KW35 &larr;</a></li>
-        <li><a href="/blog/">Blog</a></li>
-        <li><a href="/pages/shipping.html">Shipping</a></li>
-        <li><a href="/pages/dividend-strategy.html">Dividends</a></li>
-        <li><a href="/pages/about.html">About Marco</a></li>
-      </ul>
-    </div>
-  </nav>
+  <nav class="navbar mbg-sticky" id="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <picture><source srcset="/Logo.webp" type="image/webp"><img src="/Logo.webp" alt="MB Capital Strategies" class="nav-logo-img" width="auto" height="40" style="height:40px;margin-right:10px;" fetchpriority="high"></picture>
+                <span class="logo-mb">MB</span>
+                <span class="logo-text">Capital Strategies<span class="logo-global">Global</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Portfolio Strategy</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/portfolio.html">My Portfolio</a></li>
+                        <li><a href="/pages/strategy.html">80/20 Strategy</a></li>
+                        <li><a href="/pages/dividend-strategy.html">Dividend Strategy</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="/pages/hard-asset-guide.html" class="nav-link">Hard Asset Guide</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Sectors</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/shipping.html">Shipping</a></li>
+                        <li><a href="/pages/pipelines.html">Pipelines &amp; Midstream</a></li>
+                        <li><a href="/pages/mining.html">Mining</a></li>
+                        <li><a href="/pages/energy.html">Energy &amp; Upstream</a></li>
+                        <li><a href="/pages/upstream.html">Upstream Producers</a></li>
+                        <li><a href="/pages/high-yield.html">High-Yield &amp; BDCs</a></li>
+                        <li><a href="/pages/supercycles.html">Commodity Supercycles</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Best-of 2026</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/best-lng.html">Best LNG Stocks</a></li>
+                        <li><a href="/pages/best-tanker.html">Best Tanker Stocks</a></li>
+                        <li><a href="/pages/best-high-yield.html">Top High-Yield</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="/pages/calculators.html" class="nav-link">Calculators</a></li>
+                <li class="nav-item"><a href="/pages/podcast.html" class="nav-link">Podcast</a></li>
+                <li class="nav-item"><a href="/pages/glossary.html" class="nav-link">Glossary</a></li>
+                <li class="nav-item"><a href="/pages/blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="/pages/advertise.html" class="nav-link">Advertise</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span class="hamburger"></span></button>
+        </div>
+    </nav>
 
   <main class="blog-main" data-no-google-auto-placements="true">
     <article class="blog-article">
@@ -220,7 +255,7 @@
 
     
 <p><a href="/pages/dividend-stocks.html">top dividend stocks with hard assets</a> — full portfolio picks.</p>
-                <div style="margin-top:30px;padding:20px;background:#f8f9fa;border-left:4px solid #d4af37;">
+                <div style="margin-top:30px;padding:20px;background:rgba(212,175,55,0.06);border-radius:10px;border-left:4px solid #d4af37;">
                     <strong>Related:</strong> More on this topic → 
                     <a href="/pages/tanker-stocks.html" style="color:#d4af37;font-weight:bold">Tanker Stocks</a>
                 </div>
@@ -244,6 +279,15 @@
     <p class="footer-bmc" style="margin:14px 0 0;font-size:.85em;opacity:.85;text-align:center">☕ If these breakdowns help you, you can support them here: <a href="https://buymeacoffee.com/mbcapitalstrategies" target="_blank" rel="noopener" style="color:var(--gold,#D4AF37)">buymeacoffee.com/mbcapitalstrategies</a></p>
 </footer>
 
-<script src="/assets/js/glow.js?v=1" defer data-mbg></script>
+<script src="/js/mbg-nav.js" defer></script>
+<footer class="mbg-footer">
+  <div class="mbg-footer-inner">
+    <div><strong>MB Capital Strategies <span>Global</span></strong>
+      <p>Independent research on cash flow from shipping, mining, energy and pipelines. Not investment advice.</p></div>
+    <nav aria-label="Explore"><a href="/pages/blog.html">Research</a><a href="/pages/portfolio.html">Portfolio</a><a href="/pages/calculators.html">Calculators</a><a href="/pages/glossary.html">Glossary</a><a href="/pages/about.html">About</a></nav>
+    <nav aria-label="Legal"><a href="/pages/imprint.html">Imprint</a><a href="/pages/privacy.html">Privacy</a><a href="/pages/disclaimer.html">Disclaimer</a><a href="/pages/affiliate-disclosure.html">Affiliate disclosure</a></nav>
+  </div>
+  <div class="mbg-footer-bottom">&copy; 2026 MB Capital Strategies &middot; Marco Bozem &middot; Not investment advice. All information without guarantee.</div>
+</footer>
 </body>
 </html>
