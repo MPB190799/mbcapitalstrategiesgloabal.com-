@@ -668,3 +668,29 @@ body > .cta-box a, .cta-box > a {
   transition: border-color .2s, color .2s, background .2s;
 }
 body > .cta-box a:hover, .cta-box > a:hover { color: var(--mbg-gold-bright) !important; border-color: var(--mbg-gold); background: rgba(212, 175, 55, .06); }
+
+/* Quellen-Box (/.claude/scripts/add-sources.py) */
+.mb-sources {
+  margin: 40px 0 24px;
+  padding: clamp(18px, 3vw, 26px);
+  border: 1px solid var(--mbg-border);
+  border-left: 3px solid var(--mbg-gold);
+  border-radius: 14px;
+  background: var(--mbg-surface);
+}
+html body .mb-sources h2 {
+  font-family: var(--mbg-mono) !important;
+  font-size: .74rem !important;
+  font-weight: 500 !important;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--mbg-gold) !important;
+  margin: 0 0 8px !important;
+}
+.mb-sources h2::before { display: none !important; }
+.mb-sources p { margin: 0 0 12px; font-size: .92rem !important; color: var(--mbg-muted) !important; }
+.mb-sources ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.mb-sources li { font-size: .95rem !important; line-height: 1.5 !important; }
+.mb-sources li::before { content: "↗"; color: var(--mbg-gold); margin-right: 8px; font-size: .85em; }
+.mb-sources a { color: var(--mbg-body) !important; text-decoration: underline; text-decoration-color: rgba(212, 175, 55, .35); text-underline-offset: 3px; }
+.mb-sources a:hover { color: var(--mbg-gold-bright) !important; }
