@@ -44,6 +44,15 @@ def fix_bare_consent(html):
             last = m.end()
     out.append(html[last:])
     return ''.join(out)
+FOOTER_HTML = """<footer class="mbg-footer">
+  <div class="mbg-footer-inner">
+    <div><strong>MB Capital Strategies <span>Global</span></strong>
+      <p>Independent research on cash flow from shipping, mining, energy and pipelines. Not investment advice.</p></div>
+    <nav aria-label="Explore"><a href="/pages/blog.html">Research</a><a href="/pages/portfolio.html">Portfolio</a><a href="/pages/calculators.html">Calculators</a><a href="/pages/glossary.html">Glossary</a><a href="/pages/about.html">About</a></nav>
+    <nav aria-label="Legal"><a href="/pages/imprint.html">Imprint</a><a href="/pages/privacy.html">Privacy</a><a href="/pages/disclaimer.html">Disclaimer</a><a href="/pages/affiliate-disclosure.html">Affiliate disclosure</a></nav>
+  </div>
+  <div class="mbg-footer-bottom">&copy; 2026 MB Capital Strategies &middot; Marco Bozem &middot; Not investment advice. All information without guarantee.</div>
+</footer>"""
 SKIP_DIRS = {'.git', 'node_modules', '.claude', '.github'}
 
 
@@ -67,6 +76,11 @@ def process(path, rel):
     # Consent-Snippet reparieren
     html = fix_bare_consent(html)
     html = NAV_JS_RE.sub(lambda m: "(document.getElementById('%s')||{addEventListener:function(){}}).addEventListener(" % m.group(1), html)
+
+    # Imprint must be easy to reach on every page: add a standard footer where missing
+    if 'imprint' not in html.lower() and 'impressum' not in html.lower() and '</body>' in html:
+        idx = html.rfind('</body>')
+        html = html[:idx] + FOOTER_HTML + '\n' + html[idx:]
 
     # Glass-CSS einbinden / Version aktualisieren
     if LINK_RE.search(html):

@@ -20,6 +20,9 @@ No build step: pages are served as-is from the repo root.
   The script also fixes the consent snippet if `var mbcsEnExistingConsent = …` sits outside a `<script>` tag
   (it was rendered as visible text on ~110 pages).
 
+- Replaces the former "Glow" article layer (`glow.css`/`glow.js`, disabled 2026-12-02). Do **not** run `apply-glow.py`.
+- Pages without an imprint link get a standard footer (`.mbg-footer`) from `add_glass_css.py`.
+
 ## Navigation
 
 - One canonical navbar for every sub page: **`assets/nav-canonical.html`** (absolute URLs).

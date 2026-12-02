@@ -510,3 +510,15 @@ html body .navbar .nav-toggle.active .hamburger::after { top: 0; transform: rota
     background: rgba(6,10,20,0.95);
   }
 }
+
+/* ---------- 15. STANDARD-FOOTER (Seiten ohne eigenen Footer mit Imprint) ---------- */
+html body .mbg-footer { margin-top: 64px; padding: 40px 24px 24px; border-top: 1px solid var(--glass-border); background: linear-gradient(180deg, rgba(12,18,32,0.55), rgba(6,10,20,0.95)); font-size: 0.9rem; }
+html body .mbg-footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; }
+html body .mbg-footer strong { color: var(--text); font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; }
+html body .mbg-footer strong span { color: var(--gold); }
+html body .mbg-footer p { color: var(--text-muted); margin: 8px 0 0; }
+html body .mbg-footer nav { display: flex; flex-direction: column; gap: 4px; }
+html body .mbg-footer nav a { color: var(--text-soft); text-decoration: none; padding: 6px 0; min-height: 32px; }
+html body .mbg-footer nav a:hover { color: var(--gold-strong); }
+html body .mbg-footer-bottom { max-width: 1100px; margin: 28px auto 0; padding-top: 16px; border-top: 1px solid var(--glass-border); color: var(--text-dim); font-size: 0.8rem; }
+@media (max-width: 699px) { html body .mbg-footer-inner { grid-template-columns: 1fr 1fr; } html body .mbg-footer-inner > div { grid-column: 1 / -1; } }
