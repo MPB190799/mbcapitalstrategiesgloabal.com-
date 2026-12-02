@@ -28,6 +28,7 @@ section{padding:clamp(80px,10vw,160px) 0;position:relative}
 .hero{padding-top:64px}
 .hero-eyebrow-row{margin-bottom:16px}
 #hero-context-en{margin:6px auto 12px}
+}
 .hero-bars{position:absolute;inset:0;display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:repeat(5,1fr);gap:8px;padding:80px var(--pad);z-index:0;pointer-events:none;mask-image:radial-gradient(ellipse at 50% 50%,#000 10%,transparent 78%);-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 10%,transparent 78%)}
 .hbar{background:linear-gradient(135deg,var(--accent-deep),var(--accent),var(--accent-deep));border-radius:2px;height:100%;width:100%;opacity:0;animation:barIn 1.4s var(--t-med) both,float 6s ease-in-out infinite;transform-origin:center;filter:blur(.2px)}
 .hbar-d1{--o:.04}

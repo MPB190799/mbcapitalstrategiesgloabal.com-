@@ -165,6 +165,17 @@ gtag('config', 'G-FSW7J7QYL8');
 .tool-card:hover{border-color:var(--accent)!important;transform:translateY(-2px)}
 .tool-card h3{transition:color var(--t-fast)}
 .tool-card:hover h3{color:var(--accent)}
+/* Cookie banner (index.html loads no style.css) */
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:none;background:var(--surface,#14120e);border-top:1px solid var(--border-strong);padding:16px var(--pad,20px);box-shadow:0 -4px 24px rgba(0,0,0,.5);font-family:var(--sans)}
+.cookie-banner.show{display:block}
+.cookie-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.cookie-text{flex:1;min-width:240px;font-size:14px;line-height:1.6;color:var(--fg-muted)}
+.cookie-text a{color:var(--accent);text-decoration:underline}
+.cookie-buttons{display:flex;gap:10px;flex-shrink:0}
+.cookie-btn{min-height:44px;padding:10px 24px;font:600 14px var(--sans);border-radius:999px;cursor:pointer;border:1px solid var(--border-strong);background:transparent;color:var(--fg-muted)}
+.cookie-btn-accept{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.cookie-btn-reject:hover{color:var(--accent);border-color:var(--accent)}
+
 </style>
 
 <style>
@@ -273,8 +284,8 @@ html.promo-active .header{top:47px}
 </style>
 
 <!-- LCP-Fix 2026-10-02 web-design-agent: Non-critical CSS (below-fold sections) loaded async after first paint -->
-<link rel="preload" href="/css/home-below-fold.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/css/home-below-fold.css"></noscript>
+<link rel="preload" href="/css/home-below-fold.css?v=2" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/css/home-below-fold.css?v=2"></noscript>
 
 <!-- AdSense loader disabled 2026-07-11 web-design-agent: EN AdSense not yet approved; unconditional loader was still triggering Google Funding Choices CMP full-page consent modal (wrong-language on many browsers) for ZERO ad revenue -- GA4 confirms 100% bounce/0s engagement on affected pages (e.g. fomc-june-2026-hard-assets-interest-rates.html, 6 sessions). Re-enable together with ins units once EN AdSense approval is granted. ORIGINAL: -->
 <style>ins.adsbygoogle:empty{min-height:250px;display:block}@media(max-width:480px){ins.adsbygoogle:empty{min-height:280px}}</style>

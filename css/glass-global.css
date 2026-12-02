@@ -419,8 +419,6 @@ html body { overflow-x: clip; }
   }
 }
 
-r .nav-link { white-space: nowrap; }
-}
 
 /* ---------- 14. KANONISCHE NAVBAR (eigenständig, auch ohne style.css) ----------
    Seit Dez 2026 tragen alle Unterseiten dieselbe Navbar. Diese Regeln spiegeln

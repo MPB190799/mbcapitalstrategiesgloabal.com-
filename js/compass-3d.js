@@ -96,7 +96,7 @@
     const idle = window.requestIdleCallback || ((cb) => setTimeout(cb, 900));
     idle(() => {
       /* DE: assets/js/compass-3d.js -> ../vendor/ · EN: js/compass-3d.js -> ./vendor/ */
-      const rel = ['../vendor/three.module.min.js', './vendor/three.module.min.js'];
+      const rel = ['./vendor/three.module.min.js', '../vendor/three.module.min.js'];
       const load = (i) => import(new URL(rel[i], import.meta.url).href)
         .then((THREE) => { try { init(THREE); } catch (e) { /* stiller Fallback */ } })
         .catch(() => { if (i + 1 < rel.length) load(i + 1); });
