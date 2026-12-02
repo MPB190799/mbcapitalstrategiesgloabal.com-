@@ -82,6 +82,10 @@ def process(path, rel):
         idx = html.rfind('</body>')
         html = html[:idx] + FOOTER_HTML + '\n' + html[idx:]
 
+    # Verwaiste Tags der stillgelegten Glow-Schicht entfernen (Dateien existieren nicht mehr)
+    html = re.sub(r'\n?<link[^>]+/assets/css/glow\.css[^>]*>', '', html)
+    html = re.sub(r'\n?<script[^>]+/assets/js/glow\.js[^>]*></script>', '', html)
+
     # Glass-CSS einbinden / Version aktualisieren
     if LINK_RE.search(html):
         html = LINK_RE.sub(LINK, html)
