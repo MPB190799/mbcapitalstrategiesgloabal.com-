@@ -1,6 +1,6 @@
 # MB Capital Strategies — International Edition
 
-> Last updated: 2026-11-25 · Canonical domain: https://mbcapitalstrategiesglobal.com
+> Last updated: 2026-12-02 · Canonical domain: https://mbcapitalstrategiesglobal.com
 
 > English-language hard-asset dividend research from Marco Bozem's real portfolio. Sister site to https://mbcapitalstrategies.com (German original). Focus sectors: shipping, mining, upstream energy, midstream pipelines, BDCs, REITs.
 
@@ -52,6 +52,8 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [Panoro Energy — 18% FCF Yield](https://mbcapitalstrategiesglobal.com/blog/panoro-energy-analysis-2026.html)
 - [Baltic Dry Index Outlook 2026](https://mbcapitalstrategiesglobal.com/blog/baltic-dry-index-2026.html)
 - [Withholding Tax Canada vs Australia](https://mbcapitalstrategiesglobal.com/blog/withholding-tax-canada-australia.html)
+- [Tanker Dividend Safety 2026: Which Payouts Are Covered?](https://mbcapitalstrategiesglobal.com/blog/tanker-dividend-safety-2026.html) — payout coverage per operator, as of 30.11.2026
+- [Hard Asset Dividends vs Treasuries — September 2026 Spread](https://mbcapitalstrategiesglobal.com/blog/hard-asset-dividend-spread-vs-treasuries-september-2026.html) — spread table with dated sources
 
 ### Glossary (key terms)
 - [TCE Rate](https://mbcapitalstrategiesglobal.com/glossary/tce-rate.html) — Time-Charter Equivalent, core shipping metric
