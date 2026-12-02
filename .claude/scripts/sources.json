@@ -1,0 +1,658 @@
+{
+ "TRMD": {
+  "kind": "co",
+  "name": "TORM",
+  "rx": "\\bTORM\\b",
+  "url": "https://www.torm.com/"
+ },
+ "CMBT": {
+  "kind": "co",
+  "name": "CMB.Tech",
+  "rx": "CMB\\.?\\s?Tech",
+  "url": "https://cmb.tech/investors"
+ },
+ "LPG": {
+  "kind": "co",
+  "name": "Dorian LPG",
+  "rx": "Dorian LPG",
+  "url": "https://www.dorianlpg.com/investors"
+ },
+ "FRO": {
+  "kind": "co",
+  "name": "Frontline",
+  "rx": "\\bFrontline\\b",
+  "url": "https://www.frontlineplc.cy/investor-relations/"
+ },
+ "FLNG": {
+  "kind": "co",
+  "name": "FLEX LNG",
+  "rx": "(?i:FLEX LNG)",
+  "url": "https://www.flexlng.com/"
+ },
+ "BHP": {
+  "kind": "co",
+  "name": "BHP",
+  "rx": "\\bBHP\\b",
+  "url": "https://www.bhp.com/investors"
+ },
+ "INSW": {
+  "kind": "co",
+  "name": "International Seaways",
+  "rx": "International Seaways",
+  "url": "https://www.intlseas.com/investor-relations/"
+ },
+ "PBR": {
+  "kind": "co",
+  "name": "Petrobras",
+  "rx": "Petrobras",
+  "url": "https://www.investidorpetrobras.com.br/en/"
+ },
+ "DVN": {
+  "kind": "co",
+  "name": "Devon Energy",
+  "rx": "Devon(?: Energy)?\\b",
+  "url": "https://investors.devonenergy.com/"
+ },
+ "ARCC": {
+  "kind": "co",
+  "name": "Ares Capital",
+  "rx": "Ares Capital",
+  "url": "https://www.arescapitalcorp.com/"
+ },
+ "NEM": {
+  "kind": "co",
+  "name": "Newmont",
+  "rx": "\\bNewmont\\b",
+  "url": "https://www.newmont.com/investors/default.aspx"
+ },
+ "CVX": {
+  "kind": "co",
+  "name": "Chevron",
+  "rx": "\\bChevron\\b",
+  "url": "https://www.chevron.com/investors"
+ },
+ "TGA": {
+  "kind": "co",
+  "name": "Thungela Resources",
+  "rx": "Thungela",
+  "url": "https://www.thungela.com/investors"
+ },
+ "REPX": {
+  "kind": "co",
+  "name": "Riley Exploration Permian",
+  "rx": "Riley (?:Exploration|Permian)",
+  "url": "https://www.rileypermian.com/investors"
+ },
+ "TRP": {
+  "kind": "co",
+  "name": "TC Energy",
+  "rx": "TC Energy",
+  "url": "https://www.tcenergy.com/investors/"
+ },
+ "TTE": {
+  "kind": "co",
+  "name": "TotalEnergies",
+  "rx": "TotalEnergies",
+  "url": "https://totalenergies.com/investors"
+ },
+ "EQNR": {
+  "kind": "co",
+  "name": "Equinor",
+  "rx": "\\bEquinor\\b",
+  "url": "https://www.equinor.com/investors"
+ },
+ "COP": {
+  "kind": "co",
+  "name": "ConocoPhillips",
+  "rx": "ConocoPhillips",
+  "url": "https://www.conocophillips.com/investor-relations/"
+ },
+ "FPI": {
+  "kind": "co",
+  "name": "Farmland Partners",
+  "rx": "Farmland Partners",
+  "url": "https://ir.farmlandpartners.com/"
+ },
+ "OHI": {
+  "kind": "co",
+  "name": "Omega Healthcare Investors",
+  "rx": "Omega Healthcare",
+  "url": "https://www.omegahealthcare.com/investor-relations"
+ },
+ "OBDC": {
+  "kind": "co",
+  "name": "Blue Owl Capital Corp.",
+  "rx": "Blue Owl",
+  "url": "https://www.blueowlcapitalcorporation.com/"
+ },
+ "MAIN": {
+  "kind": "co",
+  "name": "Main Street Capital",
+  "rx": "Main Street Capital",
+  "url": "https://www.mainstcapital.com/investors"
+ },
+ "SBLK": {
+  "kind": "co",
+  "name": "Star Bulk Carriers",
+  "rx": "Star Bulk",
+  "url": "https://www.starbulk.com/"
+ },
+ "STNG": {
+  "kind": "co",
+  "name": "Scorpio Tankers",
+  "rx": "Scorpio Tankers",
+  "url": "https://www.scorpiotankers.com/investors/"
+ },
+ "ENB": {
+  "kind": "co",
+  "name": "Enbridge",
+  "rx": "\\bEnbridge\\b",
+  "url": "https://www.enbridge.com/investment-center"
+ },
+ "PFE": {
+  "kind": "co",
+  "name": "Pfizer",
+  "rx": "\\bPfizer\\b",
+  "url": "https://investors.pfizer.com/"
+ },
+ "HAUTO": {
+  "kind": "co",
+  "name": "Höegh Autoliners",
+  "rx": "H(?:ö|oe)egh Autoliners",
+  "url": "https://www.hoeghautoliners.com/"
+ },
+ "HTGC": {
+  "kind": "co",
+  "name": "Hercules Capital",
+  "rx": "Hercules Capital",
+  "url": "https://investor.htgc.com/"
+ },
+ "WPC": {
+  "kind": "co",
+  "name": "W. P. Carey",
+  "rx": "W\\. ?P\\. ?Carey",
+  "url": "https://ir.wpcarey.com/"
+ },
+ "BWLPG": {
+  "kind": "co",
+  "name": "BW LPG",
+  "rx": "BW LPG",
+  "url": "https://www.bwlpg.com/"
+ },
+ "HAFNI": {
+  "kind": "co",
+  "name": "Hafnia",
+  "rx": "\\bHafnia\\b",
+  "url": "https://investor.hafnia.com/"
+ },
+ "GNK": {
+  "kind": "co",
+  "name": "Genco Shipping & Trading",
+  "rx": "Genco",
+  "url": "https://investors.gencoshipping.com/"
+ },
+ "GOLD": {
+  "kind": "co",
+  "name": "Barrick",
+  "rx": "\\bBarrick\\b",
+  "url": "https://www.barrick.com/English/investors/default.aspx"
+ },
+ "AKRBP": {
+  "kind": "co",
+  "name": "Aker BP",
+  "rx": "Aker BP",
+  "url": "https://akerbp.com/en/investor-relations/"
+ },
+ "SHEL": {
+  "kind": "co",
+  "name": "Shell",
+  "rx": "\\bShell\\b",
+  "url": "https://www.shell.com/investors.html"
+ },
+ "ENOG": {
+  "kind": "co",
+  "name": "Energean",
+  "rx": "\\bEnergean\\b",
+  "url": "https://www.energean.com/"
+ },
+ "NGG": {
+  "kind": "co",
+  "name": "National Grid",
+  "rx": "National Grid",
+  "url": "https://www.nationalgrid.com/"
+ },
+ "IIPR": {
+  "kind": "co",
+  "name": "Innovative Industrial Properties",
+  "rx": "Innovative Industrial|\\bIIPR\\b",
+  "url": "https://investors.innovativeindustrialproperties.com/"
+ },
+ "HLAG": {
+  "kind": "co",
+  "name": "Hapag-Lloyd",
+  "rx": "Hapag-Lloyd",
+  "url": "https://www.hapag-lloyd.com/en/company/ir.html"
+ },
+ "BAYN": {
+  "kind": "co",
+  "name": "Bayer",
+  "rx": "\\bBayer\\b",
+  "url": "https://www.bayer.com/en/investors"
+ },
+ "PSEC": {
+  "kind": "co",
+  "name": "Prospect Capital",
+  "rx": "Prospect Capital",
+  "url": "https://www.prospectstreet.com/"
+ },
+ "RIO": {
+  "kind": "co",
+  "name": "Rio Tinto",
+  "rx": "Rio Tinto",
+  "url": "https://www.riotinto.com/en/invest"
+ },
+ "OXLC": {
+  "kind": "co",
+  "name": "Oxford Lane Capital",
+  "rx": "Oxford Lane",
+  "url": "https://www.oxfordlanecapital.com/"
+ },
+ "TNK": {
+  "kind": "co",
+  "name": "Teekay Tankers",
+  "rx": "Teekay Tankers",
+  "url": "https://www.teekaytankers.com/"
+ },
+ "DHT": {
+  "kind": "co",
+  "name": "DHT Holdings",
+  "rx": "\\bDHT\\b",
+  "url": "https://www.dhtankers.com/investor-relations/"
+ },
+ "GLNG": {
+  "kind": "co",
+  "name": "Golar LNG",
+  "rx": "Golar LNG",
+  "url": "https://www.golarlng.com/investors"
+ },
+ "ABR": {
+  "kind": "co",
+  "name": "Arbor Realty Trust",
+  "rx": "Arbor Realty",
+  "url": "https://arbor.com/"
+ },
+ "NNN": {
+  "kind": "co",
+  "name": "NNN REIT",
+  "rx": "NNN REIT|National Retail Properties",
+  "url": "https://www.nnnreit.com/"
+ },
+ "XOM": {
+  "kind": "co",
+  "name": "ExxonMobil",
+  "rx": "Exxon",
+  "url": "https://investor.exxonmobil.com/"
+ },
+ "ENI": {
+  "kind": "co",
+  "name": "Eni",
+  "rx": "\\bENI\\b|\\bEni\\b",
+  "url": "https://www.eni.com/en-IT/investors.html"
+ },
+ "MPW": {
+  "kind": "co",
+  "name": "Medical Properties Trust",
+  "rx": "Medical Properties|\\bMPW\\b",
+  "url": "https://ir.medicalpropertiestrust.com/"
+ },
+ "VAR": {
+  "kind": "co",
+  "name": "Vår Energi",
+  "rx": "V[åa]r Energi",
+  "url": "https://varenergi.no/en/"
+ },
+ "EC": {
+  "kind": "co",
+  "name": "Ecopetrol",
+  "rx": "Ecopetrol",
+  "url": "https://www.ecopetrol.com.co/wps/portal/Home/en/Investors"
+ },
+ "KMI": {
+  "kind": "co",
+  "name": "Kinder Morgan",
+  "rx": "Kinder Morgan",
+  "url": "https://ir.kindermorgan.com/"
+ },
+ "EFC": {
+  "kind": "co",
+  "name": "Ellington Financial",
+  "rx": "Ellington Financial",
+  "url": "https://www.ellingtonfinancial.com/"
+ },
+ "MBG": {
+  "kind": "co",
+  "name": "Mercedes-Benz Group",
+  "rx": "Mercedes-Benz",
+  "url": "https://group.mercedes-benz.com/investors/"
+ },
+ "BKR": {
+  "kind": "co",
+  "name": "Baker Hughes",
+  "rx": "Baker Hughes",
+  "url": "https://investors.bakerhughes.com/"
+ },
+ "ZIM": {
+  "kind": "co",
+  "name": "ZIM Integrated Shipping",
+  "rx": "\\bZIM\\b|\\bZim\\b",
+  "url": "https://investors.zim.com/"
+ },
+ "GLEN": {
+  "kind": "co",
+  "name": "Glencore",
+  "rx": "Glencore",
+  "url": "https://www.glencore.com/investors"
+ },
+ "VALE": {
+  "kind": "co",
+  "name": "Vale",
+  "rx": "\\bVale\\b",
+  "url": "https://vale.com/investors"
+ },
+ "WDS": {
+  "kind": "co",
+  "name": "Woodside Energy",
+  "rx": "Woodside",
+  "url": "https://www.woodside.com/investors"
+ },
+ "OKE": {
+  "kind": "co",
+  "name": "ONEOK",
+  "rx": "ONEOK",
+  "url": "https://ir.oneok.com/"
+ },
+ "PPL": {
+  "kind": "co",
+  "name": "Pembina Pipeline",
+  "rx": "Pembina",
+  "url": "https://www.pembina.com/investors/"
+ },
+ "KAP": {
+  "kind": "co",
+  "name": "Kazatomprom",
+  "rx": "Kazatomprom",
+  "url": "https://www.kazatomprom.kz/en"
+ },
+ "AU": {
+  "kind": "co",
+  "name": "AngloGold Ashanti",
+  "rx": "AngloGold",
+  "url": "https://www.anglogoldashanti.com/investors/"
+ },
+ "FRES": {
+  "kind": "co",
+  "name": "Fresnillo",
+  "rx": "Fresnillo",
+  "url": "https://www.fresnilloplc.com/investors/"
+ },
+ "WHC": {
+  "kind": "co",
+  "name": "Whitehaven Coal",
+  "rx": "Whitehaven",
+  "url": "https://whitehavencoal.com.au/investors/"
+ },
+ "YAL": {
+  "kind": "co",
+  "name": "Yancoal Australia",
+  "rx": "Yancoal",
+  "url": "https://www.yancoal.com.au/page/en/investors/"
+ },
+ "EXX": {
+  "kind": "co",
+  "name": "Exxaro Resources",
+  "rx": "Exxaro",
+  "url": "https://www.exxaro.com/investors/"
+ },
+ "CMB": {
+  "kind": "co",
+  "name": "Central Asia Metals",
+  "rx": "Central Asia Metals",
+  "url": "https://www.centralasiametals.com/investors/"
+ },
+ "APA": {
+  "kind": "co",
+  "name": "APA Corporation",
+  "rx": "APA Corp",
+  "url": "https://apacorp.com/"
+ },
+ "OMV": {
+  "kind": "co",
+  "name": "OMV",
+  "rx": "\\bOMV\\b",
+  "url": "https://www.omv.com/en/investors"
+ },
+ "REP": {
+  "kind": "co",
+  "name": "Repsol",
+  "rx": "Repsol",
+  "url": "https://www.repsol.com/en/shareholders-and-investors/index.cshtml"
+ },
+ "CJ": {
+  "kind": "co",
+  "name": "Cardinal Energy",
+  "rx": "Cardinal Energy",
+  "url": "https://www.cardinalenergy.ca/investors/"
+ },
+ "PEN": {
+  "kind": "co",
+  "name": "Panoro Energy",
+  "rx": "Panoro",
+  "url": "https://www.panoroenergy.com/investors/"
+ },
+ "FMG": {
+  "kind": "co",
+  "name": "Fortescue",
+  "rx": "Fortescue",
+  "url": "https://www.fortescue.com/en/investors"
+ },
+ "DNO": {
+  "kind": "co",
+  "name": "DNO",
+  "rx": "\\bDNO\\b",
+  "url": "https://www.dno.no/"
+ },
+ "EIA": {
+  "kind": "data",
+  "name": "U.S. Energy Information Administration (EIA)",
+  "rx": "\\bEIA\\b",
+  "url": "https://www.eia.gov/petroleum/",
+  "name_en": "U.S. Energy Information Administration (EIA)"
+ },
+ "IEA": {
+  "kind": "data",
+  "name": "Internationale Energieagentur (IEA)",
+  "rx": "\\bIEA\\b",
+  "url": "https://www.iea.org/reports/oil-market-report",
+  "name_en": "International Energy Agency (IEA)"
+ },
+ "OPEC": {
+  "kind": "data",
+  "name": "OPEC",
+  "rx": "\\bOPEC\\b",
+  "url": "https://www.opec.org/",
+  "name_en": "OPEC"
+ },
+ "FED": {
+  "kind": "data",
+  "name": "US-Notenbank (Federal Reserve, FOMC)",
+  "rx": "\\bFOMC\\b|Federal Reserve|\\bFed\\b(?!-?ex)",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "name_en": "U.S. Federal Reserve (FOMC)"
+ },
+ "EZB": {
+  "kind": "data",
+  "name": "Europäische Zentralbank (EZB)",
+  "rx": "\\bEZB\\b|\\bECB\\b",
+  "url": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.de.html",
+  "name_en": "European Central Bank (ECB)"
+ },
+ "BALTIC": {
+  "kind": "data",
+  "name": "Baltic Exchange (BDI/BDTI)",
+  "rx": "Baltic Exchange|\\bBDI\\b|\\bBDTI\\b|Baltic Dry",
+  "url": "https://www.balticexchange.com/",
+  "name_en": "Baltic Exchange (BDI/BDTI)"
+ },
+ "SEC": {
+  "kind": "data",
+  "name": "SEC EDGAR (US-Pflichtmitteilungen)",
+  "rx": "\\bSEC\\b|10-K|10-Q|20-F",
+  "url": "https://www.sec.gov/edgar/search/",
+  "name_en": "SEC EDGAR (U.S. filings)"
+ },
+ "BLS": {
+  "kind": "data",
+  "name": "U.S. Bureau of Labor Statistics (CPI, Arbeitsmarkt)",
+  "rx": "US-(?:Inflation|CPI|Arbeitsmarkt)|\\bNFP\\b|Non-Farm|US (?:inflation|CPI|jobs report)|nonfarm",
+  "url": "https://www.bls.gov/cpi/",
+  "name_en": "U.S. Bureau of Labor Statistics (CPI, jobs)"
+ },
+ "LME": {
+  "kind": "data",
+  "name": "London Metal Exchange (LME)",
+  "rx": "\\bLME\\b",
+  "url": "https://www.lme.com/",
+  "name_en": "London Metal Exchange (LME)"
+ },
+ "CNBC": {
+  "kind": "data",
+  "name": "CNBC",
+  "rx": "\\bCNBC\\b",
+  "url": "https://www.cnbc.com/",
+  "name_en": "CNBC"
+ },
+ "REUTERS": {
+  "kind": "data",
+  "name": "Reuters",
+  "rx": "\\bReuters\\b",
+  "url": "https://www.reuters.com/",
+  "name_en": "Reuters"
+ },
+ "BLOOMBERG": {
+  "kind": "data",
+  "name": "Bloomberg",
+  "rx": "\\bBloomberg\\b",
+  "url": "https://www.bloomberg.com/",
+  "name_en": "Bloomberg"
+ },
+ "GULFNEWS": {
+  "kind": "data",
+  "name": "Gulf News",
+  "rx": "Gulf News",
+  "url": "https://gulfnews.com/business",
+  "name_en": "Gulf News"
+ },
+ "OFAC": {
+  "kind": "data",
+  "name": "US-Finanzministerium – OFAC-Sanktionen",
+  "rx": "\\bOFAC\\b|\\bSDN\\b",
+  "url": "https://ofac.treasury.gov/recent-actions",
+  "name_en": "U.S. Treasury – OFAC sanctions"
+ },
+ "BAX": {
+  "kind": "co",
+  "name": "Baxter International",
+  "rx": "\\bBaxter\\b",
+  "url": "https://investor.baxter.com/"
+ },
+ "GRT": {
+  "kind": "co",
+  "name": "Growthpoint Properties",
+  "rx": "Growthpoint",
+  "url": "https://growthpoint.co.za/investor-relations"
+ },
+ "HZN": {
+  "kind": "co",
+  "name": "Horizon Oil",
+  "rx": "Horizon Oil",
+  "url": "https://horizonoil.com.au/"
+ },
+ "IPO": {
+  "kind": "co",
+  "name": "InPlay Oil",
+  "rx": "InPlay",
+  "url": "https://www.inplayoil.com/investors"
+ },
+ "KIO": {
+  "kind": "co",
+  "name": "Kumba Iron Ore",
+  "rx": "\\bKumba\\b",
+  "url": "https://www.angloamericankumba.com/investors"
+ },
+ "0823": {
+  "kind": "co",
+  "name": "Link REIT",
+  "rx": "Link REIT",
+  "url": "https://www.linkreit.com/en/investor-relations"
+ },
+ "NOVO": {
+  "kind": "co",
+  "name": "Novo Nordisk",
+  "rx": "Novo Nordisk",
+  "url": "https://www.novonordisk.com/investors.html"
+ },
+ "TAL": {
+  "kind": "co",
+  "name": "PetroTal",
+  "rx": "PetroTal",
+  "url": "https://www.petrotal-corp.com/"
+ },
+ "O": {
+  "kind": "co",
+  "name": "Realty Income",
+  "rx": "Realty Income",
+  "url": "https://www.realtyincome.com/investors"
+ },
+ "SQZ": {
+  "kind": "co",
+  "name": "Serica Energy",
+  "rx": "\\bSerica\\b",
+  "url": "https://www.serica-energy.com/investors"
+ },
+ "S32": {
+  "kind": "co",
+  "name": "South32",
+  "rx": "South32",
+  "url": "https://www.south32.net/"
+ },
+ "STAG": {
+  "kind": "co",
+  "name": "STAG Industrial",
+  "rx": "\\bSTAG\\b",
+  "url": "https://www.stagindustrial.com/"
+ },
+ "EC.PA": {
+  "kind": "co",
+  "name": "TotalEnergies EP Gabon",
+  "rx": "Total(?:Energies)? (?:EP )?Gabon",
+  "url": "https://ep.totalenergies.ga/en"
+ },
+ "HBR": {
+  "kind": "co",
+  "name": "Harbour Energy",
+  "rx": "Harbour Energy",
+  "url": "https://www.harbourenergy.com/investors/"
+ },
+ "CVS": {
+  "kind": "co",
+  "name": "CVS Health",
+  "rx": "CVS Health|\\bCVS\\b",
+  "url": "https://investors.cvshealth.com/"
+ },
+ "SZU": {
+  "kind": "co",
+  "name": "Südzucker",
+  "rx": "S(?:ü|ue)dzucker",
+  "url": "https://www.suedzucker.de/en/investor-relations"
+ }
+}
