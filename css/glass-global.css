@@ -550,3 +550,15 @@ html body .mb-sources li { font-size: .95rem !important; line-height: 1.5 !impor
 html body .mb-sources li::before { content: "↗"; color: var(--gold); margin-right: 8px; font-size: .85em; }
 html body .mb-sources a { color: var(--text-soft) !important; text-decoration: underline; text-decoration-color: var(--glass-border-gold); text-underline-offset: 3px; }
 html body .mb-sources a:hover { color: var(--gold-strong) !important; }
+
+/* ---------- 16. KONTRAST-KORREKTUREN EN (aus Audit) ---------- */
+/* Affiliate-Buttons mit Gold-Fläche: dunkle Schrift statt Champagner auf Gold */
+html body :is(.aff-btn, .cta-btn-aff, .affiliate-btn) {
+  background: linear-gradient(135deg, #e9d3a0 0%, #cfb06a 55%, #a88a48 100%) !important;
+  color: #0a1020 !important;
+  -webkit-text-fill-color: #0a1020 !important;
+}
+/* Zu dunkle Grautöne im Kleingedruckten mancher Vorlagen */
+html body [style*="color:#4a5568" i], html body [style*="color:#4a4f62" i], html body [style*="color: #4a5568" i] {
+  color: var(--text-dim) !important;
+}
