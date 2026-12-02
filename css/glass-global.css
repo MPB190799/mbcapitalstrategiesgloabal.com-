@@ -427,7 +427,7 @@ r .nav-link { white-space: nowrap; }
    css/style.css, damit Seiten ohne style.css identisch aussehen.
    .mbg-sticky = Seiten, deren Layout nicht für eine fixierte Navbar gebaut ist. */
 html body .navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 14px 0; transition: background var(--transition), padding var(--transition); }
-html body .navbar.mbg-sticky { position: sticky; }
+html body .navbar.mbg-sticky { position: sticky; z-index: 1000; }
 html body .navbar.scrolled { padding: 10px 0; }
 html body .navbar .nav-container { max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 html body .navbar .nav-logo { display: flex; align-items: center; gap: 10px; z-index: 1001; text-decoration: none; }
@@ -456,7 +456,7 @@ html body .navbar .nav-toggle.active .hamburger::before { top: 0; transform: rot
 html body .navbar .nav-toggle.active .hamburger::after { top: 0; transform: rotate(-45deg); }
 @media (max-width: 768px) {
   html body .navbar .nav-toggle { display: flex; }
-  html body .navbar .nav-menu { position: fixed; top: 0; right: -100%; width: min(300px, 86vw); height: 100vh; height: 100dvh; background: rgba(10,15,28,0.97); flex-direction: column; align-items: stretch; padding: 80px 24px 32px; gap: 4px; transition: right var(--transition); overflow-y: auto; overscroll-behavior: contain; border-left: 1px solid var(--glass-border); box-shadow: -20px 0 60px rgba(0,0,0,0.5); }
+  html body .navbar .nav-menu { position: fixed; top: 0; right: -100%; width: min(300px, 86vw); height: 100vh; height: 100dvh; background: rgba(10,15,28,0.99); flex-direction: column; align-items: stretch; padding: 80px 24px 32px; gap: 4px; transition: right var(--transition); overflow-y: auto; overscroll-behavior: contain; border-left: 1px solid var(--glass-border); box-shadow: -20px 0 60px rgba(0,0,0,0.5); }
   html body .navbar .nav-menu.active { right: 0; }
   html body .navbar .nav-link { padding: 12px 16px; min-height: 44px; display: flex; align-items: center; }
   html body .navbar .dropdown-menu { position: static; opacity: 1; visibility: visible; transform: none; background: transparent; border: none; box-shadow: none; padding: 0 0 0 16px; display: none; }
@@ -477,9 +477,7 @@ html body .navbar .nav-toggle.active .hamburger::after { top: 0; transform: rota
     width: min(340px, 86vw);
     height: 100vh;
     height: 100dvh;
-    background: rgba(10,15,28,0.97);
-    -webkit-backdrop-filter: blur(20px);
-    backdrop-filter: blur(20px);
+    background: rgba(10,15,28,0.99);
     flex-direction: column;
     align-items: stretch;
     padding: 80px 24px 32px;
@@ -502,3 +500,13 @@ html body .navbar .nav-toggle.active .hamburger::after { top: 0; transform: rota
   html body .navbar .nav-link { white-space: nowrap; }
 }
 
+
+/* backdrop-filter macht die Navbar zum Bezugsrahmen für das fixierte Off-Canvas-Menü
+   (Menü rutschte mit der Navbar mit). Unter 1200 px daher ohne Blur, fast deckend. */
+@media (max-width: 1199px) {
+  html body .navbar, html body .navbar.scrolled {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: rgba(6,10,20,0.95);
+  }
+}

@@ -221,7 +221,7 @@ nav.nav-links a:hover{color:#d4af37}
         </div>
     </nav>
 <script>
-  document.getElementById('navHamburger').addEventListener('click',function(){
+  (document.getElementById('navHamburger')||{addEventListener:function(){}}).addEventListener('click',function(){
     var m=document.getElementById('navMobile');
     var open=m.classList.toggle('open');
     this.setAttribute('aria-expanded',open);

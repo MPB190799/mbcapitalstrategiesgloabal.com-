@@ -230,7 +230,7 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
         </div>
     </nav>
 <script>
-  document.getElementById('navHamburger').addEventListener('click',function(){
+  (document.getElementById('navHamburger')||{addEventListener:function(){}}).addEventListener('click',function(){
     var m=document.getElementById('navMobile');
     var open=m.classList.toggle('open');
     this.setAttribute('aria-expanded',open);

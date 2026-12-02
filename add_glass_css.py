@@ -23,9 +23,27 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 VERSION = 1
 LINK = f'<link rel="stylesheet" href="/css/glass-global.css?v={VERSION}">'
 LINK_RE = re.compile(r'<link rel="stylesheet" href="/css/glass-global\.css\?v=\d+">')
-BARE_CONSENT_RE = re.compile(
-    r'(</script>\s*\n)([ \t]*)(var mbcsEnExistingConsent = \(function\(\)\{.*?\}\)\(\);)[ \t]*\n'
-)
+BARE_CONSENT_LINE_RE = re.compile(r'^([ \t]*)(var mbcsEnExistingConsent = \(function\(\)\{.*?\}\)\(\);)[ \t]*$', re.M)
+# Inline-Skripte alter Kopfzeilen, die auf entfernte Nav-Elemente zugreifen -> null-sicher
+NAV_JS_RE = re.compile(r"document\.getElementById\('(navHamburger|navMobile|navToggle)'\)\.addEventListener\(")
+
+
+def outside_script(html, pos):
+    """True, wenn pos nicht innerhalb eines <script>…</script>-Blocks liegt."""
+    last_open = html.rfind('<script', 0, pos)
+    if last_open < 0:
+        return True
+    return html.rfind('</script>', last_open, pos) >= 0
+
+
+def fix_bare_consent(html):
+    out, last = [], 0
+    for m in BARE_CONSENT_LINE_RE.finditer(html):
+        if outside_script(html, m.start()):
+            out.append(html[last:m.start()] + m.group(1) + '<script>' + m.group(2) + '</script>')
+            last = m.end()
+    out.append(html[last:])
+    return ''.join(out)
 SKIP_DIRS = {'.git', 'node_modules', '.claude', '.github'}
 
 
@@ -47,7 +65,8 @@ def process(path, rel):
     orig = html
 
     # Consent-Snippet reparieren
-    html = BARE_CONSENT_RE.sub(lambda m: f'{m.group(1)}{m.group(2)}<script>{m.group(3)}</script>\n', html)
+    html = fix_bare_consent(html)
+    html = NAV_JS_RE.sub(lambda m: "(document.getElementById('%s')||{addEventListener:function(){}}).addEventListener(" % m.group(1), html)
 
     # Glass-CSS einbinden / Version aktualisieren
     if LINK_RE.search(html):

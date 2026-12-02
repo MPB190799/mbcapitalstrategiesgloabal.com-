@@ -39,7 +39,7 @@ def balanced_end(html, start, tag):
 
 SKIPPABLE = re.compile(
     r'\s+|<!--.*?-->|<script\b.*?</script>|<noscript\b.*?</noscript>|<ins\b.*?</ins>'
-    r'|<div[^>]*(?:reading-progress|progress-bar|scroll-progress)[^>]*>\s*</div>',
+    r'|<div\b[^>]*>\s*</div>',  # leere Deko-Elemente (Hintergrund, Fortschrittsbalken)
     re.S | re.I)
 
 
