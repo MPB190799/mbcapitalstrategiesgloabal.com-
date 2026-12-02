@@ -1,4 +1,4 @@
-# Neue (auch automatisch generierte) Blog-Artikel nachbearbeiten: Namenskorrektur, Glow-Design, Quellen-Box.
+# Neue (auch automatisch generierte) Blog-Artikel nachbearbeiten: Namenskorrektur und Quellen-Box.
 # Diese Seite wird direkt aus dem main-Branch veröffentlicht (kein Build-Workflow), deshalb
 # committet dieser Workflow das Ergebnis zurück. Pushes mit GITHUB_TOKEN lösen keine weiteren
 # Workflows aus → keine Schleife. Details: .claude/scripts/post-publish.sh (idempotent).
@@ -25,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Namen korrigieren + Glow + Quellen-Box
+      - name: Namen korrigieren + Quellen-Box
         run: bash .claude/scripts/post-publish.sh
 
       - name: Änderungen zurückschreiben
@@ -37,7 +37,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add blog
-          git commit -m "Nachbearbeitung neuer Artikel: Glow-Design + Quellen-Box (post-publish.yml)"
+          git commit -m "Nachbearbeitung neuer Artikel: Namenskorrektur + Quellen-Box (post-publish.yml)"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep $((i * 10))
