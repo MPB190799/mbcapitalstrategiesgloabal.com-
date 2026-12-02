@@ -83,7 +83,7 @@
 }
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FSW7J7QYL8"></script>
-  var mbcsEnExistingConsent = (function(){ try { return localStorage.getItem('cookie_consent'); } catch(e) { return null; } })();
+  <script>var mbcsEnExistingConsent = (function(){ try { return localStorage.getItem('cookie_consent'); } catch(e) { return null; } })();</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('consent','default',{'ad_storage':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'ad_user_data':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'ad_personalization':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'analytics_storage':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'wait_for_update':500});gtag('config','G-FSW7J7QYL8');</script>
 <!-- AdSense script disabled (EN re-approval pending)
 -->
@@ -107,18 +107,56 @@ tr:hover{background:rgba(212,175,55,.04)}
 
 <!-- AdSense loader disabled 2026-07-11 web-design-agent: EN AdSense not yet approved; unconditional loader was still triggering Google Funding Choices CMP full-page consent modal (wrong-language on many browsers) for ZERO ad revenue -- GA4 confirms 100% bounce/0s engagement on affected pages (e.g. fomc-june-2026-hard-assets-interest-rates.html, 6 sessions). Re-enable together with ins units once EN AdSense approval is granted. ORIGINAL: -->
 <style>ins.adsbygoogle:empty{min-height:250px;display:block}@media(max-width:480px){ins.adsbygoogle:empty{min-height:280px}}</style>
+<link rel="stylesheet" href="/css/glass-global.css?v=1">
 </head>
 <body>
-<header style="background:#050508;border-bottom:1px solid rgba(212,175,55,0.18);padding:12px 0;position:sticky;top:0;z-index:100;margin:-40px -24px 32px">
-  <nav style="max-width:860px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
-    <a href="/" style="color:#D4AF37;font-weight:800;text-decoration:none;font-size:1.05rem">MB Capital Strategies</a>
-    <div style="display:flex;gap:18px;font-size:0.9rem;flex-wrap:wrap">
-      <a href="/pages/glossary.html" style="color:#d0d3e2;text-decoration:none">Glossary</a>
-      <a href="/pages/blog.html" style="color:#d0d3e2;text-decoration:none">Blog</a>
-      <a href="/tools/" style="color:#d0d3e2;text-decoration:none">Calculators</a>
-    </div>
-  </nav>
-</header>
+<nav class="navbar mbg-sticky" id="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <picture><source srcset="/Logo.webp" type="image/webp"><img src="/Logo.webp" alt="MB Capital Strategies" class="nav-logo-img" width="auto" height="40" style="height:40px;margin-right:10px;" fetchpriority="high"></picture>
+                <span class="logo-mb">MB</span>
+                <span class="logo-text">Capital Strategies<span class="logo-global">Global</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Portfolio Strategy</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/portfolio.html">My Portfolio</a></li>
+                        <li><a href="/pages/strategy.html">80/20 Strategy</a></li>
+                        <li><a href="/pages/dividend-strategy.html">Dividend Strategy</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="/pages/hard-asset-guide.html" class="nav-link">Hard Asset Guide</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Sectors</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/shipping.html">Shipping</a></li>
+                        <li><a href="/pages/pipelines.html">Pipelines &amp; Midstream</a></li>
+                        <li><a href="/pages/mining.html">Mining</a></li>
+                        <li><a href="/pages/energy.html">Energy &amp; Upstream</a></li>
+                        <li><a href="/pages/upstream.html">Upstream Producers</a></li>
+                        <li><a href="/pages/high-yield.html">High-Yield &amp; BDCs</a></li>
+                        <li><a href="/pages/supercycles.html">Commodity Supercycles</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Best-of 2026</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/best-lng.html">Best LNG Stocks</a></li>
+                        <li><a href="/pages/best-tanker.html">Best Tanker Stocks</a></li>
+                        <li><a href="/pages/best-high-yield.html">Top High-Yield</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="/pages/calculators.html" class="nav-link">Calculators</a></li>
+                <li class="nav-item"><a href="/pages/podcast.html" class="nav-link">Podcast</a></li>
+                <li class="nav-item"><a href="/pages/glossary.html" class="nav-link">Glossary</a></li>
+                <li class="nav-item"><a href="/pages/blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="/pages/advertise.html" class="nav-link">Advertise</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span class="hamburger"></span></button>
+        </div>
+    </nav>
 <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/pages/glossary.html">Glossary</a> &rsaquo; Uranium Stocks</div>
 
 <h1>Uranium Stocks 2026: The Nuclear Energy Investment Case</h1>
@@ -345,5 +383,6 @@ tr:hover{background:rgba(212,175,55,.04)}
 </script>
 
 <p class="footer-bmc" style="margin:14px 0 0;font-size:.85em;opacity:.85;text-align:center">☕ If these breakdowns help you, you can support them here: <a href="https://buymeacoffee.com/mbcapitalstrategies" target="_blank" rel="noopener" style="color:var(--gold,#D4AF37)">buymeacoffee.com/mbcapitalstrategies</a></p>
+<script src="/js/mbg-nav.js" defer></script>
 </body>
 </html>
