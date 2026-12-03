@@ -95,6 +95,13 @@ SAMPLE_EXCEPT = ("fro", "frontline", "nem", "newmont")  # Slug-Teile, die NICHT 
 # in "EUR 5" und "ZAR 5" (R jeweils von einem Wortzeichen gefolgt-vorangestellt) und verlangt
 # eine unmittelbar folgende Ziffer — das deutsche Wort "Rand"/"Randlage" kann damit nie zuenden.
 _R = r"(?:[$€£]|\bR(?=\s?\d))"
+# JAHRESZAHL IST KEINE REPORT-ZAHL (03.12.2026, False-Positive-Fund EN-Glossar/Tools):
+# "consensus estimates as of early 2026" und "cut guidance for 2025-2026" zuendeten als
+# "Konsens-Schaetzung (Zahl)" bzw. "Guidance-Zahl (konkret)" — die einzige "Zahl" war das Jahr.
+# _ZAHL verlangt eine Ziffer am Zahlanfang (kein Einstieg mitten in "2025") und schliesst
+# eine nackte Jahreszahl 19xx/20xx aus. Echte Betraege/Prozente ("$1.20", "3%", "2.025 Mio")
+# bleiben unveraendert Treffer.
+_ZAHL = r"(?<![\d.,])(?!(?:19|20)\d\d(?![\d.,]*\d|\s?%))\d"
 HARD_PATTERNS = [
     # gemeldetes EPS/HEPS mit Zahl ("EPS $1,21", "HEPS von R21,40", "1,21 EPS", "Gewinn je Aktie $1,21")
     (rf"\bH?EPS\b[^.\n]{{0,25}}{_R}?\s?\d", "gemeldetes EPS/HEPS (Zahl)"),
@@ -102,11 +109,11 @@ HARD_PATTERNS = [
     (rf"(Gewinn je Aktie|earnings per share|headline earnings(?: per share)?)[^.\n]{{0,25}}{_R}?\s?\d",
      "gemeldetes EPS/HEPS (Zahl)"),
     # Konsens-Schätzung MIT Zahl (ohne Zahl = Schlagzeile = frei)
-    (rf"(consensus|konsens|analyst)[^.\n]{{0,20}}(estimat|schätzung|erwartung)[^.\n]{{0,25}}{_R}?\s?\d", "Konsens-Schätzung (Zahl)"),
+    (rf"(consensus|konsens|analyst)[^.\n]{{0,20}}(estimat|schätzung|erwartung)[^.\n]{{0,25}}{_R}?\s?{_ZAHL}", "Konsens-Schätzung (Zahl)"),
     # Guidance MIT konkreter Zahl (ohne Zahl = direktionale Headline = frei)
     # Dividenden-Guidance-Ausnahme wird durch den DIVIDEND_GUIDANCE_EXCLUSION-Check im scan_file
     # auf Satzebene behandelt (kein variabel-breiter Lookbehind nötig).
-    (r"(angehoben|gesenkt|raised|cut|lowered|erhöht)[^.\n]{0,30}(guidance|ausblick|prognose|EBITDA|TCE|umsatz|revenue)[^.\n]{0,20}[$€£]?\s?\d", "Guidance-Zahl (konkret)"),
+    (rf"(angehoben|gesenkt|raised|cut|lowered|erhöht)[^.\n]{{0,30}}(guidance|ausblick|prognose|EBITDA|TCE|umsatz|revenue)[^.\n]{{0,20}}[$€£]?\s?{_ZAHL}", "Guidance-Zahl (konkret)"),
     # konkreter Quartalsbericht-Kontext + gemeldete Top/Bottom-Line-Zahl
     (rf"Q[1-4][\s’’/-]?(?:20)?2[0-9][^.\n]{{0,50}}(umsatz|revenue|nettogewinn|net income|net profit)[^.\n]{{0,15}}{_R}?\s?\d", "Q-Umsatz/-Gewinn gemeldet"),
     (rf"(Quartalszahlen|Quartalsbericht|quarterly results|quarterly earnings|Q[1-4]-(?:Ergebnis|Zahlen))[^.\n]{{0,50}}{_R}\s?\d", "Quartalsbericht + Zahl"),
@@ -223,6 +230,9 @@ EN_HARD_PATTERNS = [
 # erzeugt — und ein Gate, das den erlaubten Normalfall blockt, wird umgangen statt befolgt.
 PAYOUT_POLICY_EXCLUSION = re.compile(
     r"\d{1,3}\s?%\s*(?:of|des|der|vom)\s+(?:adjusted\s+|bereinigt\w*\s+)?H?EPS\b", re.I)
+
+# Dividenden-Wort im selben Satz kurz vor bzw. innerhalb eines EN-Guidance-Treffers.
+EN_DIVIDEND_CTX = re.compile(r"divid|distribution|payout", re.I)
 
 DIVIDEND_GUIDANCE_EXCLUSION = re.compile(
     r"(ausschüttungs|divid|dividend|distribution|ausschüttung|payout)[^.\n]{0,60}"
@@ -390,6 +400,15 @@ def scan_file(path):
     # eingefuehrt, nicht als Generalschluessel fuer einen englischen Voll-Audit.
     for rx, label in EN_HARD_PATTERNS:
         if _hat_frischen_treffer(rx, body_text):
+            if "Guidance" in label:
+                # Dividenden-Guidance ist per R23 frei (03.12.2026, False-Positive-Fund
+                # tools/dividend-growth.html: "multi-year dividend growth guidance").
+                # Wie bei der deutschen Schiene: nur flaggen, wenn nach Abzug der Stellen mit
+                # Dividenden-Wort direkt vor/im Treffer noch ein Guidance-Treffer bleibt.
+                if not any(not treffer_abgelaufen(body_text, m.start(), m.end())
+                           and not EN_DIVIDEND_CTX.search(body_text[max(0, m.start() - 60):m.end()])
+                           for m in re.finditer(rx, body_text, re.I)):
+                    continue
             hard_hits.append(label)
 
     hard_hits = sorted(set(hard_hits))
