@@ -292,7 +292,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (cookieAccept) {
         cookieAccept.addEventListener('click', () => {
-            localStorage.setItem('cookie_consent', 'accepted');
+            localStorage.setItem('cookie_consent', 'accepted'),window.mbLoadGA&&window.mbLoadGA();
             // Grant GA4 Consent Mode v2 — gives full (non-cookieless) analytics data
             if (window.gtag) {
                 window.gtag('consent', 'update', {

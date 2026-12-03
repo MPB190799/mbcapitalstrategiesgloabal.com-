@@ -116,7 +116,7 @@
     .cta-box a{display:inline-block;margin:8px;padding:11px 20px;border-radius:6px;background:#FFD700;color:#0f1115;font-weight:bold}
     .disclaimer{background:#1a1d23;padding:16px 18px;margin-top:30px;border-radius:8px;font-size:.88em;color:#ccc}
   </style>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FSW7J7QYL8"></script>
+  <script>window.mbLoadGA=window.mbLoadGA||function(){if(document.querySelector('script[src*="googletagmanager.com/gtag/js"]'))return;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-FSW7J7QYL8";document.head.appendChild(s);};/* GDPR 03.12.2026: load Google Analytics only after consent */try{if(localStorage.getItem("cookie_consent")==="accepted")window.mbLoadGA();}catch(e){}</script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -383,7 +383,7 @@
   }
   var a=document.getElementById('cookieAccept'), r=document.getElementById('cookieReject');
   if(a) a.addEventListener('click', function(){
-    localStorage.setItem('cookie_consent','accepted');
+    localStorage.setItem('cookie_consent','accepted'),window.mbLoadGA&&window.mbLoadGA();
     if(window.gtag) window.gtag('consent','update',{'ad_storage':'granted','analytics_storage':'granted','ad_user_data':'granted','ad_personalization':'granted'});
     if(window.clarity) window.clarity('consent', true);
     b.classList.remove('show');

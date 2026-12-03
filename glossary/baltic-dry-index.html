@@ -87,7 +87,7 @@
   ]
 }
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FSW7J7QYL8"></script>
+<script>window.mbLoadGA=window.mbLoadGA||function(){if(document.querySelector('script[src*="googletagmanager.com/gtag/js"]'))return;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-FSW7J7QYL8";document.head.appendChild(s);};/* GDPR 03.12.2026: load Google Analytics only after consent */try{if(localStorage.getItem("cookie_consent")==="accepted")window.mbLoadGA();}catch(e){}</script>
   <script>var mbcsEnExistingConsent = (function(){ try { return localStorage.getItem('cookie_consent'); } catch(e) { return null; } })();</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('consent','default',{'ad_storage':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'ad_user_data':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'ad_personalization':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'analytics_storage':(mbcsEnExistingConsent === 'accepted' ? 'granted' : 'denied'),'wait_for_update':500});gtag('config','G-FSW7J7QYL8');</script>
 <!-- AdSense script disabled (EN re-approval pending)
@@ -323,7 +323,7 @@ td{padding:10px 14px;border-bottom:1px solid #222633;color:#d0d3e2}
   }
   var a=document.getElementById('cookieAccept'), r=document.getElementById('cookieReject');
   if(a) a.addEventListener('click', function(){
-    localStorage.setItem('cookie_consent','accepted');
+    localStorage.setItem('cookie_consent','accepted'),window.mbLoadGA&&window.mbLoadGA();
     if(window.gtag) window.gtag('consent','update',{'ad_storage':'granted','analytics_storage':'granted','ad_user_data':'granted','ad_personalization':'granted'});
     if(window.clarity) window.clarity('consent', true);
     b.classList.remove('show');

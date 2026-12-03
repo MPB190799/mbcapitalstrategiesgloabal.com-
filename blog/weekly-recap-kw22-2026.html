@@ -93,7 +93,7 @@
     .author-box-text strong{color:#d4af37;font-size:.95rem}
     .author-box-text p{color:#9aa6c0;font-size:.82rem;margin:4px 0 0}
   </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FSW7J7QYL8"></script>
+<script>window.mbLoadGA=window.mbLoadGA||function(){if(document.querySelector('script[src*="googletagmanager.com/gtag/js"]'))return;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-FSW7J7QYL8";document.head.appendChild(s);};/* GDPR 03.12.2026: load Google Analytics only after consent */try{if(localStorage.getItem("cookie_consent")==="accepted")window.mbLoadGA();}catch(e){}</script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -433,7 +433,7 @@ for a PCTC operator of this size. The Q1 report cites higher fuel costs from Hor
   }
   var a=document.getElementById('cookieAccept'), r=document.getElementById('cookieReject');
   if(a) a.addEventListener('click', function(){
-    localStorage.setItem('cookie_consent','accepted');
+    localStorage.setItem('cookie_consent','accepted'),window.mbLoadGA&&window.mbLoadGA();
     if(window.gtag) window.gtag('consent','update',{'ad_storage':'granted','analytics_storage':'granted','ad_user_data':'granted','ad_personalization':'granted'});
     if(window.clarity) window.clarity('consent', true);
     b.classList.remove('show');

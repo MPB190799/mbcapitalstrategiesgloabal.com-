@@ -9,6 +9,7 @@
      DE index.html commit same day). Fix: resolve visibility + header offset in pure CSS via an
      html.promo-active class set here (before any body content exists), see .ip-sale / .header CSS
      rules near .header below. Old body-level scripts are dead code, kept as comments. -->
+<script>window.mbLoadGA=window.mbLoadGA||function(){if(document.querySelector('script[src*="googletagmanager.com/gtag/js"]'))return;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-FSW7J7QYL8";document.head.appendChild(s);};</script>
 <script>(function(){try{var t=Date.now(),s=Date.parse('2026-09-14T12:00:00Z'),e=Date.parse('2026-09-17T18:00:00Z');if(t>=s&&t<=e){document.documentElement.classList.add('promo-active');}}catch(err){}})();</script>
 <!-- LCP-Fix 2026-07-10 web-design-agent: font preload+stylesheet moved to top of head (was at byte-offset ~42KB, after 4 JSON-LD blocks + inline style blocks -- preload scanner discovered font CSS only after parsing head-bloat, adding round-trips on mobile. Zero visual/layout change, DE-parity fix, verified against LCP-fix-plan Massnahme 1. -->
 <!-- CLS-Fix 2026-07-18 web-design-agent (DE-parity, same root cause): the Cormorant Garamond
@@ -133,6 +134,7 @@ gtag('config', 'G-FSW7J7QYL8');
   (function(c,l,a,r,i){
     c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
     function loadGtag(){
+      try { if (localStorage.getItem('cookie_consent')!=='accepted') return; } catch(e) { return; } /* GDPR 03.12.2026 */
       if(l.querySelector('script[src*="googletagmanager.com/gtag"]')) return;
       var t=l.createElement(r);t.async=1;t.src='https://www.googletagmanager.com/gtag/js?id='+i;
       var y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
