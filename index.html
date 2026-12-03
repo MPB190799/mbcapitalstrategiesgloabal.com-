@@ -31,8 +31,6 @@
      CMP-before-hero bug from the 2026-06-15 DE fix) -- safe to preconnect. fonts.gstatic.com is
      NOT added here: EN self-hosts all webfonts locally (/fonts/*.woff2, GDPR self-hosted-fonts
      policy), so there is no gstatic dependency to preconnect to. -->
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://www.clarity.ms" crossorigin>
 <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
 
@@ -1467,6 +1465,7 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
   (function(c,l,a,r,i){
     c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
     function loadClarityTag(){
+      try { if (localStorage.getItem('cookie_consent') !== 'accepted') return; } catch(e) { return; } /* DSGVO 03.12.2026: Clarity erst nach Einwilligung laden */
       if (l.querySelector('script[src*="clarity.ms/tag"]')) return;
       var t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;
       var y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);

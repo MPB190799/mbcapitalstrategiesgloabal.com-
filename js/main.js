@@ -19,6 +19,7 @@
   (function(c,l,a,r,i){
     c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
     function loadClarityTag(){
+      try { if (localStorage.getItem('cookie_consent') !== 'accepted') return; } catch(e) { return; } /* DSGVO 03.12.2026: Clarity erst nach Einwilligung laden */
       if (l.querySelector('script[src*="clarity.ms/tag"]')) return;
       var t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;
       var y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
