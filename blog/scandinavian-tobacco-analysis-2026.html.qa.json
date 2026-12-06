@@ -1,0 +1,18 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "en",
+  "platform": "blog",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-03T12:47:32.041Z",
+  "content_sha": "8c83c9a81d4b1bc1",
+  "hard_scan": "PASS",
+  "note": "Re-QA 03.12.2026 nach HTML-Aenderung (DE 10:56Z: FAQ-3 sichtbar +'kein Cashflow-Indikator'; EN inhaltlich unveraendert, nur Trailing-Whitespace). Zahlen gegen Interim Report Q3 2026 nachgeprueft: NIBD DKK 5,065 million (L846, =5,065 Mrd, '5.065 Mio.' KORREKT, x1000-Flag war Falschalarm), Leverage 2.7x, FCF vor Akq. 862 vs 448 = +92%, XQS 9% organisch 9M, EBITDA 1,791, Net sales 9,036, organisch -3.1%, Div 4.50, ROIC>11%/FCF>1.2bn 2030. Vermerk nicht blockierend: JSON-LD-FAQ 'Was ist XQS?' ohne den Zusatz (sichtbarer Text hat ihn) - Schema/Text angleichen. Kurs/52W aus Yahoo 20.11. nicht neu gezogen.",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": false,
+    "basis": "Interim Report Q3 2026 (st-group.com PDF) am 03.12.2026 Zeile fuer Zeile gegen Artikelzahlen geprueft",
+    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+  }
+}
