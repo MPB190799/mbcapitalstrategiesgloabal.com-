@@ -58,6 +58,9 @@ Exit-Codes: 0 = sauber · 1 = Verstoß · 2 = nicht pruefbar (Datei fehlt/unbeka
 Als pre-push-Hook (im Website-Repo .git/hooks/pre-push):
   python3 /home/mbcap/mb-evolution/scripts/r23-guard.py --repo "$PWD" --strict || exit 1
 """
+import datetime
+import hashlib
+import json
 import os
 import re
 import sys
@@ -95,13 +98,6 @@ SAMPLE_EXCEPT = ("fro", "frontline", "nem", "newmont")  # Slug-Teile, die NICHT 
 # in "EUR 5" und "ZAR 5" (R jeweils von einem Wortzeichen gefolgt-vorangestellt) und verlangt
 # eine unmittelbar folgende Ziffer — das deutsche Wort "Rand"/"Randlage" kann damit nie zuenden.
 _R = r"(?:[$€£]|\bR(?=\s?\d))"
-# JAHRESZAHL IST KEINE REPORT-ZAHL (03.12.2026, False-Positive-Fund EN-Glossar/Tools):
-# "consensus estimates as of early 2026" und "cut guidance for 2025-2026" zuendeten als
-# "Konsens-Schaetzung (Zahl)" bzw. "Guidance-Zahl (konkret)" — die einzige "Zahl" war das Jahr.
-# _ZAHL verlangt eine Ziffer am Zahlanfang (kein Einstieg mitten in "2025") und schliesst
-# eine nackte Jahreszahl 19xx/20xx aus. Echte Betraege/Prozente ("$1.20", "3%", "2.025 Mio")
-# bleiben unveraendert Treffer.
-_ZAHL = r"(?<![\d.,])(?!(?:19|20)\d\d(?![\d.,]*\d|\s?%))\d"
 HARD_PATTERNS = [
     # gemeldetes EPS/HEPS mit Zahl ("EPS $1,21", "HEPS von R21,40", "1,21 EPS", "Gewinn je Aktie $1,21")
     (rf"\bH?EPS\b[^.\n]{{0,25}}{_R}?\s?\d", "gemeldetes EPS/HEPS (Zahl)"),
@@ -109,11 +105,11 @@ HARD_PATTERNS = [
     (rf"(Gewinn je Aktie|earnings per share|headline earnings(?: per share)?)[^.\n]{{0,25}}{_R}?\s?\d",
      "gemeldetes EPS/HEPS (Zahl)"),
     # Konsens-Schätzung MIT Zahl (ohne Zahl = Schlagzeile = frei)
-    (rf"(consensus|konsens|analyst)[^.\n]{{0,20}}(estimat|schätzung|erwartung)[^.\n]{{0,25}}{_R}?\s?{_ZAHL}", "Konsens-Schätzung (Zahl)"),
+    (rf"(consensus|konsens|analyst)[^.\n]{{0,20}}(estimat|schätzung|erwartung)[^.\n]{{0,25}}{_R}?\s?\d", "Konsens-Schätzung (Zahl)"),
     # Guidance MIT konkreter Zahl (ohne Zahl = direktionale Headline = frei)
     # Dividenden-Guidance-Ausnahme wird durch den DIVIDEND_GUIDANCE_EXCLUSION-Check im scan_file
     # auf Satzebene behandelt (kein variabel-breiter Lookbehind nötig).
-    (rf"(angehoben|gesenkt|raised|cut|lowered|erhöht)[^.\n]{{0,30}}(guidance|ausblick|prognose|EBITDA|TCE|umsatz|revenue)[^.\n]{{0,20}}[$€£]?\s?{_ZAHL}", "Guidance-Zahl (konkret)"),
+    (r"(angehoben|gesenkt|raised|cut|lowered|erhöht)[^.\n]{0,30}(guidance|ausblick|prognose|EBITDA|TCE|umsatz|revenue)[^.\n]{0,20}[$€£]?\s?\d", "Guidance-Zahl (konkret)"),
     # konkreter Quartalsbericht-Kontext + gemeldete Top/Bottom-Line-Zahl
     (rf"Q[1-4][\s’’/-]?(?:20)?2[0-9][^.\n]{{0,50}}(umsatz|revenue|nettogewinn|net income|net profit)[^.\n]{{0,15}}{_R}?\s?\d", "Q-Umsatz/-Gewinn gemeldet"),
     (rf"(Quartalszahlen|Quartalsbericht|quarterly results|quarterly earnings|Q[1-4]-(?:Ergebnis|Zahlen))[^.\n]{{0,50}}{_R}\s?\d", "Quartalsbericht + Zahl"),
@@ -230,9 +226,6 @@ EN_HARD_PATTERNS = [
 # erzeugt — und ein Gate, das den erlaubten Normalfall blockt, wird umgangen statt befolgt.
 PAYOUT_POLICY_EXCLUSION = re.compile(
     r"\d{1,3}\s?%\s*(?:of|des|der|vom)\s+(?:adjusted\s+|bereinigt\w*\s+)?H?EPS\b", re.I)
-
-# Dividenden-Wort im selben Satz kurz vor bzw. innerhalb eines EN-Guidance-Treffers.
-EN_DIVIDEND_CTX = re.compile(r"divid|distribution|payout", re.I)
 
 DIVIDEND_GUIDANCE_EXCLUSION = re.compile(
     r"(ausschüttungs|divid|dividend|distribution|ausschüttung|payout)[^.\n]{0,60}"
@@ -400,15 +393,6 @@ def scan_file(path):
     # eingefuehrt, nicht als Generalschluessel fuer einen englischen Voll-Audit.
     for rx, label in EN_HARD_PATTERNS:
         if _hat_frischen_treffer(rx, body_text):
-            if "Guidance" in label:
-                # Dividenden-Guidance ist per R23 frei (03.12.2026, False-Positive-Fund
-                # tools/dividend-growth.html: "multi-year dividend growth guidance").
-                # Wie bei der deutschen Schiene: nur flaggen, wenn nach Abzug der Stellen mit
-                # Dividenden-Wort direkt vor/im Treffer noch ein Guidance-Treffer bleibt.
-                if not any(not treffer_abgelaufen(body_text, m.start(), m.end())
-                           and not EN_DIVIDEND_CTX.search(body_text[max(0, m.start() - 60):m.end()])
-                           for m in re.finditer(rx, body_text, re.I)):
-                    continue
             hard_hits.append(label)
 
     hard_hits = sorted(set(hard_hits))
@@ -522,6 +506,61 @@ def main():
                 gated += 1
             elif status in ("sample", "approved"):
                 samples += 1
+
+        # WIEDERHOLER-STOPEL (06.12.2026, Auftrag a-20261204T110523Z / MBC-81769):
+        # distribution-agent hat denselben R23-Sperrfrist-Blocker am 05.12. FÜNFMAL verifiziert
+        # statt EINMAL eskaliert und den Lauf zu beenden (Regel seit 01.12. in
+        # knowledge/fach/distribution-agent.md GELERNTE REGELN — als Text ignoriert).
+        # Mechanik: jede blockierte Datei (VIOLATION oder gated) wird pro Slug + Tag gezählt;
+        # ab der 3. Verifikation desselben Blockers am selben Tag beendet sich der Guard mit
+        # Exit 4 und STOPP-Anweisung, statt erneut "Blocker bestätigt" zu liefern.
+        # Reset bei geänderter Datei (anderes SHA) — ein reparierter Artikel darf neu geprüft werden.
+        WD_STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "output", "data", "r23-wiederholungen.json")
+        wd_state_path = os.path.normpath(WD_STATE)
+        try:
+            wd = json.load(open(wd_state_path, encoding="utf-8")) if os.path.isfile(wd_state_path) else {}
+        except Exception:
+            wd = {}
+        heute = datetime.date.today().isoformat()
+        blocked_paths = [p for p in explicit_files
+                         if os.path.isfile(p) and p.lower().endswith((".html", ".htm"))]
+        stop_slugs = []
+        for path in blocked_paths:
+            try:
+                html_wd = open(path, encoding="utf-8", errors="replace").read()
+            except Exception:
+                continue
+            res_wd = scan_file(path)
+            if not res_wd or res_wd[0] not in ("VIOLATION", "gated"):
+                continue  # nicht blockiert → zählt nicht als Wiederholung
+            slug = os.path.splitext(os.path.basename(path))[0].lower()
+            sha = hashlib.sha256(html_wd.encode("utf-8", errors="replace")).hexdigest()[:16]
+            e = wd.get(slug) or {}
+            if e.get("date") == heute and e.get("sha") != sha:
+                e["count"] = 0  # Inhalt geändert → frische Verifikation, Zähler zurück
+            elif e.get("date") != heute:
+                e["count"] = 0
+            if e.get("count", 0) >= 2:
+                stop_slugs.append(slug)
+                continue
+            e.update({"date": heute, "sha": sha, "count": e.get("count", 0) + 1})
+            wd[slug] = e
+        # alte Einträge (nicht mehr heute) aufräumen — Datei bleibt klein
+        for k in [k for k, v in wd.items() if v.get("date") != heute]:
+            del wd[k]
+        try:
+            os.makedirs(os.path.dirname(wd_state_path), exist_ok=True)
+            json.dump(wd, open(wd_state_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        except Exception:
+            pass  # Zähler ist Komfort, kein Gate — darf nie den Guard selbst brechen
+        if stop_slugs:
+            for s in stop_slugs:
+                print(f"⛔ STOPP-WIEDERHOLUNG [{s}]: Blocker wurde heute bereits ≥2× verifiziert.")
+            print("   Regel (knowledge/fach/distribution-agent.md, 01.12.): EINMAL eskalieren — "
+                  "`bash scripts/escalate.sh distribution-agent warn 'R23-Sperrfrist blockt <slug>'` — DANN LAUF BEENDEN.")
+            print("   Keine weitere Verifikation desselben Blockers am selben Tag. Exit 4 = NICHT erneut prüfen, nicht weiterarbeiten an diesem Punkt.")
+            sys.exit(4)
+
         print(f"r23-guard (--files): {scanned} Datei(en) geprueft · {gated} gated(noindex) · {samples} sample/approved · {len(violations)} VERSTÖSSE")
         for path, hits in violations:
             print(f"  ✗ R23-LECK: {path}")
