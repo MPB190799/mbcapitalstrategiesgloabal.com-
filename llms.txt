@@ -67,6 +67,8 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [AISC](https://mbcapitalstrategiesglobal.com/glossary/aisc.html) — All-in Sustaining Cost for mining
 - [Free Cash Flow](https://mbcapitalstrategiesglobal.com/glossary/free-cash-flow.html) — Dividend sustainability basis
 - [Natural Gas Investing 2026](https://mbcapitalstrategiesglobal.com/glossary/nat-gas-investing.html) — LNG, midstream MLPs (Williams, MPLX, Crestwood), dividend yields, updated June 2026
+- [Top 10 LNG Tanker Companies 2026](https://mbcapitalstrategiesglobal.com/glossary/lng-tanker-companies.html) — FLEX LNG, Golar LNG, GasLog & CMB.Tech ranked: fleet sizes, charter coverage, dividend yields
+- [TCE Rate & VLGC Charter Rates 2026](https://mbcapitalstrategiesglobal.com/pages/tce-rate-shipping.html) — time charter equivalent converts voyage revenue to daily rates; drives tanker & LPG dividends
 
 ### About + Trust
 - [About Marco Bozem](https://mbcapitalstrategiesglobal.com/pages/about.html) — Background, portfolio disclosure, lifetime dividends
