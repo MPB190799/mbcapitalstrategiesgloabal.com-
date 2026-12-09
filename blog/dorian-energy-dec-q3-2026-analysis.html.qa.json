@@ -1,0 +1,18 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "en",
+  "platform": "blog-post",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-09T18:25:01.012Z",
+  "content_sha": "3daeaa9b096b7d4c",
+  "hard_scan": "PASS",
+  "note": "",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": false,
+    "basis": "Faktencheck 09.12.2026 gegen Paid-Quelle DEC_2026Q3_Dorian.html: alle zentralen Zahlen verifiziert (GAAP -202Mio/EPS -2,86, EBITDA 255,5Mio Marge 56%, FCF 96,5Mio, OCF 135,8Mio, Capex 39,3Mio, Dividende 0,29USD/Quartal, Rendite ~8,9% auf 13",
+    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+  }
+}
