@@ -54,6 +54,8 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [Withholding Tax Canada vs Australia](https://mbcapitalstrategiesglobal.com/blog/withholding-tax-canada-australia.html)
 - [Tanker Dividend Safety 2026: Which Payouts Are Covered?](https://mbcapitalstrategiesglobal.com/blog/tanker-dividend-safety-2026.html) — payout coverage per operator, as of 30.11.2026
 - [Hard Asset Dividends vs Treasuries — September 2026 Spread](https://mbcapitalstrategiesglobal.com/blog/hard-asset-dividend-spread-vs-treasuries-september-2026.html) — spread table with dated sources
+- [Bonds vs P2P Lending 2026](https://mbcapitalstrategiesglobal.com/blog/bonds-vs-p2p-lending-2026.html) — yield comparison with dated figures and risk trade-offs
+- [The Dividend Snowball Explained](https://mbcapitalstrategiesglobal.com/blog/dividend-snowball-explained.html) — worked reinvestment example: $10,000 at 4% yield, 5% growth, 20 years
 
 ### Glossary (key terms)
 - [TCE Rate](https://mbcapitalstrategiesglobal.com/glossary/tce-rate.html) — Time-Charter Equivalent, core shipping metric
