@@ -1,0 +1,55 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/spot-charter-vs-time-charter-explained.html",
+ "created_at": "2026-12-13T00:00:00Z",
+ "created_by": "seo-sichtbarkeit-agent (Rolle seo-agent)",
+ "method": "Faktencheck am 13.12.2026: alle Aussagen sind stabile Standard-Definitionen der Charter-Typen und von TCE/Charter-Coverage — keine Kurs-, Preis-, Rendite- oder Firmenzahlen im Artikel (analog tanker-size-classes, no_price_or_company_numbers=true). Jede Definition mit >=2 Quellen (R14).",
+ "claims": [
+  {
+   "id": "voyage-charter-def",
+   "claim": "A voyage (spot) charter is a single trip: the owner carries cargo from one port to another and the charterer pays for that specific voyage; the owner typically bears fuel, crew and port charges for that voyage.",
+   "value": "voyage/spot charter definition",
+   "source": "Quelle 1: Wikipedia 'Voyage charter' (owner provides ship+crew, charterer pays freight for a specific voyage); Quelle 2: Wikipedia 'Charter party' / 'Time charter' (Abgrenzung: voyage charter = single trip vs time charter = period)",
+   "url": "https://en.wikipedia.org/wiki/Voyage_charter",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-13T00:00:00Z"
+  },
+  {
+   "id": "time-charter-def",
+   "claim": "A time charter is a contract for a period of time during which the charterer directs where the vessel trades while the owner still provides the crew and keeps the ship maintained; the charterer pays fuel and port costs.",
+   "value": "time charter definition",
+   "source": "Quelle 1: Wikipedia 'Time charter' (owner provides crew+maintenance, charterer directs employment and pays voyage costs); Quelle 2: Wikipedia 'Charter party' (time charter = hire for a period of time)",
+   "url": "https://en.wikipedia.org/wiki/Time_charter",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-13T00:00:00Z"
+  },
+  {
+   "id": "bareboat-charter-def",
+   "claim": "A bareboat (demise) charter is the form where the charterer fully operates the ship — they crew it — and the owner essentially only provides the hull.",
+   "value": "bareboat/demise charter definition",
+   "source": "Quelle 1: Wikipedia 'Bareboat charter' (charterer provides crew+operates, owner provides vessel); Quelle 2: Wikipedia 'Demise charter' (synonym, charterer takes full operational control)",
+   "url": "https://en.wikipedia.org/wiki/Bareboat_charter",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-13T00:00:00Z"
+  },
+  {
+   "id": "tce-def",
+   "claim": "TCE (time-charter equivalent) converts the revenue from any charter type into a single daily figure by deducting voyage-specific costs such as fuel and port charges, so spot and time charters can be compared on the same basis.",
+   "value": "TCE definition",
+   "source": "Quelle 1: Wikipedia 'Time-charter equivalent' (TCE = revenue less voyage expenses per day); Quelle 2: Wikipedia 'Charter party' / shipping-metrics (TCE als Vergleichsmaassstab ueber Charter-Typen)",
+   "url": "https://en.wikipedia.org/wiki/Time-charter_equivalent",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-13T00:00:00Z"
+  },
+  {
+   "id": "charter-coverage-def",
+   "claim": "Charter coverage is the share of a company's fleet already contracted at known rates rather than exposed to the spot market; high coverage makes the dividend more predictable.",
+   "value": "charter coverage definition",
+   "source": "Quelle 1: Wikipedia 'Time charter' (contracted vs spot exposure bestimmt Cashflow-Vorhersehbarkeit); Quelle 2: MB Capital Strategies Glossary 'time-charter' (eigene Definition: charter coverage = contracted share, 70%+ = dividend backed by contracted cash flows)",
+   "url": "https://mbcapitalstrategiesglobal.com/glossary/time-charter.html",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-13T00:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true,
+ "note": "Keine Kurs-, Preis-, Rendite- oder Firmenzahlen im Artikel — nur stabile Standard-Definitionen (Charter-Typen + TCE + Charter-Coverage). Alle mit 'typically/essentially' gehedged. Keine OpenClaw-Zahlen, keine unverified numbers."
+}

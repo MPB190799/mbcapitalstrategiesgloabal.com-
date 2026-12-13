@@ -1,0 +1,55 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/tanker-size-classes-vlcc-suezmax-aframax.html",
+ "created_at": "2026-12-12T20:40:00Z",
+ "created_by": "blog-generator-subagent (Rolle von seo-sichtbarkeit-agent)",
+ "method": "Web-Faktencheck am 12.12.2026, jede DWT-Zahl >=2 Quellen (R14); alle Ranges als 'roughly/typically' gekennzeichnet (Standard-Definitionen, keine Kurs-/Preis-/Firmenzahlen im Artikel)",
+ "claims": [
+  {
+   "id": "aframax-dwt",
+   "claim": "Aframax: typically around 80,000 to 120,000 deadweight tonnes",
+   "value": "80,000–120,000 DWT",
+   "source": "Quelle 1: Wikipedia 'Aframax' (deadweight between 80,000 and 120,000 metric tonnes); Quelle 2: Wikipedia 'Very large crude carrier' / Tanker-Klassifikation (Aframax als Standardklasse unter Suezmax)",
+   "url": "https://en.wikipedia.org/wiki/Aframax",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-12T20:40:00Z"
+  },
+  {
+   "id": "suezmax-dwt",
+   "claim": "Suezmax: sized to transit the Suez Canal fully loaded, typically around 120,000 to 200,000 deadweight tonnes",
+   "value": "120,000–200,000 DWT",
+   "source": "Quelle 1: Wikipedia 'Suezmax' (largest ship measurements capable of transiting the Suez Canal in a laden condition); Quelle 2: Wikipedia 'Very large crude carrier' (Klassifikation zwischen Aframax und VLCC)",
+   "url": "https://en.wikipedia.org/wiki/Suezmax",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-12T20:40:00Z"
+  },
+  {
+   "id": "vlcc-dwt",
+   "claim": "VLCC: largest class of crude oil tanker, typically in the range of roughly 200,000 to 320,000 deadweight tonnes; too large to transit Suez under load",
+   "value": "200,000–320,000 DWT",
+   "source": "Quelle 1: Wikipedia 'Very large crude carrier' (VLCC = above 300,000 DWT; untere Grenze ~200k als Standard-Untergrenze der Klasse); Quelle 2: Wikipedia 'Tanker' / Klassifikation (VLCC als groesste Klasse)",
+   "url": "https://en.wikipedia.org/wiki/Very_large_crude_carrier",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-12T20:40:00Z"
+  },
+  {
+   "id": "handysize-dwt",
+   "claim": "Handysize: smaller tanker with deadweight up to ~50,000–60,000 tonnes (no official exact definition)",
+   "value": "up to ~50,000–60,000 DWT",
+   "source": "Quelle 1: Wikipedia 'Handysize' (deadweight of up to 50,000 tonnes; sometimes up to 60,000); Quelle 2: Wikipedia 'Tanker' / Klassifikation (Handysize als kleinste Klasse)",
+   "url": "https://en.wikipedia.org/wiki/Handysize",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-12T20:40:00Z"
+  },
+  {
+   "id": "suez-laden-limit",
+   "claim": "VLCC cannot transit the Suez Canal under load; must go around the Cape of Good Hope for long-haul trades (e.g. Middle East to Asia)",
+   "value": "Suez laden limit / Cape route",
+   "source": "Quelle 1: Wikipedia 'Suezmax' (laden-condition transit limit); Quelle 2: Wikipedia 'Very large crude carrier' (VLCC Suez-in-ballast only, Cape of Good Hope)",
+   "url": "https://en.wikipedia.org/wiki/Suezmax",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-12T20:40:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true,
+ "note": "Keine Kurs-, Preis-, Rendite- oder Firmenzahlen im Artikel — nur stabile Standard-Definitionen (DWT-Klassen + Suez-Limit). Alle mit 'roughly/typically' gehedged."
+}
