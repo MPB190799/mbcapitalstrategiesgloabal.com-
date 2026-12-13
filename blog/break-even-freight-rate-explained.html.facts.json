@@ -1,0 +1,55 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/break-even-freight-rate-explained.html",
+ "created_at": "2026-12-13T13:05:00Z",
+ "created_by": "seo-sichtbarkeit-agent (Rolle seo-agent)",
+ "method": "Web-Faktencheck am 13.12.2026, jede Definition >=2 Quellen (R14); reiner Konzept-Erklaerer ohne Kurs-/Preis-/Firmenzahlen (no_price_or_company_numbers). Alle Aussagen als stabile Standard-Definitionen formuliert.",
+ "claims": [
+  {
+   "id": "tce-definition",
+   "claim": "TCE (time charter equivalent) is the industry's standard way of expressing a vessel's daily income after deducting the voyage costs of that trip, comparable across charter types",
+   "value": "TCE = daily income net of voyage costs",
+   "source": "Quelle 1: Wikipedia 'Time charter equivalent' (standard shipping performance measure; TCE revenue is a non-GAAP measure); Quelle 2: Wikipedia 'Chartering (shipping)' (voyage charter vs time charter as the two main operational charter types)",
+   "url": "https://en.wikipedia.org/wiki/Time_charter_equivalent",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-13T13:05:00Z"
+  },
+  {
+   "id": "freight-rate-definition",
+   "claim": "A freight rate is the price for moving cargo from one point to another",
+   "value": "freight rate = price of carriage",
+   "source": "Quelle 1: Wikipedia 'Freight rate' (a price at which a certain cargo is delivered from one point to another); Quelle 2: Wikipedia 'Chartering (shipping)' (charterparty as the hire contract for carriage of cargo)",
+   "url": "https://en.wikipedia.org/wiki/Freight_rate",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-13T13:05:00Z"
+  },
+  {
+   "id": "voyage-costs",
+   "claim": "Voyage costs vary with each trip and include fuel (bunkers), port charges, canal dues and brokerage commissions",
+   "value": "voyage cost components",
+   "source": "Quelle 1: Wikipedia 'Bunkering' (supplying of fuel for use by ships — the fuel leg of a voyage); Quelle 2: Wikipedia 'Chartering (shipping)' (voyage charter = owner bears voyage-specific costs such as fuel and port charges for that trip)",
+   "url": "https://en.wikipedia.org/wiki/Bunkering",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-13T13:05:00Z"
+  },
+  {
+   "id": "operating-costs",
+   "claim": "Operating costs run whether the ship is earning or idle and include crew wages, insurance, maintenance and spare parts, technical management",
+   "value": "fixed operating cost components",
+   "source": "Quelle 1: Wikipedia 'Operating expense' (ongoing cost of running a business/system — the fixed-cost concept applied to a vessel); Quelle 2: Wikipedia 'Chartering (shipping)' (under a time charter the owner retains responsibility for crew, maintenance and insurance — i.e. operating costs)",
+   "url": "https://en.wikipedia.org/wiki/Operating_expense",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-13T13:05:00Z"
+  },
+  {
+   "id": "charter-types",
+   "claim": "The main charter types are voyage charter and time charter (plus demise charter); spot vs time is the operator-vs-charterer cost split",
+   "value": "voyage / time / demise charter",
+   "source": "Quelle 1: Wikipedia 'Chartering (shipping)' (three main types: demise, voyage, time charter); Quelle 2: Wikipedia 'Charterparty' (contract between shipowner and charterer for hire of a ship)",
+   "url": "https://en.wikipedia.org/wiki/Chartering_(shipping)",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-13T13:05:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true,
+ "note": "Keine Kurs-, Preis-, Rendite- oder Firmenzahlen im Artikel — nur stabile Standard-Definitionen (TCE, Freight-Rate, Voyage-/Operating-Kosten, Charter-Typen). Break-even selbst als Kosten-Seite dieser Definitionen erklart, ohne konkrete Rate zu nennen."
+}

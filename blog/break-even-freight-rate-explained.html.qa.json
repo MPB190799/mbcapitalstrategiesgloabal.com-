@@ -1,0 +1,19 @@
+{
+  "score": 14,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "en",
+  "platform": "blog",
+  "checker": "seo-sichtbarkeit-agent-selfcheck",
+  "checked_at": "2026-12-13T13:06:17.133Z",
+  "content_sha": "4c899b8bf2903da6",
+  "hard_scan": "PASS",
+  "note": "",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": true,
+    "ledger": "break-even-freight-rate-explained.html.facts.json",
+    "allow_plausible": false,
+    "max_age_days": 14
+  }
+}
