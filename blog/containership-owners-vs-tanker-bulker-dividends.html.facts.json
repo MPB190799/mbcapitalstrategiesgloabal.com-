@@ -1,0 +1,27 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/containership-owners-vs-tanker-bulker-dividends.html",
+ "created_at": "2026-12-17T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "gsl",
+   "claim": "Global Ship Lease: containership owner leasing ships to container shipping companies under fixed-rate time charters; mix of multi-year and shorter",
+   "value": "company description",
+   "source": "Quelle 1: Global Ship Lease 'What we do' (IR site); Quelle 2: Danaos 'Containerships, then and now' (same tonnage-provider model)",
+   "url": "https://globalshiplease.gcs-web.com/node/12136",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "danaos",
+   "claim": "Danaos charters containerships to liner companies, typically long-term time charters; large lines supplement own ships with chartered-in ships",
+   "value": "company description",
+   "source": "Quelle 1: Danaos IR 'Containerships, then and now'; Quelle 2: Global Ship Lease 'What we do'",
+   "url": "https://www.danaos.com/about-danaos/industry/default.aspx",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}

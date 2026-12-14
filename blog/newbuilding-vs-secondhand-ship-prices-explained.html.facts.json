@@ -1,0 +1,45 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/newbuilding-vs-secondhand-ship-prices-explained.html",
+ "created_at": "2026-12-17T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "nb-drivers",
+   "claim": "Newbuilding price: construction cost = seller floor; freight rates = buyer side; backlog most significant single determinant",
+   "value": "drivers",
+   "source": "Quelle 1: Paul Stott, Understanding commercial shipbuilding ch.17 (CC BY 4.0); Quelle 2: Poten & Partners via The Maritime Executive (newbuild prices cost-based vs secondhand market-driven)",
+   "url": "https://pressbooks.pub/strategicmaritime/?p=230",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "sh-market",
+   "claim": "Secondhand prices intensely market-driven, follow day rates",
+   "value": "mechanism",
+   "source": "Quelle 1: The Maritime Executive, Erik Broekhuizen (Poten), 18.10.2026; Quelle 2: Seatrade Maritime, Paul Bartlett, 18.10.2026 (unprecedented day rates drive secondhand prices)",
+   "url": "https://maritime-executive.com/editorials/the-price-is-right-secondhand-tanker-prices-soar-alongside-day-rates",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "vlcc-premium",
+   "claim": "Oct 2026: prompt VLCC resale ~82% above newbuild contract for 2029 delivery; 15-year-old VLCC priced above newbuild contract",
+   "value": "82%",
+   "source": "Quelle 1: The Maritime Executive (Poten Marine Project Report); Quelle 2: Seatrade Maritime 'Fifteen-year-old VLCCs worth more than a newbuild ordered today'",
+   "url": "https://seatrade-maritime.com/tankers/fifteen-year-old-vlccs-worth-more-than-a-newbuild-ordered-today",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "demo",
+   "claim": "Demolition value = lightweight tonnage x scrap price",
+   "value": "definition",
+   "source": "Quelle 1: VesselsValue glossary; Quelle 2: Port Economics, Management and Policy",
+   "url": "https://vesselsvalue.com/glossary/automated-demolition-value",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}
