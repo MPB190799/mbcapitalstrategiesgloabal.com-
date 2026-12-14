@@ -1,0 +1,45 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/why-buying-before-ex-dividend-date-rarely-pays.html",
+ "created_at": "2026-12-16T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "t1-exdate",
+   "claim": "US T+1 since 28 May 2024; ex-date = record date if record date is a business day",
+   "value": "28.05.2024",
+   "source": "Quelle 1: FINRA Regulatory Notice 24-04 (Rule 11140(b) amended); Quelle 2: DTCC T+1 Dividend Processing FAQ (Ex-Date same day as Record Date)",
+   "url": "https://www.finra.org/sites/default/files/2024-02/Regulatory_Notice_24-04.pdf",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "rule5330",
+   "claim": "Open order prices reduced by dividend amount on ex-date unless 'Do Not Reduce'",
+   "value": "mechanism",
+   "source": "Quelle 1: FINRA Rule 5330(a)(1); Quelle 2: Snowball Analytics 'Ex-dividend date' (price tends to open lower by about the dividend)",
+   "url": "https://finra.org/rules-guidance/rulebooks/finra-rules/5330",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "qualified",
+   "claim": "Qualified dividend: held >60 days during 121-day period starting 60 days before ex-date; otherwise ordinary income rate",
+   "value": "61/121 days",
+   "source": "Quelle 1: Fidelity 'Qualified dividends'; Quelle 2: Vanguard 'Dividends and taxes'",
+   "url": "https://www.fidelity.com/tax-information/tax-topics/qualified-dividends",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "capture",
+   "claim": "Buying before ex-date and selling after only moves value from share price to dividend and adds tax",
+   "value": "mechanism",
+   "source": "Quelle 1: Snowball Analytics 'Ex-dividend date'; Quelle 2: FINRA Rule 5330 (price adjustment by dividend)",
+   "url": "https://snowball-analytics.com/articles/ex-dividend-date",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}

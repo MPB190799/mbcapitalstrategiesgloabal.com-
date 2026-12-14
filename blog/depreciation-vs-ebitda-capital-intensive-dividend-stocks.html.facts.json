@@ -1,0 +1,36 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/depreciation-vs-ebitda-capital-intensive-dividend-stocks.html",
+ "created_at": "2026-12-16T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "ebitda-def",
+   "claim": "EBITDA = earnings before interest, taxes, depreciation and amortization; non-GAAP; reconcile to net income when performance measure",
+   "value": "definition",
+   "source": "Quelle 1: Deloitte DART Roadmap Non-GAAP 3.5 (SEC C&DI 103.01/103.02); Quelle 2: PwC Viewpoint SEC C&DI section 103 EBIT and EBITDA",
+   "url": "https://dart.deloitte.com/USDART/home/accounting/sec/sec-reporting-interpretations-manual/roadmap-non-gaap-financial-measures/chapter-3-disclosures-about-non-gaap/3-5-ebit-ebitda-adjusted-ebit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "ias16-def",
+   "claim": "Depreciation = systematic allocation of depreciable amount (cost less residual value) over useful life",
+   "value": "IAS 16.6",
+   "source": "Quelle 1: IFRS Foundation IAS 16 (2024) para 6; Quelle 2: ACCA technical article 'Measuring depreciation'",
+   "url": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2024/issued/ias16.html",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "ias16-parts",
+   "claim": "Significant parts depreciated separately; example airframe and engines",
+   "value": "IAS 16.43-44",
+   "source": "Quelle 1: IFRS Foundation IAS 16 para 43-44; Quelle 2: ACCA technical article (significant parts, furnace lining example)",
+   "url": "https://www.accaglobal.com/hk/en/student/exam-support-resources/fundamentals-exams-study-resources/f7/technical-articles/measure-depreciation1.html",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}
