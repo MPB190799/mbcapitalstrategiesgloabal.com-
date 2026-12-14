@@ -1,0 +1,54 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/imo-eexi-cii-rules-what-shipping-investors-need-to-know.html",
+ "created_at": "2026-12-14T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "eexi-cii-dates",
+   "claim": "Amendments entered into force 1 Nov 2022; EEXI and CII requirements apply from 1 Jan 2023",
+   "value": "2022-11-01 / 2023-01-01",
+   "source": "Quelle 1: IMO EEXI/CII FAQ; Quelle 2: DNV news 'EEXI and CII requirements taking effect from 1 January 2023'",
+   "url": "https://imo.org/en/MediaCentre/HotTopics/Pages/EEXI-CII-FAQ.aspx",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "cii-5000gt",
+   "claim": "CII applies to ships of 5,000 GT and above",
+   "value": "5000 GT",
+   "source": "Quelle 1: IMO EEXI/CII FAQ; Quelle 2: UK MGN 683 (M+F) IMO carbon reduction measures",
+   "url": "https://www.gov.uk/government/publications/mgn-683-mf-imo-carbon-reduction-measures/mgn-683-mf-imo-carbon-reduction-measures",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "cii-scale",
+   "claim": "Rating A-E (major superior ... inferior); D 3 consecutive years or E one year -> corrective action plan to reach at least C",
+   "value": "rule",
+   "source": "Quelle 1: IMO EEXI/CII FAQ; Quelle 2: IMO infographic CII / UK MGN 683",
+   "url": "https://imo.org/en/MediaCentre/HotTopics/Pages/EEXI-CII-FAQ.aspx",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "imo-2030",
+   "claim": "IMO goal: reduce carbon intensity of international shipping by at least 40% by 2030 vs 2008",
+   "value": "40%",
+   "source": "Quelle 1: IMO EEXI/CII FAQ; Quelle 2: IMO 'Short-term GHG reduction measure' page",
+   "url": "https://www.imo.org/en/ourwork/environment/pages/short-term-ghg-reduction-measure.aspx",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "epl",
+   "claim": "Engine/shaft power limitation is a standard EEXI mitigation measure",
+   "value": "definition",
+   "source": "Quelle 1: DNV news (EPL/ShaPoLi approval); Quelle 2: Kongsberg EEXI/CII FAQ",
+   "url": "https://www.dnv.com/news/2023/eexi-and-cii-requirements-taking-effect-from-1-january-2023-237817/",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}

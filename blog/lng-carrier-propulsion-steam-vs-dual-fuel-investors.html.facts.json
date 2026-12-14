@@ -1,0 +1,36 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/lng-carrier-propulsion-steam-vs-dual-fuel-investors.html",
+ "created_at": "2026-12-14T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "lng-efficiency",
+   "claim": "Steam ~30% (27-35), DFDE ~40-48%, two-stroke ~47-53%",
+   "value": "ranges",
+   "source": "Quelle 1: The Motorship 'LNG carrier sector losing steam' (steam ~30-35%, DFDE ~40%, two-stroke 48-50%); Quelle 2: Attah, UCL PhD thesis 2020 (steam 27-33%, DFDE 42-48%, ME-GI ~50%, X-DF ~47%)",
+   "url": "https://www.motorship.com/lng/lng-carrier-sector-losing-steam/1501506.article",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "steam-share",
+   "claim": "Steam ships roughly a quarter of active fleet; spot rates record lows; many expected withdrawn/scrapped by 2030",
+   "value": "qualitative",
+   "source": "Quelle 1: The Motorship (over 200 steam LNGCs ~25% of fleet, Drewry: 100 scrapped/withdrawn by 2030); Quelle 2: Attah thesis (steam fleet being phased out, newer orders two-stroke) - nur qualitativ uebernommen, keine Einzelzahlen",
+   "url": "https://www.motorship.com/lng/lng-carrier-sector-losing-steam/1501506.article",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "propulsion-defs",
+   "claim": "Steam: boilers+turbine; DFDE/TFDE: four-stroke dual-fuel gensets+electric motors; ME-GI/X-DF: two-stroke direct drive",
+   "value": "definition",
+   "source": "Quelle 1: Attah thesis; Quelle 2: Wikipedia 'LNG carrier' (propulsion section)",
+   "url": "https://en.wikipedia.org/wiki/LNG_carrier",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}

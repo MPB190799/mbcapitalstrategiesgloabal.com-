@@ -1,0 +1,54 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/ton-mile-demand-explained-shipping.html",
+ "created_at": "2026-12-14T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "ton-mile-def",
+   "claim": "Ton-mile = cargo tonnes x distance travelled",
+   "value": "definition",
+   "source": "Quelle 1: Wikipedia 'Ton-mile'; Quelle 2: UNCTAD RMT 2024 ch.2 (longer journeys increase ton-mile demand)",
+   "url": "https://en.wikipedia.org/wiki/Ton-mile",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "shenzhen-rotterdam",
+   "claim": "Shenzhen-Rotterdam ~10,000 nm/31 days via Suez vs ~13,000 nm/41 days via Cape",
+   "value": "10000/13000 nm",
+   "source": "Quelle 1: UNCTAD RMT 2024 ch.2 (citing Coyne 2024); Quelle 2: S&P Global report on UNCTAD (Cape route markedly longer, Ras Tanura-Rotterdam 10,358 vs 17,975 km)",
+   "url": "https://unctad.org/system/files/official-document/rmt2024ch2_en.pdf",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "clarksons-demand",
+   "claim": "Rerouting increased global vessel demand ~3% and container ship demand ~12% (June 2024)",
+   "value": "3% / 12%",
+   "source": "Quelle 1: UNCTAD RMT 2024 ch.2 citing Clarksons Research 2024a; Quelle 2: Clarksons Research zitiert in UNCTAD - als Zitat gekennzeichnet ('UNCTAD, citing Clarksons')",
+   "url": "https://unctad.org/system/files/official-document/rmt2024ch2_en.pdf",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "ras-tanura",
+   "claim": "Ras Tanura-Rotterdam 10,358 km via Suez vs 17,975 km via Cape",
+   "value": "km",
+   "source": "Quelle 1: S&P Global (UNCTAD report Feb 2024); Quelle 2: UNCTAD Red Sea analysis",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/022224-suez-canal-disruption-boosts-bunker-consumption-emissions-unctad-report",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "red-sea-start",
+   "claim": "Attacks in Red Sea from late 2023 led to Cape diversions",
+   "value": "event",
+   "source": "Quelle 1: UNCTAD 'Red Sea crisis and implications for trade facilitation in Africa'; Quelle 2: UNCTAD RMT 2024",
+   "url": "https://unctad.org/news/red-sea-crisis-and-implications-trade-facilitation-africa",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}

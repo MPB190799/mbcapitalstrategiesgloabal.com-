@@ -1,0 +1,45 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/dry-bulk-vessel-classes-capesize-panamax-supramax-handysize.html",
+ "created_at": "2026-12-14T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "bulk-classes-ranges",
+   "claim": "Baltic Exchange approximate dwt ranges: Handysize 20-35k, Handymax 36-49k, Supramax/Ultramax 50-66k, Panamax/Kamsarmax 65-82.5k, Post-Panamax 87-120k, Capesize 120-200k, VLOC 220-400k",
+   "value": "ranges",
+   "source": "Quelle 1: Baltic Exchange 'Main vessel types'; Quelle 2: Geography of Transport Systems 'Vessel size groups' (Handy/Handymax <60k, Panamax ~65k, Capesize 80-175k) + Clarksons glossary 'guide to bulk vessel sizes' -> Grenzen als Konvention gekennzeichnet",
+   "url": "https://www.balticexchange.com/en/who-we-are/guide-to-modern-shipping/main-vessel-types.html",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "panamax-limits",
+   "claim": "Old Panama Canal locks limited beam to a little over 32 m",
+   "value": "~32.3 m",
+   "source": "Quelle 1: Geography of Transport Systems 'Vessel size groups' (width slightly more than 32 m); Quelle 2: Wikipedia 'Panamax' (beam 32.31 m)",
+   "url": "https://transportgeography.org/contents/chapter5/maritime-transportation/vessel-size-groups/",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "geared-small",
+   "claim": "Smaller bulkers (Handysize, Supramax) are usually geared; Panamax and Capesize usually gearless",
+   "value": "definition",
+   "source": "Quelle 1: Baltic Exchange main vessel types (gear details per class); Quelle 2: Wikipedia 'Bulk carrier' (geared vs gearless, small ships geared)",
+   "url": "https://en.wikipedia.org/wiki/Bulk_carrier",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "capesize-cargo",
+   "claim": "Capesizes mainly carry iron ore and coal and need deep-water terminals; too large for the old canals",
+   "value": "definition",
+   "source": "Quelle 1: Wikipedia 'Capesize'; Quelle 2: Geography of Transport Systems (cannot use Panama or Suez because of size)",
+   "url": "https://en.wikipedia.org/wiki/Capesize",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}
