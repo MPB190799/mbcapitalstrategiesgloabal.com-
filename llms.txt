@@ -56,6 +56,8 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [Hard Asset Dividends vs Treasuries — September 2026 Spread](https://mbcapitalstrategiesglobal.com/blog/hard-asset-dividend-spread-vs-treasuries-september-2026.html) — spread table with dated sources
 - [Bonds vs P2P Lending 2026](https://mbcapitalstrategiesglobal.com/blog/bonds-vs-p2p-lending-2026.html) — yield comparison with dated figures and risk trade-offs
 - [The Dividend Snowball Explained](https://mbcapitalstrategiesglobal.com/blog/dividend-snowball-explained.html) — worked reinvestment example: $10,000 at 4% yield, 5% growth, 20 years
+- [Hard Assets Investing Guide 2026](https://mbcapitalstrategiesglobal.com/blog/hard-assets-investing-guide.html) — shipping, mining, energy & pipelines; gold above $6,280/oz (+~65% YTD), dry-bulk orderbook near 10% of fleet, as of early November 2026
+- [My Real Hard-Asset Portfolio](https://mbcapitalstrategiesglobal.com/pages/portfolio.html) — real-money portfolio (Trade Republic, Scalable Capital, CapTrader via Parqet); ~€120,700, 17.5% XIRR, €4,922 net dividends over last 12 months, as of 26 November 2026
 
 ### Glossary (key terms)
 - [TCE Rate](https://mbcapitalstrategiesglobal.com/glossary/tce-rate.html) — Time-Charter Equivalent, core shipping metric
