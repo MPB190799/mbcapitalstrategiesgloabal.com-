@@ -1,0 +1,54 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/sale-and-leaseback-ship-financing-explained.html",
+ "created_at": "2026-12-15T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "structure",
+   "claim": "Owner sells ship to financier, bareboat charter back; title with owner-lessor; purchase option or obligation at end",
+   "value": "definition",
+   "source": "Quelle 1: Seward & Kissel 'Simply Speaking May 2021'; Quelle 2: Reed Smith 'Ship sale and leaseback transactions'",
+   "url": "https://maritime.sewkis.com/blog/simply-speaking-may-2021-sale-leaseback-financings-and-ship-mortgage-loans",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "tenor",
+   "claim": "Leases with purchase option at end; tenor commonly 5-10 years (Reed Smith, als Quelle genannt)",
+   "value": "5-10 years",
+   "source": "Quelle 1: Reed Smith 'Ship sale and leaseback transactions' (5-10 years, purchase option); Quelle 2: Baltic Exchange 'New world of ship sale and leaseback' (purchase option in SHIPLEASE term sheet, finance leases for long-term ship finance)",
+   "url": "https://www.reedsmith.com/our-insights/blogs/asset-finance-in-brief/102k12x/ship-sale-and-leaseback-transactions/",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "banks-retreat",
+   "claim": "Traditional lenders reduced exposure; bank finance mostly for blue-chip owners; Chinese lessors for China-built ships",
+   "value": "context",
+   "source": "Quelle 1: Seward & Kissel; Quelle 2: Reed Smith",
+   "url": "https://www.reedsmith.com/our-insights/blogs/asset-finance-in-brief/102k12x/ship-sale-and-leaseback-transactions/",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "remedy",
+   "claim": "On default lessor may terminate charter and repossess, no foreclosure auction needed",
+   "value": "remedy",
+   "source": "Quelle 1: Seward & Kissel; Quelle 2: Reed Smith ('promptly terminate the bareboat charter and readily take back possession')",
+   "url": "https://maritime.sewkis.com/blog/simply-speaking-may-2021-sale-leaseback-financings-and-ship-mortgage-loans",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "ifrs16",
+   "claim": "IFRS 16: if transfer is not a sale, seller-lessee keeps asset and records financial liability",
+   "value": "accounting",
+   "source": "Quelle 1: IFRS 16 para. 103 (IFRS Foundation); Quelle 2: KPMG Insights 'Sale and leaseback' handbook (2023)",
+   "url": "https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2023/02/isg-handbook-sale-and-leaseback.pdf",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}

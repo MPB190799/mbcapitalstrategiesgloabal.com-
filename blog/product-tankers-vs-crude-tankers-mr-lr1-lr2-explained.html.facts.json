@@ -1,0 +1,45 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/product-tankers-vs-crude-tankers-mr-lr1-lr2-explained.html",
+ "created_at": "2026-12-15T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "mr-sizes",
+   "claim": "MR1 35,000-44,999 dwt; MR2 45,000-54,999 dwt",
+   "value": "dwt ranges",
+   "source": "Quelle 1: Baltic Exchange Guide to Modern Shipping (main vessel types); Quelle 2: Kpler liquids vessel classification (MR range) / EIA MR as medium-range product tanker",
+   "url": "https://www.balticexchange.com/en/who-we-are/guide-to-modern-shipping/main-vessel-types.html",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "lr-def",
+   "claim": "LR1 = Panamax-size tanker with coated tanks; LR2 = Aframax-size tanker with coated tanks",
+   "value": "definition",
+   "source": "Quelle 1: Baltic Exchange Guide to Modern Shipping; Quelle 2: Drewry 'Flexibility wins orders: shifting from Aframax to coated Aframax' (LR2 = coated Aframax, trades clean or dirty)",
+   "url": "https://www.drewry.co.uk/maritime-research-opinion-browser/maritime-research-opinions/flexibility-wins-orders-shifting-from-aframax-to-coated-aframax",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "crude-sizes",
+   "claim": "Aframax ~90-120k, Suezmax ~120-160k, VLCC ~240-320k dwt (indicative)",
+   "value": "dwt ranges",
+   "source": "Quelle 1: Baltic Exchange Guide to Modern Shipping; Quelle 2: EIA Today in Energy 17991 (Aframax 80,000-120,000 dwt)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=17991",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "product-roles",
+   "claim": "GP/MR carry refined products over shorter distances; VLCCs carry most crude shipments",
+   "value": "role",
+   "source": "Quelle 1: EIA Today in Energy 17991; Quelle 2: Baltic Exchange tanker category (oil and oil products carriers)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=17991",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}

@@ -1,0 +1,45 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/orderbook-to-fleet-ratio-explained-shipping.html",
+ "created_at": "2026-12-15T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "bimco-17",
+   "claim": "Global orderbook 191m CGT = 17% of fleet end-Q1 2026, highest since 2011",
+   "value": "17%",
+   "source": "Quelle 1: Hellenic Shipping News (BIMCO), 10.04.2026; Quelle 2: gCaptain (BIMCO), 09.04.2026",
+   "url": "https://www.hellenicshippingnews.com/global-order-book-hits-17-year-high-amid-record-crude-tanker-contracting/",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "bimco-segments",
+   "claim": "Orderbook-to-fleet: crude tankers 22%, product tankers 19%, containers 37%, LNG 40%",
+   "value": "segment ratios",
+   "source": "Quelle 1: Hellenic Shipping News (BIMCO); Quelle 2: gCaptain (BIMCO)",
+   "url": "https://gcaptain.com/global-ship-order-book-hits-17-year-high-as-tanker-orders-surge",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "bimco-leadtime",
+   "claim": "57% of 2026 contracting so far expected to be delivered after 2028; long shipyard lead times",
+   "value": "lead time",
+   "source": "Quelle 1: Hellenic Shipping News (BIMCO); Quelle 2: gCaptain ('Long lead times, elevated newbuilding prices')",
+   "url": "https://www.hellenicshippingnews.com/global-order-book-hits-17-year-high-amid-record-crude-tanker-contracting/",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "def",
+   "claim": "Orderbook-to-fleet ratio = capacity on order / existing fleet capacity",
+   "value": "definition",
+   "source": "Quelle 1: gCaptain/BIMCO ('equivalent to 17% of the existing fleet'); Quelle 2: Hellenic Shipping News/BIMCO ('equivalent to 17% of the global fleet')",
+   "url": "https://gcaptain.com/global-ship-order-book-hits-17-year-high-as-tanker-orders-surge",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}
