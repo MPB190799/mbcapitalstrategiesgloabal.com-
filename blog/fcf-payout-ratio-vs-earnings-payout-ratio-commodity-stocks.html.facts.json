@@ -1,0 +1,27 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/fcf-payout-ratio-vs-earnings-payout-ratio-commodity-stocks.html",
+ "created_at": "2026-12-16T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "fcf-def",
+   "claim": "FCF typically = operating cash flow minus capex; no uniform definition; should not imply residual discretionary cash (mandatory debt service)",
+   "value": "definition",
+   "source": "Quelle 1: Deloitte DART Roadmap Non-GAAP 4.11 (SEC C&DI 102.07); Quelle 2: PwC Viewpoint SEC C&DI section 102 (Q 102.07)",
+   "url": "https://dart.deloitte.com/USDART/home/accounting/sec/sec-reporting-interpretations-manual/roadmap-non-gaap-financial-measures/chapter-4-non-gaap-measures-that/4-11-presentation-free-cash-flow",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "fcf-liquidity",
+   "claim": "FCF presumed liquidity measure (no per-share presentation)",
+   "value": "SEC",
+   "source": "Quelle 1: Deloitte DART 4.11; Quelle 2: PwC Viewpoint C&DI 102.07",
+   "url": "https://viewpoint.pwc.com/dt/us/en/sec/cdis/cdis_US/nongaap_financial_me__3_US/QUESTIONS_AND_ANSWERS_OF_GENERAL_APPLICABILITY/section_102_item_10e_US.html",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}

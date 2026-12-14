@@ -1,0 +1,19 @@
+{
+  "score": 14,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "en",
+  "platform": "blog",
+  "checker": "claude-thread-selfcheck",
+  "checked_at": "2026-12-17T12:00:00Z",
+  "content_sha": "395209e535807f50",
+  "hard_scan": "PASS",
+  "note": "ADSENSE-EN-AUFBAU (Marco 14.12.): jede Zahl/Definition mit 2 Quellen, Grafik per Screenshot geprueft.",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": true,
+    "ledger": "how-to-stress-test-a-cyclical-dividend.html.facts.json",
+    "allow_plausible": false,
+    "max_age_days": 14
+  }
+}

@@ -1,0 +1,54 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/ship-scrapping-fleet-age-shipping-investors.html",
+ "created_at": "2026-12-15T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "age",
+   "claim": "Median scrapping age 25-35 years (2000-2017); few under 20; tankers younger, offshore older",
+   "value": "25-35 / 20-32",
+   "source": "Quelle 1: OECD 'Ship recycling' (2019); Quelle 2: Port Economics, Management and Policy (average demolition age 20-32 years by type/market)",
+   "url": "https://www.oecd.org/science-and-technology/ship-recycling_397de00c-en",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "countercyclical",
+   "claim": "Demolition counter-cyclical; higher earnings lower likelihood of demolition",
+   "value": "mechanism",
+   "source": "Quelle 1: OECD 'Ship recycling' sect. 2.1/2.2.2; Quelle 2: Port Economics ('When freight and charter rates are high, average demolition ages are typically high')",
+   "url": "https://porteconomicsmanagement.org/ship-recycling-scrapping-demolition",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "ldt",
+   "claim": "Ships for recycling priced on lightweight tonnage (hull, machinery, equipment) x scrap price per tonne",
+   "value": "definition",
+   "source": "Quelle 1: Port Economics (lightweight = hull incl. machinery and equipment); Quelle 2: VesselsValue glossary 'Automated Demolition Value' (LDT x scrap price per ton)",
+   "url": "https://vesselsvalue.com/glossary/automated-demolition-value",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "beaching",
+   "claim": "Beaching most used, in Bangladesh, India, Pakistan",
+   "value": "method",
+   "source": "Quelle 1: OECD 'Ship recycling' sect. 2.3.4; Quelle 2: Port Economics (UNCTAD top countries Bangladesh, India, Pakistan; beaching)",
+   "url": "https://www.oecd.org/science-and-technology/ship-recycling_397de00c-en",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "hkc",
+   "claim": "Hong Kong Convention in force 26 June 2025; ships >=500 GT; IHM, recycling plan, authorised facilities; existing ships IHM by 26 June 2030",
+   "value": "26.06.2025",
+   "source": "Quelle 1: IMO press briefing 'Hong Kong Convention entry into force'; Quelle 2: Bureau Veritas newsroom (500 GT, IHM by 26 June 2030, SRP)",
+   "url": "https://www.imo.org/en/MediaCentre/PressBriefings/Pages/Hong-Kong-Convention-entry-into-force.aspx",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}
