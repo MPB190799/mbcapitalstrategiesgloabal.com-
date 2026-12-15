@@ -1,0 +1,36 @@
+{
+ "asset": "/home/mbcap/websites/EN-Seite/blog/drydocking-special-surveys-shipping-dividends.html",
+ "created_at": "2026-12-15T00:00:00Z",
+ "created_by": "Claude-Thread AdSense-EN (Marco 14.12.: Artikel direkt erstellen)",
+ "method": "Faktencheck 14.12.2026: jede Zahl/Definition mit >=2 Quellen (R14), Rechenbeispiele als Illustration gekennzeichnet, keine Kurse/Firmenzahlen.",
+ "claims": [
+  {
+   "id": "two-insp",
+   "claim": "Cargo ships >=500 GT: two bottom inspections in any five-year period, max 36 months apart, one out of water",
+   "value": "SOLAS I/10",
+   "source": "Quelle 1: UK MCA MGN 546(M) Amendment 1 (sect. 4.3); Quelle 2: UK MCA MGN 672(M) (SOLAS Ch.I Reg.10(a)(v), MSSC Regs 2015 reg 9(1)(e): out of water, intervals <=36 months)",
+   "url": "https://www.gov.uk/government/publications/mgn-546-m-amendment-1-in-water-surveys/mgn-546-m-amendment-1-in-water-surveys",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "iws",
+   "claim": "In-water surveys may replace intermediate dry docking if nearly as effective; normally ships under 15 years",
+   "value": "conditions",
+   "source": "Quelle 1: UK MCA MGN 546(M) Amendment 1 (sect. 1.9, 5); Quelle 2: UK MCA MGN 672(M) (alternate in-water surveys, up to age 15)",
+   "url": "https://www.gov.uk/government/publications/mgn-546-m-amendment-1-in-water-surveys/mgn-546-m-amendment-1-in-water-surveys",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "edd",
+   "claim": "Extended dry-docking: once in 7.5 years (90 months) for eligible ships with two consecutive in-water surveys, until age 15",
+   "value": "7.5 years",
+   "source": "Quelle 1: UK MCA MGN 672(M) sect. 4.1/8; Quelle 2: UK MCA MGN 546(M) Amendment 1 (IWS as alternative to dry docking)",
+   "url": "https://www.gov.uk/government/publications/mgn-672m-extended-dry-docking/mgn-672m-extended-dry-docking",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-14T12:00:00Z"
+  }
+ ],
+ "no_price_or_company_numbers": true
+}
