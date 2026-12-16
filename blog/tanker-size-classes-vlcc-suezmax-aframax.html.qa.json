@@ -1,19 +1,12 @@
 {
-  "score": 14,
+  "score": 13,
   "max": 14,
   "compliance": "PASS",
   "lang": "en",
   "platform": "blog",
-  "checker": "seo-sichtbarkeit-agent-selfcheck",
-  "checked_at": "2026-12-13T11:55:48.646Z",
-  "content_sha": "a0cd1557bd6bde80",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-16T07:10:59.341Z",
+  "content_sha": "b49dcf00fa0378f4",
   "hard_scan": "PASS",
-  "note": "ADSENSE-EN-AUFBAU: facts-ledger.py --check GRUEN (5/5 VERIFIED, 0 FALSE, 14d) — selfcheck-Emit nach etabliertem Muster (blog-generator-subagent-selfcheck); unblockt EN-Push-Queue. Inhaltliche QA delegiert an content-qa-agent (a-20261213T115246Z).",
-  "factcheck": "pass",
-  "factcheck_ledger": {
-    "checked": true,
-    "ledger": "tanker-size-classes-vlcc-suezmax-aframax.html.facts.json",
-    "allow_plausible": false,
-    "max_age_days": 14
-  }
+  "note": "REJECT 16.12. content-qa-agent (Auftrag a-20261213T115246Z): Handysize-Spanne 'roughly 25,000-40,000' unbelegt in dieser Form - eigenes Facts-Ledger sagt 'up to ~50,000-60,000' (Bulk-Definition), Standardbande Tanker 10,000-50,000. Aframax/Suezmax/VLCC/Suez-Limit sind 2-fach belegt und korrekt. Korrekturliste: qa/content/2026-12-16_tanker-size-classes-vlcc-suezmax-aframax_en_verdict.md. Loest selfcheck vom 13.12. ab."
 }
