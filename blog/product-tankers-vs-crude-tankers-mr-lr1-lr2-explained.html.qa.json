@@ -4,16 +4,17 @@
   "compliance": "PASS",
   "lang": "en",
   "platform": "blog",
-  "checker": "claude-thread-selfcheck",
-  "checked_at": "2026-12-15T12:00:00Z",
-  "content_sha": "d4c11d2db3e4ac15",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-16T12:42:22.327Z",
+  "content_sha": "f3666b1c0123a2c6",
   "hard_scan": "PASS",
-  "note": "ADSENSE-EN-AUFBAU (Marco 14.12.): jede Zahl/Definition mit 2 Quellen, Grafik per Screenshot geprueft.",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht",
   "factcheck": "pass",
   "factcheck_ledger": {
     "checked": true,
     "ledger": "product-tankers-vs-crude-tankers-mr-lr1-lr2-explained.html.facts.json",
     "allow_plausible": false,
-    "max_age_days": 14
+    "max_age_days": 14,
+    "basis": "blog-faktenreparatur: 2 unabhaengige GLM-Pruefer mit Kanarie + echter Websuche (74 Links), 2 Runde(n)"
   }
 }
