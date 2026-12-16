@@ -515,7 +515,10 @@ def main():
         # ab der 3. Verifikation desselben Blockers am selben Tag beendet sich der Guard mit
         # Exit 4 und STOPP-Anweisung, statt erneut "Blocker bestätigt" zu liefern.
         # Reset bei geänderter Datei (anderes SHA) — ein reparierter Artikel darf neu geprüft werden.
-        WD_STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "output", "data", "r23-wiederholungen.json")
+        # R23_WD_STATE (14.12.2026, a-20261213T233554Z): Tests/Isolationsläufe legen den Zähler
+        # woanders ab — sonst zählte die guard-fixtures-Suite ihre eigenen Fixtures gegen das
+        # LIVE-Statefile und lief nach 2 Läufen selbst in Exit 4 (GUARD-FIXTURES ROT).
+        WD_STATE = os.environ.get("R23_WD_STATE") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "output", "data", "r23-wiederholungen.json")
         wd_state_path = os.path.normpath(WD_STATE)
         try:
             wd = json.load(open(wd_state_path, encoding="utf-8")) if os.path.isfile(wd_state_path) else {}
