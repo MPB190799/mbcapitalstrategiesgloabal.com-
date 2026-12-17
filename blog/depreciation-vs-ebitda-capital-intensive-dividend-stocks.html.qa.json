@@ -4,16 +4,17 @@
   "compliance": "PASS",
   "lang": "en",
   "platform": "blog",
-  "checker": "claude-thread-selfcheck",
-  "checked_at": "2026-12-16T12:00:00Z",
-  "content_sha": "894d85a133901926",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-17T12:42:36.430Z",
+  "content_sha": "a106233402a7ad22",
   "hard_scan": "PASS",
-  "note": "ADSENSE-EN-AUFBAU (Marco 14.12.): jede Zahl/Definition mit 2 Quellen, Grafik per Screenshot geprueft.",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht",
   "factcheck": "pass",
   "factcheck_ledger": {
     "checked": true,
     "ledger": "depreciation-vs-ebitda-capital-intensive-dividend-stocks.html.facts.json",
     "allow_plausible": false,
-    "max_age_days": 14
+    "max_age_days": 14,
+    "basis": "blog-faktenreparatur: 2 unabhaengige GLM-Pruefer mit Kanarie + echter Websuche (33 Links), 1 Runde(n)"
   }
 }
