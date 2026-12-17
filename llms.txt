@@ -1,6 +1,6 @@
 # MB Capital Strategies — International Edition
 
-> Last updated: 2026-12-02 · Canonical domain: https://mbcapitalstrategiesglobal.com
+> Last updated: 2026-12-17 · Canonical domain: https://mbcapitalstrategiesglobal.com
 
 > English-language hard-asset dividend research from Marco Bozem's real portfolio. Sister site to https://mbcapitalstrategies.com (German original). Focus sectors: shipping, mining, upstream energy, midstream pipelines, BDCs, REITs.
 
@@ -28,6 +28,9 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [Snowball YoC Pro](https://mbcapitalstrategiesglobal.com/tools/snowball-yoc-pro.html) — Yield-on-Cost compounding
 - [Financial Freedom Calculator](https://mbcapitalstrategiesglobal.com/tools/financial-freedom.html)
 - [Shipping Cashflow Calculator](https://mbcapitalstrategiesglobal.com/tools/shipping-cashflow.html) — TCE-based
+- [Dividend Snowball Calculator](https://mbcapitalstrategiesglobal.com/tools/dividend-snowball.html) — Compound Dividends Free 2026
+- [Yield on Cost Calculator](https://mbcapitalstrategiesglobal.com/tools/yield-on-cost.html) — What Is a Good YOC?
+- [Dividend Calculators Hub](https://mbcapitalstrategiesglobal.com/pages/calculators.html) — YOC, Snowball & DRIP Tools
 
 ### Sector Hubs
 - [Tanker Stocks Overview](https://mbcapitalstrategiesglobal.com/pages/tanker-stocks.html)
@@ -38,6 +41,14 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [Midstream Pipelines](https://mbcapitalstrategiesglobal.com/pages/pipelines.html)
 - [Hard-Asset Guide](https://mbcapitalstrategiesglobal.com/pages/hard-asset-guide.html)
 - [Commodity Supercycle 2025-2030](https://mbcapitalstrategiesglobal.com/pages/supercycles.html)
+- [Shipping Stocks 2026](https://mbcapitalstrategiesglobal.com/pages/shipping.html) — Tanker & LNG Dividends Ranked (8–15% Yield)
+
+### ETFs
+- [Water ETF Comparison 2026](https://mbcapitalstrategiesglobal.com/pages/water-etfs.html) — The Best UCITS ETFs
+
+### Tax & International Investors
+- [Foreign Dividend Withholding Tax: US Investors](https://mbcapitalstrategiesglobal.com/pages/foreign-dividend-withholding-tax-us-investors.html) — Rates & Forms Guide 2026
+- [How International Investors Get Taxed on Shipping Dividends](https://mbcapitalstrategiesglobal.com/pages/international-investors-taxed-shipping-dividends.html)
 
 ### Best-of Lists
 - [Best Tanker Stocks 2026](https://mbcapitalstrategiesglobal.com/pages/best-tanker.html)
@@ -72,6 +83,8 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [Free Cash Flow](https://mbcapitalstrategiesglobal.com/glossary/free-cash-flow.html) — Dividend sustainability basis
 - [Natural Gas Investing 2026](https://mbcapitalstrategiesglobal.com/glossary/nat-gas-investing.html) — LNG, midstream MLPs (Williams, MPLX, Crestwood), dividend yields, updated June 2026
 - [Top 10 LNG Tanker Companies 2026](https://mbcapitalstrategiesglobal.com/glossary/lng-tanker-companies.html) — FLEX LNG, Golar LNG, GasLog & CMB.Tech ranked: fleet sizes, charter coverage, dividend yields
+- [Dayrate](https://mbcapitalstrategiesglobal.com/glossary/dayrate.html) — Tanker Earnings Per Day
+- [P2P Lending 2026](https://mbcapitalstrategiesglobal.com/glossary/p2p-lending.html) — Debitum, Mintos & Top Platforms Compared
 - [TCE Rate & VLGC Charter Rates 2026](https://mbcapitalstrategiesglobal.com/pages/tce-rate-shipping.html) — time charter equivalent converts voyage revenue to daily rates; drives tanker & LPG dividends
 
 ### About + Trust
