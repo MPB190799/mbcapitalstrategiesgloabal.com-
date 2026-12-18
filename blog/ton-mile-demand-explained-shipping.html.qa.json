@@ -4,16 +4,17 @@
   "compliance": "PASS",
   "lang": "en",
   "platform": "blog",
-  "checker": "claude-thread-selfcheck",
-  "checked_at": "2026-12-14T12:00:00Z",
-  "content_sha": "521a5190c0c258f8",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-18T02:43:01.333Z",
+  "content_sha": "ad433243d5a1e9da",
   "hard_scan": "PASS",
-  "note": "ADSENSE-EN-AUFBAU (Marco 14.12.): jede Zahl/Definition mit 2 Quellen, Grafik per Screenshot geprueft.",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht",
   "factcheck": "pass",
   "factcheck_ledger": {
     "checked": true,
     "ledger": "ton-mile-demand-explained-shipping.html.facts.json",
     "allow_plausible": false,
-    "max_age_days": 14
+    "max_age_days": 14,
+    "basis": "blog-faktenreparatur: 2 unabhaengige GLM-Pruefer mit Kanarie + echter Websuche (57 Links), 1 Runde(n)"
   }
 }
