@@ -4,16 +4,17 @@
   "compliance": "PASS",
   "lang": "en",
   "platform": "blog",
-  "checker": "claude-thread-selfcheck",
-  "checked_at": "2026-12-17T12:00:00Z",
-  "content_sha": "d4b87d24e4d50acd",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-18T02:42:17.917Z",
+  "content_sha": "7a0ce68d9e41887b",
   "hard_scan": "PASS",
-  "note": "ADSENSE-EN-AUFBAU (Marco 14.12.): jede Zahl/Definition mit 2 Quellen, Grafik per Screenshot geprueft.",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht",
   "factcheck": "pass",
   "factcheck_ledger": {
     "checked": true,
     "ledger": "containership-owners-vs-tanker-bulker-dividends.html.facts.json",
     "allow_plausible": false,
-    "max_age_days": 14
+    "max_age_days": 14,
+    "basis": "blog-faktenreparatur: 2 unabhaengige GLM-Pruefer mit Kanarie + echter Websuche (45 Links), 1 Runde(n)"
   }
 }
