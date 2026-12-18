@@ -4,16 +4,17 @@
   "compliance": "PASS",
   "lang": "en",
   "platform": "blog",
-  "checker": "claude-thread-selfcheck",
-  "checked_at": "2026-12-14T12:00:00Z",
-  "content_sha": "4e57df75848f6765",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-18T12:42:18.228Z",
+  "content_sha": "95b9f3d160c74da5",
   "hard_scan": "PASS",
-  "note": "ADSENSE-EN-AUFBAU (Marco 14.12.): jede Zahl/Definition mit 2 Quellen, Grafik per Screenshot geprueft.",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht",
   "factcheck": "pass",
   "factcheck_ledger": {
     "checked": true,
     "ledger": "imo-eexi-cii-rules-what-shipping-investors-need-to-know.html.facts.json",
     "allow_plausible": false,
-    "max_age_days": 14
+    "max_age_days": 14,
+    "basis": "blog-faktenreparatur: 2 unabhaengige GLM-Pruefer mit Kanarie + echter Websuche (70 Links), 2 Runde(n)"
   }
 }
