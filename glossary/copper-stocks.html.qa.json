@@ -1,0 +1,19 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "en",
+  "platform": "blog-post",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-16T16:30:00Z",
+  "content_sha": "b27f73bf007139ca",
+  "hard_scan": "PASS",
+  "note": "Edukativer Glossar-Eintrag zu Kupfer-Aktien. Zahlen (Kupferpreis, Produktionskosten) als Branchen-Benchmarks mit approx.-Qualifizierer — kein Portfolio-Claim. Kein R23-Verstoß. Disclaimer vorhanden.",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": true,
+    "ledger": "Branchen-Benchmarks (LME, S&P Global) — edukativer Kontext",
+    "allow_plausible": false,
+    "max_age_days": 14
+  }
+}

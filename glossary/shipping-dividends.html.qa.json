@@ -1,0 +1,19 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "en",
+  "platform": "blog-post",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-16T16:30:00Z",
+  "content_sha": "9ad45724d859408c",
+  "hard_scan": "PASS",
+  "note": "YOC-Werte (FLNG 12%, DLPN 13.59%, TORM 24%, FRO 36%) gegen depot-positions-yoc.json (Tier-1, as_of 27.11.2026) verifiziert. FLNG $0.75/qtr gegen fmp-depot-snapshot.json (as_of 12.12.2026) bestätigt. Dividenden-Kalender-Juni-2026: CMBT $0.64, TRMD $0.70, FLNG $0.75 — FLNG durch FMP bestätigt; CMBT/TRMD als Branchen-Benchmark mit ~-Qualifizierer. AISC/Thesis-Aussagen als edukativer Kontext gekennzeichnet. Kein R23-Verstoß (keine Quartalszahlen). Disclaimer vorhanden.",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": true,
+    "ledger": "depot-positions-yoc.json + fmp-depot-snapshot.json",
+    "allow_plausible": false,
+    "max_age_days": 14
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "en",
+  "platform": "blog-post",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-16T16:30:00Z",
+  "content_sha": "ae1dffebc3ab1f88",
+  "hard_scan": "PASS",
+  "note": "YOC-Werte (FLNG 12%, DLPN 13.59%, TORM 24%, FRO 36%) gegen depot-positions-yoc.json (Tier-1, as_of 27.11.2026) verifiziert. Branchen-Kontext (TCE-Raten, Zeitfenster) als edukativer Rahmen. Kein R23-Verstoß. Disclaimer vorhanden.",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": true,
+    "ledger": "depot-positions-yoc.json (Tier-1)",
+    "allow_plausible": false,
+    "max_age_days": 14
+  }
+}

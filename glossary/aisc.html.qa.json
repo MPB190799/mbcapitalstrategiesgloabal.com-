@@ -1,0 +1,19 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "en",
+  "platform": "blog-post",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-16T16:30:00Z",
+  "content_sha": "aae805229e763923",
+  "hard_scan": "PASS",
+  "note": "Edukativer Glossar-Eintrag zu AISC. Zahlen (B2Gold $1450-1550, Barrick $1400-1500, Newmont $1440-1540) als Branchen-Benchmarks 2025 mit approx.-Qualifizierer — kein Portfolio-Claim. Formel-Beispiele (Gold $3000, AISC $1400) sind mathematische Illustrationen, keine Fakten-Claims. Goldpreis ~$2300+ als aktuelle Marktbeobachtung. Kein R23-Verstoß. Disclaimer vorhanden.",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": true,
+    "ledger": "Branchen-Benchmarks (World Gold Council, S&P Global) — edukativer Kontext",
+    "allow_plausible": false,
+    "max_age_days": 14
+  }
+}
