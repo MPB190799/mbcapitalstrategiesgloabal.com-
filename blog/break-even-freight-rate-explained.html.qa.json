@@ -4,16 +4,17 @@
   "compliance": "PASS",
   "lang": "en",
   "platform": "blog",
-  "checker": "seo-sichtbarkeit-agent-selfcheck",
-  "checked_at": "2026-12-13T13:06:17.133Z",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-19T02:42:38.873Z",
   "content_sha": "4c899b8bf2903da6",
   "hard_scan": "PASS",
-  "note": "",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht",
   "factcheck": "pass",
   "factcheck_ledger": {
     "checked": true,
     "ledger": "break-even-freight-rate-explained.html.facts.json",
     "allow_plausible": false,
-    "max_age_days": 14
+    "max_age_days": 14,
+    "basis": "blog-faktenreparatur: 2 unabhaengige GLM-Pruefer mit Kanarie + echter Websuche (45 Links), 1 Runde(n)"
   }
 }
