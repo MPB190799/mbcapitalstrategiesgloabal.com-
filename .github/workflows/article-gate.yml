@@ -1,0 +1,53 @@
+# Artikel-Gate für direkte Pushes auf main (Flotte).
+#
+# WARUM (Vorfall 20.12.2026): Die Flotte pusht direkt auf main, der PR-Check greift dort nicht.
+# Der VLCC-Artikel ging verwaist live, mit vier Links auf noindex-Seiten, ohne Quellenlink und
+# mit einer FAQ, die nicht im Text stand — bei "14/14 PASS" im Prüf-Sidecar.
+#
+# Ein Workflow kann einen Push nicht verhindern. Er macht den Verstoß aber sofort sichtbar
+# (roter Lauf + GitHub-Benachrichtigung). Die eigentliche Sperre ist der Aufruf VOR dem Push:
+#   python3 .github/scripts/article-gate.py blog/<neu>.html      (Pflicht, siehe .claude/CLAUDE.md)
+#
+# Neue Artikel: Verstöße = rot. Geänderte Altartikel: nur Warnungen (Altlasten, kein Dauerrot).
+name: Artikel-Gate
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'blog/**.html'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Neue und geänderte Artikel ermitteln
+        id: changed
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            BEFORE=$(git rev-parse HEAD~1)
+          fi
+          added=$(git diff --name-only --diff-filter=A "$BEFORE" HEAD -- 'blog/*.html' | tr '\n' ' ')
+          modified=$(git diff --name-only --diff-filter=MR "$BEFORE" HEAD -- 'blog/*.html' | tr '\n' ' ')
+          echo "added=$added" >> "$GITHUB_OUTPUT"
+          echo "modified=$modified" >> "$GITHUB_OUTPUT"
+          echo "Neu: ${added:-–} | Geändert: ${modified:-–}"
+
+      - name: Geänderte Artikel (nur Warnungen)
+        if: steps.changed.outputs.modified != ''
+        run: python3 .github/scripts/article-gate.py --lenient ${{ steps.changed.outputs.modified }}
+
+      - name: Neue Artikel (Verstoß = rot)
+        if: steps.changed.outputs.added != ''
+        run: python3 .github/scripts/article-gate.py ${{ steps.changed.outputs.added }}
