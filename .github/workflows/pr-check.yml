@@ -52,3 +52,12 @@ jobs:
       - name: R23 - kein Quartalsdetail vor Ablauf der Sperrfrist
         if: steps.changed.outputs.files != ''
         run: python3 .github/scripts/r23-guard.py --files ${{ steps.changed.outputs.files }}
+
+      # Artikel-Gate (20.12.2026): Flottenregeln 2-7 mechanisch pruefen - verwaiste Artikel, Links auf noindex,
+      # fehlende Quellenlinks, FAQ nicht aus dem Text. Neue Artikel blockieren, geaenderte Altartikel warnen nur.
+      - name: Artikel-Gate - neue Blog-Artikel
+        run: |
+          added=$(git diff --name-only --diff-filter=A "origin/${{ github.base_ref }}...HEAD" -- 'blog/*.html' | tr '\n' ' ')
+          modified=$(git diff --name-only --diff-filter=MR "origin/${{ github.base_ref }}...HEAD" -- 'blog/*.html' | tr '\n' ' ')
+          [ -z "$modified" ] || python3 .github/scripts/article-gate.py --lenient $modified
+          [ -z "$added" ] || python3 .github/scripts/article-gate.py $added

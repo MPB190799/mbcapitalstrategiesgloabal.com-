@@ -47,6 +47,17 @@ am meisten; massenhaft erzeugte Seiten ohne Mehrwert gelten als Spam („scaled 
 KI-Texte vor Veröffentlichung manuell faktenprüfen; keine Seiten pro Suchvariante. FAQ-Rich-Results
 gibt es seit 07.05.2026 nicht mehr, `llms.txt` ignoriert Google — beides ist kein Ranking-Hebel.
 
+**10. Pflicht vor jedem Push eines neuen Artikels (seit 20.12.2026):**
+`python3 .github/scripts/article-gate.py blog/<neu>.html` muss mit Exit 0 enden — sonst NICHT pushen.
+Prüft mechanisch Regeln 2–7: Archiv-Eintrag in `pages/blog.html` + mind. ein weiterer eingehender Link,
+keine Links auf `noindex`-/Redirect-Seiten, externe Quelle bei Kennzahlen, Zahlen in Title/Meta = Text,
+FAQ sichtbar und aus dem Text, keine Prozess-Spuren. Anlass: VLCC-Artikel vom 20.12. ging mit 10 Verstößen
+live, obwohl das Sidecar „14/14 PASS“ meldete. Ein Sidecar mit `factcheck: pass` und Ledger
+`checked: false` ist KEIN Beleg — Zahlen gegen die Originalquelle prüfen und diese verlinken.
+Fachlich: Reederei nur als Profiteur einer Rate nennen, wenn sie die Schiffsklasse auch betreibt
+(TORM und Scorpio Tankers = Produktentanker, keine VLCCs). `.github/workflows/article-gate.yml` meldet
+Verstöße nach direkten Pushes auf `main` (rot), kann den Push aber nicht verhindern.
+
 **Automatisch abgesichert (läuft vor jedem Deploy, `.claude/scripts/post-publish.sh`):**
 `fix-names.py` → `add-sources.py` (EN-Seite: über `.github/workflows/post-publish.yml`, das Ergebnis wird zurück-committet). Das ersetzt die Regeln oben NICHT,
 sondern fängt nur bekannte Fehler ab.
