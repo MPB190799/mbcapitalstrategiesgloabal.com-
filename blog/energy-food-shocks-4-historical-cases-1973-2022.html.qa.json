@@ -1,0 +1,19 @@
+{
+  "score": 14,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "en",
+  "platform": "blog",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-21T11:41:09.161Z",
+  "content_sha": "7385cb1afd363543",
+  "hard_scan": "PASS",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht, Belegbuch je Kennzahl",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": true,
+    "ledger": "energy-food-shocks-4-historical-cases-1973-2022.html.facts.json",
+    "allow_plausible": true,
+    "max_age_days": 14
+  }
+}

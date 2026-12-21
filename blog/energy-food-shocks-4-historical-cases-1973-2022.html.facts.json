@@ -1,0 +1,147 @@
+{
+ "asset": "energy-food-shocks-4-historical-cases-1973-2022.html",
+ "created_at": "2026-12-21T11:41:09Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "According to the Federal Reserve History essay on the oil shock, the production cuts nearly quadrupled the oil price, from $2.90 a barrel before the embargo to $11.65 in January 1974.",
+   "value": "$2.90",
+   "source": "federalreservehistory.org, globaloilshock.com, google.com",
+   "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+   "urls": [
+    "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+    "https://globaloilshock.com/en/data/oil-shocks-compared",
+    "https://www.google.com/goto?url=CAEScgHEIkXXlaAEFqjmybAQ4cYkOmiTdXbF92uCaCFharD9qv6Eea6aIs8HM89dV6GCZX2CkYjkz6QQ-OO4AAJ4i7i0k069y2Y9hrL9q30aQ3ff5IV_VXMMSEL4UXoUfqlzcjUOdF_RvD_ULdkN4tQ0OCvQOQ&gsessionid=wWsjiw9vIHAEhUh-V5KAtc1IFu8De9X3mQrgh-lxnlsOSKP_hzzYWw",
+    "https://www.kucoin.com/blog/four-major-global-oil-crises-comparative-analysis"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T11:41:09Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "According to the Federal Reserve History essay on the oil shock, the production cuts nearly quadrupled the oil price, from $2.90 a barrel before the embargo to $11.65 in January 1974.",
+   "value": "$11.65",
+   "source": "federalreservehistory.org, globaloilshock.com, google.com",
+   "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+   "urls": [
+    "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+    "https://globaloilshock.com/en/data/oil-shocks-compared",
+    "https://www.google.com/goto?url=CAEScgHEIkXXlaAEFqjmybAQ4cYkOmiTdXbF92uCaCFharD9qv6Eea6aIs8HM89dV6GCZX2CkYjkz6QQ-OO4AAJ4i7i0k069y2Y9hrL9q30aQ3ff5IV_VXMMSEL4UXoUfqlzcjUOdF_RvD_ULdkN4tQ0OCvQOQ&gsessionid=wWsjiw9vIHAEhUh-V5KAtc1IFu8De9X3mQrgh-lxnlsOSKP_hzzYWw",
+    "https://www.kucoin.com/blog/four-major-global-oil-crises-comparative-analysis"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T11:41:09Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "Inflation, already high, accelerated further, and US stocks went through one of the worst bear markets of the post-war era in 1973–74.",
+   "value": "74",
+   "source": "federalreservehistory.org, globaloilshock.com, google.com",
+   "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+   "urls": [
+    "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+    "https://globaloilshock.com/en/data/oil-shocks-compared",
+    "https://www.google.com/goto?url=CAES0gEBxCJF15gIK2qTvK-VPSSwGVFcVYGTWAEpTFj6lVgQ46dz9yrMfmbXO-44dXBUZ9RAjeXIIBj3kAX7aef9vQ67zShbyraldfTgpGhUbOGXKyhHT7jZtoKl3tzI5BIq4IOwKN7Qktgi9JU55BjE8yHJbFUiWxTICuAc7qj1x2cIdLPwHdxVtbyjc1KGsdYQsR0uyitZvQI1Ys5DKJR9UY03wiZY-mMQ3z8JEVhAqc8SKwQWoyRV8iCrI4K9EAhm83geLQn1R3xgf00cHtA4S5UHtxQ&gsessionid=zH4IHW6r4aEIJfGLCyx21FXFzocsSqhVSdIHoW2dZPJFJyd9UICR_A",
+    "https://www.simianx.ai/stories/how-long-every-bear-market-took-to-recover-1929-2022",
+    "https://enhance.group/insights/maximum-drawdown-risk-measure"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T11:41:09Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "Case 3: The Arab Spring of 2010/11\n\nIn the summer of 2010, a severe drought slashed Russia's wheat harvest, and Russia banned grain exports.",
+   "value": "11",
+   "source": "google.com, jstor.org, ers.usda.gov",
+   "url": "https://www.google.com/goto?url=CAESmwEBxCJF16qtWCrbR_pS720HxkAOc_joyUVKboiEpvEOmZEkFCDQoK3SRpQb2zA3-g5e2VFE9cBodSiXTINbDHUpHkm5HJshRV-DVNfrVvxR_yhE9xnQHKVbQP2IKrGUrgOvbmSVIJgJ7QAHxJscmICtlJtiAf0RyZcSW1sEm-rOoBvA-QO9e4E6ZcRpvcGlcGp2oSkNZ6V_wBNApA&gsessionid=zH4IHW6r4aEIJfGLCyx21FXFzocsSqhVSdIHoW2dZPJFJyd9UICR_A",
+   "urls": [
+    "https://www.google.com/goto?url=CAESmwEBxCJF16qtWCrbR_pS720HxkAOc_joyUVKboiEpvEOmZEkFCDQoK3SRpQb2zA3-g5e2VFE9cBodSiXTINbDHUpHkm5HJshRV-DVNfrVvxR_yhE9xnQHKVbQP2IKrGUrgOvbmSVIJgJ7QAHxJscmICtlJtiAf0RyZcSW1sEm-rOoBvA-QO9e4E6ZcRpvcGlcGp2oSkNZ6V_wBNApA&gsessionid=zH4IHW6r4aEIJfGLCyx21FXFzocsSqhVSdIHoW2dZPJFJyd9UICR_A",
+    "https://www.jstor.org/stable/44157694",
+    "https://www.ers.usda.gov/amber-waves/2011/september/commodity-price-spike",
+    "https://www.bls.gov/schedule/news_release/cpi.htm",
+    "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T11:41:09Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "Case 4: The Black Sea Shock of 2022\n\nAfter Russia's invasion of Ukraine, the FAO Food Price Index averaged 159.3 points in March 2022 and world food commodity prices reached their highest levels ever (FAO, April 2022).",
+   "value": "159.3",
+   "source": "fao.org",
+   "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-posts-significant-leap-in-march/en",
+   "urls": [
+    "https://www.fao.org/newsroom/detail/fao-food-price-index-posts-significant-leap-in-march/en"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-21T11:41:09Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "According to the FAO, Russia and Ukraine together accounted for around 30 percent of global wheat exports and 20 percent of maize exports over the previous three years.",
+   "value": "30",
+   "source": "swanglobalinvestments.com, fao.org, youtube.com",
+   "url": "https://www.swanglobalinvestments.com/wp-content/uploads/2018/05/white-paper-math-matters-rethinking-investment-returns-full-version-by-micah-wakefield_-swan-global-investments-tt.pdf",
+   "urls": [
+    "https://www.swanglobalinvestments.com/wp-content/uploads/2018/05/white-paper-math-matters-rethinking-investment-returns-full-version-by-micah-wakefield_-swan-global-investments-tt.pdf",
+    "https://www.fao.org/4/i0100e/i0100e.pdf",
+    "https://www.youtube.com/@MBCapitalStrategiesGlobal/search",
+    "https://www.marketswiki.com/wiki/Russian_Wheat_Crisis_of_2010",
+    "https://www.rbcdirectinvesting.com/learn/en/di/hubs/now-and-noteworthy/article/year-end-financial-checklist/mx0finc0"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T11:41:09Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "According to the FAO, Russia and Ukraine together accounted for around 30 percent of global wheat exports and 20 percent of maize exports over the previous three years.",
+   "value": "20",
+   "source": "kvia.com, en.wikipedia.org, simianx.ai",
+   "url": "https://kvia.com/stacker-business-economy/2026/08/12/every-major-stock-market-correction-since-1950-and-how-long-recovery-took",
+   "urls": [
+    "https://kvia.com/stacker-business-economy/2026/08/12/every-major-stock-market-correction-since-1950-and-how-long-recovery-took",
+    "https://en.wikipedia.org/wiki/Closing_milestones_of_the_S%26P_500",
+    "https://www.simianx.ai/stories/how-long-every-bear-market-took-to-recover-1929-2022",
+    "https://eco3min.fr/en/every-sp500-crash-since-1950",
+    "https://www.cantonrep.com/story/news/2010/08/07/russia-bans-grain-exports-amid/42638983007"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T11:41:09Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "A year after the peak, the FAO index averaged 126.9 points in March 2023, 20.5 percent below its March 2022 peak (FAO, April 2023).",
+   "value": "126.9",
+   "source": "fao.org",
+   "url": "https://www.fao.org/newsroom/detail/benchmark-for-world-food-commodity-prices-fall-in-march-for-the-twelfth-month-in-a-row",
+   "urls": [
+    "https://www.fao.org/newsroom/detail/benchmark-for-world-food-commodity-prices-fall-in-march-for-the-twelfth-month-in-a-row"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-21T11:41:09Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "A year after the peak, the FAO index averaged 126.9 points in March 2023, 20.5 percent below its March 2022 peak (FAO, April 2023).",
+   "value": "20.5",
+   "source": "fao.org, iea.org",
+   "url": "https://www.fao.org/newsroom/detail/benchmark-for-world-food-commodity-prices-fall-in-march-for-the-twelfth-month-in-a-row",
+   "urls": [
+    "https://www.fao.org/newsroom/detail/benchmark-for-world-food-commodity-prices-fall-in-march-for-the-twelfth-month-in-a-row",
+    "https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T11:41:09Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}
