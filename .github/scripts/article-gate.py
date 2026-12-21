@@ -34,8 +34,15 @@ import re
 import sys
 
 ROOT = os.getcwd()
-SITE = "https://mbcapitalstrategiesglobal.com"
-ARCHIVE = "pages/blog.html"
+# Seite und Archiv aus dem Repo selbst (21.12.2026), damit dieselbe Datei auf EN und DE laeuft:
+# EN = pages/blog.html, DE = blog/archiv.html.
+_cname = os.path.join(ROOT, "CNAME")
+SITE = "https://" + (open(_cname).read().strip() if os.path.isfile(_cname) else "mbcapitalstrategiesglobal.com")
+ARCHIVE = "pages/blog.html" if os.path.isfile(os.path.join(ROOT, "pages/blog.html")) else "blog/archiv.html"
+# Rechtliche Pflichtseiten sind absichtlich noindex und muessen trotzdem verlinkt sein
+# (Kuendigungsbutton § 312k BGB, Widerruf, AGB). Links darauf sind kein Regel-6-Verstoss.
+PFLICHT_NOINDEX = {"vertraege-kuendigen.html", "vertrag-widerrufen.html", "widerrufsbelehrung.html", "agb.html",
+                   "impressum.html", "datenschutz.html", "datenschutzerklaerung.html", "404.html"}
 
 # Externe Links, die KEINE Quelle sind (wie in .claude/scripts/add-sources.py)
 NOT_SOURCE = re.compile(
@@ -152,7 +159,7 @@ def check(path):
                 external.add(h)
             continue
         tsrc = read(t) if t.endswith((".html", ".htm")) else None
-        if tsrc and blocked(tsrc):
+        if tsrc and blocked(tsrc) and t not in PFLICHT_NOINDEX:
             bad.add("/" + t)
     for t in sorted(bad):
         err.append(f"Regel 6: interner Link auf noindex-/Redirect-Seite {t}")
