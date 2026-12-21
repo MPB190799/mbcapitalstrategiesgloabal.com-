@@ -43,6 +43,16 @@ ARCHIVE = "pages/blog.html" if os.path.isfile(os.path.join(ROOT, "pages/blog.htm
 # (Kuendigungsbutton § 312k BGB, Widerruf, AGB). Links darauf sind kein Regel-6-Verstoss.
 PFLICHT_NOINDEX = {"vertraege-kuendigen.html", "vertrag-widerrufen.html", "widerrufsbelehrung.html", "agb.html",
                    "impressum.html", "datenschutz.html", "datenschutzerklaerung.html", "404.html"}
+# Bewusst noindex gestellte Seiten, die verlinkt bleiben duerfen (Entscheidung Marco 21.12.2026):
+# eine Datei je Repo, ein repo-relativer Pfad pro Zeile (z. B. blog/x.html), # = Kommentar.
+# Links darauf sind nur noch Warnung, kein Regel-6-Verstoss.
+_ok = os.path.join(ROOT, ".github/scripts/article-gate-noindex-ok.txt")
+NOINDEX_OK = set()
+if os.path.isfile(_ok):
+    for _z in open(_ok, encoding="utf-8"):
+        _z = _z.split("#", 1)[0].strip().lstrip("/")
+        if _z:
+            NOINDEX_OK.add(_z)
 
 # Externe Links, die KEINE Quelle sind (wie in .claude/scripts/add-sources.py)
 NOT_SOURCE = re.compile(
@@ -162,7 +172,10 @@ def check(path):
         if tsrc and blocked(tsrc) and t not in PFLICHT_NOINDEX:
             bad.add("/" + t)
     for t in sorted(bad):
-        err.append(f"Regel 6: interner Link auf noindex-/Redirect-Seite {t}")
+        if t.lstrip("/") in NOINDEX_OK:
+            warn.append(f"Regel 6: Link auf bewusst noindex gestellte Seite {t} (Ausnahme laut article-gate-noindex-ok.txt)")
+        else:
+            err.append(f"Regel 6: interner Link auf noindex-/Redirect-Seite {t}")
 
     # 3) Quellen
     if KPI.search(text) and not external:
