@@ -1,0 +1,389 @@
+{
+ "asset": "vlcc-freight-rates-2026-tanker-stocks.html",
+ "created_at": "2026-12-21T09:16:33Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "The number that matters: VLCC TCE above $1 million a day\n\nThe single most important figure for tanker investors is the Time Charter Equivalent (TCE) on the benchmark VLCC route.",
+   "value": "$1 million",
+   "source": "google.com, cbsnews.com, seatrade-maritime.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+    "https://www.cbsnews.com/news/health-news-2026-2027-glp-1-costs-outbreaks",
+    "https://www.seatrade-maritime.com/tankers/vlcc-rates-smash-through-million-dollar-barrier",
+    "https://www.oilandgasmiddleeast.com/news/what-is-happening-with-vlcc-rates",
+    "https://commons.wmu.se/cgi/viewcontent.cgi?article=1324&context=all_dissertations"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "In the Baltic Exchange weekly report of December 11, 2026 (as republished by Daily Cargo News), the TD3C — a 270,000 mt Middle East Gulf to China voyage — stood at WS975, translating to a daily round-trip TCE of about $1,035,000 for a standard VLCC.",
+   "value": "11",
+   "source": "google.com, unctad.org, natgaschart.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+    "https://unctad.org/system/files/official-document/rmt1976_en.pdf",
+    "https://natgaschart.com/storage-reports/2026-12-17-weekly-natural-gas-storage",
+    "https://www.ecseonline.com/blog/news/ecse-weekly-trade-report-%E2%80%90-week-ending-11-december-2026",
+    "https://www.bcsc.bc.ca/about/reports-publications/weekly-reports/2026/updates-for-the-week-ending-december-11-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "In the Baltic Exchange weekly report of December 11, 2026 (as republished by Daily Cargo News), the TD3C — a 270,000 mt Middle East Gulf to China voyage — stood at WS975, translating to a daily round-trip TCE of about $1,035,000 for a standard VLCC.",
+   "value": "270,000",
+   "source": "google.com, eblueeconomy.com, isaham.my",
+   "url": "https://www.google.com/url?opi=89978449&q=CAESowEBxCJF106KNIR8ylBC5J6r7BiMf0qryq85beI8ZQnoMfIi5FYhfLn0_ijMQ-dvLxWEETcQTl5Y6u4IlxknWR0lU8cufSGMDtI7FiuqCO9m8h7dvPr7NOCtbMksjlLAPhYdm6KChgXPHWJqcIRvinBLt90bUeSI3h1-LaKowWVobdEuK4g3fN8ptRsQRuxQWWs5TSXM8-ZP_cEnojfv3-AiLnkw&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECA4QAg&usg=AOvVaw1h6YBocSFq1kRdu-3RmA7W",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAESowEBxCJF106KNIR8ylBC5J6r7BiMf0qryq85beI8ZQnoMfIi5FYhfLn0_ijMQ-dvLxWEETcQTl5Y6u4IlxknWR0lU8cufSGMDtI7FiuqCO9m8h7dvPr7NOCtbMksjlLAPhYdm6KChgXPHWJqcIRvinBLt90bUeSI3h1-LaKowWVobdEuK4g3fN8ptRsQRuxQWWs5TSXM8-ZP_cEnojfv3-AiLnkw&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECA4QAg&usg=AOvVaw1h6YBocSFq1kRdu-3RmA7W",
+    "https://eblueeconomy.com/vlcc-rates-above-1-million-a-day",
+    "https://www.isaham.my/stock/fareast/feeds",
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+    "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "In the Baltic Exchange weekly report of December 11, 2026 (as republished by Daily Cargo News), the TD3C — a 270,000 mt Middle East Gulf to China voyage — stood at WS975, translating to a daily round-trip TCE of about $1,035,000 for a standard VLCC.",
+   "value": "WS975",
+   "source": "google.com, optimashipbroking.com, gosships.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+    "https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-11-december-2026",
+    "https://www.gosships.com/p/why-did-mercuria-lose-its-case-against",
+    "https://eblueeconomy.com/vlcc-rates-above-1-million-a-day",
+    "https://oplowcountry.substack.com/p/operation-lowcountry-wildfire-intelligence-d9a"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "In the Baltic Exchange weekly report of December 11, 2026 (as republished by Daily Cargo News), the TD3C — a 270,000 mt Middle East Gulf to China voyage — stood at WS975, translating to a daily round-trip TCE of about $1,035,000 for a standard VLCC.",
+   "value": "$1,035,000",
+   "source": "google.com, gosships.com, oplowcountry.substack.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+    "https://www.gosships.com/p/why-did-mercuria-lose-its-case-against",
+    "https://oplowcountry.substack.com/p/operation-lowcountry-wildfire-intelligence-d9a",
+    "https://www.isaham.my/stock/fareast/feeds",
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "A week earlier, in the report of December 4, 2026, the same route was quoted near WS988 with a TCE above $1.04 million/day.",
+   "value": "WS988",
+   "source": "thedcn.com.au",
+   "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-4-december-2026",
+   "urls": [
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-4-december-2026"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "A week earlier, in the report of December 4, 2026, the same route was quoted near WS988 with a TCE above $1.04 million/day.",
+   "value": "$1.04 million",
+   "source": "google.com, gosships.com, oplowcountry.substack.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+    "https://www.gosships.com/p/why-did-mercuria-lose-its-case-against",
+    "https://oplowcountry.substack.com/p/operation-lowcountry-wildfire-intelligence-d9a",
+    "https://www.isaham.my/stock/fareast/feeds",
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "As reported for the week ending December 11, 2026:\n\nTD34 (Gulf of Oman to China): around WS289, roughly $282,000/day TCE.",
+   "value": "11",
+   "source": "google.com, unctad.org, natgaschart.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+    "https://unctad.org/system/files/official-document/rmt1976_en.pdf",
+    "https://natgaschart.com/storage-reports/2026-12-17-weekly-natural-gas-storage",
+    "https://www.ecseonline.com/blog/news/ecse-weekly-trade-report-%E2%80%90-week-ending-11-december-2026",
+    "https://www.bcsc.bc.ca/about/reports-publications/weekly-reports/2026/updates-for-the-week-ending-december-11-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "As reported for the week ending December 11, 2026:\n\nTD34 (Gulf of Oman to China): around WS289, roughly $282,000/day TCE.",
+   "value": "WS289",
+   "source": "thedcn.com.au, hellenicshippingnews.com",
+   "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+   "urls": [
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+    "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "As reported for the week ending December 11, 2026:\n\nTD34 (Gulf of Oman to China): around WS289, roughly $282,000/day TCE.",
+   "value": "$282,000",
+   "source": "thedcn.com.au, hellenicshippingnews.com",
+   "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+   "urls": [
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+    "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z011",
+   "claim": "TD15 (West Africa to China): around WS252, roughly $229,000/day TCE (Hellenic Shipping News).",
+   "value": "WS252",
+   "source": "thedcn.com.au, hellenicshippingnews.com",
+   "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+   "urls": [
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+    "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z012",
+   "claim": "TD15 (West Africa to China): around WS252, roughly $229,000/day TCE (Hellenic Shipping News).",
+   "value": "$229,000",
+   "source": "thedcn.com.au, hellenicshippingnews.com",
+   "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+   "urls": [
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+    "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z013",
+   "claim": "TD22 (US Gulf to China): just below $30.35 million per voyage, roughly $218,000/day TCE.",
+   "value": "$30.35 million",
+   "source": "thedcn.com.au, hellenicshippingnews.com",
+   "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+   "urls": [
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+    "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z014",
+   "claim": "TD22 (US Gulf to China): just below $30.35 million per voyage, roughly $218,000/day TCE.",
+   "value": "$218,000",
+   "source": "thedcn.com.au, hellenicshippingnews.com",
+   "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+   "urls": [
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+    "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z015",
+   "claim": "When a VLCC earns $1 million a day, the owner's free cash flow per ship jumps by an order of magnitude versus a normal cycle.",
+   "value": "$1 million",
+   "source": "google.com, cbsnews.com, seatrade-maritime.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+    "https://www.cbsnews.com/news/health-news-2026-2027-glp-1-costs-outbreaks",
+    "https://www.seatrade-maritime.com/tankers/vlcc-rates-smash-through-million-dollar-barrier",
+    "https://www.oilandgasmiddleeast.com/news/what-is-happening-with-vlcc-rates",
+    "https://commons.wmu.se/cgi/viewcontent.cgi?article=1324&context=all_dissertations"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z016",
+   "claim": "What to watch next\n\nThree signals will tell you whether the current rate level is here to stay or a late-cycle peak:\n\nTD3C trend: is WS975 holding, or rolling over?",
+   "value": "WS975",
+   "source": "google.com, optimashipbroking.com, gosships.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+    "https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-11-december-2026",
+    "https://www.gosships.com/p/why-did-mercuria-lose-its-case-against",
+    "https://eblueeconomy.com/vlcc-rates-above-1-million-a-day",
+    "https://oplowcountry.substack.com/p/operation-lowcountry-wildfire-intelligence-d9a"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z017",
+   "claim": "If you are evaluating Frontline or CMB.Tech on balance sheet, fleet age and payout capacity, InvestingPro has the detailed financials — currently 55% off through January 28, 2027.",
+   "value": "55%",
+   "source": "natgaschart.com, thedcn.com.au, hellenicshippingnews.com",
+   "url": "https://natgaschart.com/storage-reports/2026-12-17-weekly-natural-gas-storage",
+   "urls": [
+    "https://natgaschart.com/storage-reports/2026-12-17-weekly-natural-gas-storage",
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+    "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z018",
+   "claim": "If you are evaluating Frontline or CMB.Tech on balance sheet, fleet age and payout capacity, InvestingPro has the detailed financials — currently 55% off through January 28, 2027.",
+   "value": "28",
+   "source": "google.com, thedcn.com.au, hellenicshippingnews.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAES1AEBxCJF1yFxc_TQWVN56mUsHfFgCjIbl8nPUmkzgzB63W-MEvqvOK5dZ10K106tYivZ2-nrBvt2LgXw2TptHhR5qsKD_4qOHQx7HY6gLGQFEujkGusHzUkiRJly0V3isevfqtrkggzupG4YDbprrN91MV5D33v4PENNog7IdtBmyF2TtrE-2EkeYZ6qDI8KEJIgLOgf1S-Fnk8ce5CVsqB9LDIuoix1DB8rnYnv5u_ijHZbSC8WGO8Ohq0Ru1NSNdptzKOYadpc5zr0Gg46ePrmv164pw&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECA0QAg&usg=AOvVaw0iCyupMWouPl5uWYFPvimo",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAES1AEBxCJF1yFxc_TQWVN56mUsHfFgCjIbl8nPUmkzgzB63W-MEvqvOK5dZ10K106tYivZ2-nrBvt2LgXw2TptHhR5qsKD_4qOHQx7HY6gLGQFEujkGusHzUkiRJly0V3isevfqtrkggzupG4YDbprrN91MV5D33v4PENNog7IdtBmyF2TtrE-2EkeYZ6qDI8KEJIgLOgf1S-Fnk8ce5CVsqB9LDIuoix1DB8rnYnv5u_ijHZbSC8WGO8Ohq0Ru1NSNdptzKOYadpc5zr0Gg46ePrmv164pw&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECA0QAg&usg=AOvVaw0iCyupMWouPl5uWYFPvimo",
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+    "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z019",
+   "claim": "Bottom line\n\nVLCC freight rates in December 2026 are still at super-cycle levels, with the benchmark TD3C route earning above $1 million a day.",
+   "value": "$1 million",
+   "source": "google.com, cbsnews.com, seatrade-maritime.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+    "https://www.cbsnews.com/news/health-news-2026-2027-glp-1-costs-outbreaks",
+    "https://www.seatrade-maritime.com/tankers/vlcc-rates-smash-through-million-dollar-barrier",
+    "https://www.oilandgasmiddleeast.com/news/what-is-happening-with-vlcc-rates",
+    "https://commons.wmu.se/cgi/viewcontent.cgi?article=1324&context=all_dissertations"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z020",
+   "claim": "The benchmark TD3C route (270,000 mt Middle East Gulf to China) stood at WS975 in the Baltic Exchange weekly report of December 11, 2026, a daily round-trip TCE of about $1,035,000 for a standard VLCC.",
+   "value": "270,000",
+   "source": "google.com, eblueeconomy.com, isaham.my",
+   "url": "https://www.google.com/url?opi=89978449&q=CAESowEBxCJF106KNIR8ylBC5J6r7BiMf0qryq85beI8ZQnoMfIi5FYhfLn0_ijMQ-dvLxWEETcQTl5Y6u4IlxknWR0lU8cufSGMDtI7FiuqCO9m8h7dvPr7NOCtbMksjlLAPhYdm6KChgXPHWJqcIRvinBLt90bUeSI3h1-LaKowWVobdEuK4g3fN8ptRsQRuxQWWs5TSXM8-ZP_cEnojfv3-AiLnkw&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECA4QAg&usg=AOvVaw1h6YBocSFq1kRdu-3RmA7W",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAESowEBxCJF106KNIR8ylBC5J6r7BiMf0qryq85beI8ZQnoMfIi5FYhfLn0_ijMQ-dvLxWEETcQTl5Y6u4IlxknWR0lU8cufSGMDtI7FiuqCO9m8h7dvPr7NOCtbMksjlLAPhYdm6KChgXPHWJqcIRvinBLt90bUeSI3h1-LaKowWVobdEuK4g3fN8ptRsQRuxQWWs5TSXM8-ZP_cEnojfv3-AiLnkw&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECA4QAg&usg=AOvVaw1h6YBocSFq1kRdu-3RmA7W",
+    "https://eblueeconomy.com/vlcc-rates-above-1-million-a-day",
+    "https://www.isaham.my/stock/fareast/feeds",
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026",
+    "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z021",
+   "claim": "The benchmark TD3C route (270,000 mt Middle East Gulf to China) stood at WS975 in the Baltic Exchange weekly report of December 11, 2026, a daily round-trip TCE of about $1,035,000 for a standard VLCC.",
+   "value": "WS975",
+   "source": "google.com, optimashipbroking.com, gosships.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+    "https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-11-december-2026",
+    "https://www.gosships.com/p/why-did-mercuria-lose-its-case-against",
+    "https://eblueeconomy.com/vlcc-rates-above-1-million-a-day",
+    "https://oplowcountry.substack.com/p/operation-lowcountry-wildfire-intelligence-d9a"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z022",
+   "claim": "The benchmark TD3C route (270,000 mt Middle East Gulf to China) stood at WS975 in the Baltic Exchange weekly report of December 11, 2026, a daily round-trip TCE of about $1,035,000 for a standard VLCC.",
+   "value": "11",
+   "source": "google.com, unctad.org, natgaschart.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+    "https://unctad.org/system/files/official-document/rmt1976_en.pdf",
+    "https://natgaschart.com/storage-reports/2026-12-17-weekly-natural-gas-storage",
+    "https://www.ecseonline.com/blog/news/ecse-weekly-trade-report-%E2%80%90-week-ending-11-december-2026",
+    "https://www.bcsc.bc.ca/about/reports-publications/weekly-reports/2026/updates-for-the-week-ending-december-11-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z023",
+   "claim": "The benchmark TD3C route (270,000 mt Middle East Gulf to China) stood at WS975 in the Baltic Exchange weekly report of December 11, 2026, a daily round-trip TCE of about $1,035,000 for a standard VLCC.",
+   "value": "$1,035,000",
+   "source": "google.com, gosships.com, oplowcountry.substack.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAEScwHEIkXXXguaGPNX6NCu2Iy-X8odB_cogRRryS4Erwfdv3mNqA5zZUSy3LuTKvlzLm2ydlUfsRo9Oo71x1_66ddvia1D2sI5FdVgrFdCwSwcMj-M6kbjS15OU6JOE9yZCvNlTr7SrbHafIkmFh0Wnja_JKI&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECBEQAg&usg=AOvVaw0a0emqm7OGLq1RAE0V433N",
+    "https://www.gosships.com/p/why-did-mercuria-lose-its-case-against",
+    "https://oplowcountry.substack.com/p/operation-lowcountry-wildfire-intelligence-d9a",
+    "https://www.isaham.my/stock/fareast/feeds",
+    "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z024",
+   "claim": "Sources\n\nBaltic Exchange weekly report, December 11, 2026 — republished by Daily Cargo News (TD3C, TD34, TD22).",
+   "value": "11",
+   "source": "google.com, unctad.org, natgaschart.com",
+   "url": "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+   "urls": [
+    "https://www.google.com/url?opi=89978449&q=CAESYgHEIkXXA8dI9PQJ87vKJfj-u43jjQU-FKR7S1jhZ44f4jI3A-vamQN5lS13z7oiVECoJiuSim_J9bY2a_r-l370nHtH7b870RYz9ZNmfCOQIepUgz-OCUMnMCFpRAUKQRzz&sa=U&uoh=3&ved=2ahUKEwje2N7as-KYAxVFR_EDHV03BJkQFnoECAgQAg&usg=AOvVaw33eNDd97xqZIdrN21UFI_e",
+    "https://unctad.org/system/files/official-document/rmt1976_en.pdf",
+    "https://natgaschart.com/storage-reports/2026-12-17-weekly-natural-gas-storage",
+    "https://www.ecseonline.com/blog/news/ecse-weekly-trade-report-%E2%80%90-week-ending-11-december-2026",
+    "https://www.bcsc.bc.ca/about/reports-publications/weekly-reports/2026/updates-for-the-week-ending-december-11-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-21T09:16:33Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}

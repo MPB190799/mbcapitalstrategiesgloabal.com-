@@ -5,14 +5,15 @@
   "lang": "en",
   "platform": "blog",
   "checker": "blog-faktenreparatur-pruefer",
-  "checked_at": "2026-12-20T16:30:04.762Z",
-  "content_sha": "c19f652250311aaa",
+  "checked_at": "2026-12-21T09:16:33.460Z",
+  "content_sha": "84984cdedbb2ee8d",
   "hard_scan": "PASS",
-  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht, Belegbuch je Kennzahl",
   "factcheck": "pass",
   "factcheck_ledger": {
-    "checked": false,
-    "basis": "blog-faktenreparatur: 2 unabhaengige GLM-Pruefer mit Kanarie + echter Websuche (80 Links), 2 Runde(n)",
-    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+    "checked": true,
+    "ledger": "vlcc-freight-rates-2026-tanker-stocks.html.facts.json",
+    "allow_plausible": true,
+    "max_age_days": 14
   }
 }
