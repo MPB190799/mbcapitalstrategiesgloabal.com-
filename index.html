@@ -34,6 +34,16 @@
      policy), so there is no gstatic dependency to preconnect to. -->
 <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
+<!-- CLS-Fix 2026-12-23 entwickler-agent (dev-frontend): Webfont-Fallback-Metriken.
+     Ursache (PSI + Lighthouse devtools-Throttling, belegt 23.12.2026, cwv-snapshot CLS 0,263):
+     font-display:swap tauscht beim Font-Eintreffen die Fallback-Metriken von Cormorant/Outfit —
+     Zeilenhoehen/Umbrueche aendern sich und schieben .hero-ctas nach unten (Shift-Quelle laut
+     Lighthouse audit layout-shifts: "Web font loaded", Shift 0,18; EN laedt @font-face-Regeln
+     sogar noch spaeter, deferred via fonts.css preload-swap).
+     Fix: Fallback-Familien mit exakt gematchten Metriken (ascent/descent-override + size-adjust,
+     berechnet aus den woff2-Metriken vs. Arial/Times/Courier — Liberation ist metrik-kompatibel),
+     damit der Fallback dasselbe Zeilenbild liefert wie der Webfont: kein Reflow beim Tausch. -->
+<style>@font-face{font-family:"Cormorant Garamond Fallback";font-style:normal;font-weight:400 600;src:local("Times New Roman"),local("Liberation Serif"),local("Noto Serif"),local("Georgia");ascent-override:96.49%;descent-override:29.97%;line-gap-override:0%;size-adjust:95.76%}@font-face{font-family:"Cormorant Garamond Fallback";font-style:italic;font-weight:400;src:local("Times New Roman"),local("Liberation Serif"),local("Noto Serif"),local("Georgia");ascent-override:96.49%;descent-override:29.97%;line-gap-override:0%;size-adjust:95.76%}@font-face{font-family:"Outfit Fallback";font-style:normal;font-weight:300 800;src:local("Arial"),local("Liberation Sans"),local("Roboto"),local("Helvetica Neue"),local("Helvetica");ascent-override:102.33%;descent-override:26.6%;line-gap-override:0%;size-adjust:97.73%}@font-face{font-family:"IBM Plex Mono Fallback";font-style:normal;font-weight:400;src:local("Courier New"),local("Liberation Mono"),local("Menlo"),local("Consolas"),local("DejaVu Sans Mono");ascent-override:102.52%;descent-override:27.5%;line-gap-override:0%;size-adjust:99.98%}</style>
 
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
@@ -196,9 +206,9 @@ gtag('config', 'G-FSW7J7QYL8');document.addEventListener('click',function(e){var
   --text:#f1ecdf;--text-2:#a39885;--text-3:#8a8070;
   --danger:#b85b4a;
   --maxw:1320px;--pad:clamp(20px,4vw,56px);
-  --serif:"Cormorant Garamond","Iowan Old Style",Georgia,serif;
-  --sans:"Outfit","Inter",-apple-system,system-ui,sans-serif;
-  --mono:"IBM Plex Mono","JetBrains Mono","SF Mono",Menlo,Consolas,monospace;
+  --serif:"Cormorant Garamond","Cormorant Garamond Fallback","Iowan Old Style",Georgia,serif;
+  --sans:"Outfit","Outfit Fallback","Inter",-apple-system,system-ui,sans-serif;
+  --mono:"IBM Plex Mono","IBM Plex Mono Fallback","JetBrains Mono","SF Mono",Menlo,Consolas,monospace;
   --t-fast:220ms cubic-bezier(.2,.6,.2,1);
   --t-med:480ms cubic-bezier(.2,.6,.2,1);
   --t-slow:900ms cubic-bezier(.2,.6,.2,1);
