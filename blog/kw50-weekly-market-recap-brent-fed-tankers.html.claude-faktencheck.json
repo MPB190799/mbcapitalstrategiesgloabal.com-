@@ -1,0 +1,182 @@
+{
+ "skript": "kw50-weekly-market-recap-brent-fed-tankers.html",
+ "geprueft": "2026-12-20T18:19:42",
+ "pruefer": [
+  "glm",
+  "glm2"
+ ],
+ "regelstand": "2026-12-07-dividende-gattung-status",
+ "nur_lokal": false,
+ "kanarie": {
+  "glm": true,
+  "glm2": true
+ },
+ "websuche": {
+  "fragen": 22,
+  "mit_treffer": 21,
+  "aus_cache": 0,
+  "links": 98
+ },
+ "kosten_usd": 0.0,
+ "fehler": [
+  {
+   "im_skript": "the Federal Reserve delivered its first rate increase in three years — a 25 basis point hike to around 4.75–5.00%",
+   "laut_fakten": "Die Fed hob am 9. Dezember 2026 um 25 Basispunkte auf 4.00–4.25 % an (nicht 4.75–5.00 %)",
+   "worum": "Falscher Zielkorridor der Fed",
+   "quelle": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09",
+   "gefunden_von": [
+    "glm",
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "The Fed raised its target range by 25 basis points to around 4.75–5.00% and signaled that rates would stay higher for longer.",
+   "laut_fakten": "Neuer Zielkorridor: 4.00–4.25 %",
+   "worum": "Falscher Zielkorridor in den FAQ",
+   "quelle": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+   "gefunden_von": [
+    "glm",
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "The Federal Reserve's December 2026 decision was a 25 basis point increase to around 4.75–5.00%",
+   "laut_fakten": "Anhebung auf 4.00–4.25 %",
+   "worum": "Falscher Zielkorridor im Text",
+   "quelle": "https://www.investopedia.com/federal-reserve-raises-interest-rates-fomc-december-2026-12356848",
+   "gefunden_von": [
+    "glm"
+   ]
+  },
+  {
+   "im_skript": "The market had priced in a hold. It got a hike.",
+   "laut_fakten": "Die Anhebung war breit erwartet und eingepreist (25 Basispunkte wurden einstimmig erwartet)",
+   "worum": "Behauptung, der Markt habe ein Halten eingepreist, widerspricht den Quellen",
+   "quelle": "https://www.investopedia.com/federal-reserve-raises-interest-rates-fomc-december-2026-12356848",
+   "gefunden_von": [
+    "glm",
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "US stocks crashed on Thursday after the Fed decision, with the S&P 500 falling about two percent",
+   "laut_fakten": "Die Fed-Entscheidung fiel auf Mittwoch, den 9. Dezember 2026, nicht auf einen Donnerstag",
+   "worum": "Falscher Wochentag der Fed-Entscheidung",
+   "quelle": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "gefunden_von": [
+    "glm",
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "Brent crude dropped roughly five to six percent in a single trading day, briefly touching around $78 per barrel before closing near $80.",
+   "laut_fakten": "Brent fiel im Berichtszeitraum um 6,6 % auf rund 84 $, nicht auf 78–80 $",
+   "worum": "Falsches Preisniveau fuer Brent",
+   "quelle": "https://tcmwealthadvisors.com/blog/week-in-perspective-or-from-fed-day-to-thursdays-selloff-14-december-26",
+   "gefunden_von": [
+    "glm",
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "Brent's drop from around $85 to $78–80 in a single day.",
+   "laut_fakten": "Brent lag nach dem Ruecksetzer bei rund 84 $",
+   "worum": "Falsches Preisniveau",
+   "quelle": "https://tcmwealthadvisors.com/blog/week-in-perspective-or-from-fed-day-to-thursdays-selloff-14-december-26",
+   "gefunden_von": [
+    "glm",
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "Will the crude oil price stabilize above $78? If Brent breaks below that level...",
+   "laut_fakten": "Brent notierte nach dem Abverkauf bei rund 84 $; die 78-$-Marke ist nicht belegt",
+   "worum": "Falsches Preisniveau in der Wochenendung",
+   "quelle": "https://tcmwealthadvisors.com/blog/week-in-perspective-or-from-fed-day-to-thursdays-selloff-14-december-26",
+   "gefunden_von": [
+    "glm",
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "At around 5%, a dividend yield of 6% offers only a 100 basis point premium over bonds.",
+   "laut_fakten": "Der risikofreie Satz liegt nach der Anhebung bei 4.00–4.25 %, nicht bei rund 5 %",
+   "worum": "Falsche Referenz fuer den risikofreien Satz",
+   "quelle": "https://movewithmomentum.com/news/florida/fed-rate-decision-december-2026",
+   "gefunden_von": [
+    "glm",
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "At a risk-free rate of around 5%, the bar for what constitutes an \"attractive\" dividend yield has risen.",
+   "laut_fakten": "Risikofreier Satz: 4.00–4.25 %",
+   "worum": "Falsche Referenz fuer den risikofreien Satz",
+   "quelle": "https://trustampersand.com/fed-rate-hike-december-2026-business-cash-cds",
+   "gefunden_von": [
+    "glm",
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "At a 5% risk-free rate, I am not looking for 4% yields.",
+   "laut_fakten": "Risikofreier Satz: 4.00–4.25 %",
+   "worum": "Falsche Referenz fuer den risikofreien Satz",
+   "quelle": "https://trustampersand.com/fed-rate-hike-december-2026-business-cash-cds",
+   "gefunden_von": [
+    "glm",
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "The European Central Bank held rates steady at its December meeting, with President Lagarde noting that inflation is converging toward target",
+   "laut_fakten": "Die ECB erhoehte am 17. Dezember 2026 den Einlagensatz um 25 Basispunkte auf 2,75 % (dritte Anhebung 2026); die Inflation im Euroraum ueberschritt 3 % und koennte 4 % erreichen",
+   "worum": "Falsch: ECB hielt die Roellean nicht stabil, sie erhoehte; Inflationsaussage widerspricht den Quellen",
+   "quelle": "https://en.oninvest.com/article/ecb-hikes-rates-for-the-third-time-in-2026-at-december-meeting",
+   "gefunden_von": [
+    "glm",
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "The ECB's next move is likely to be a cut in the first half of 2027, assuming no shock.",
+   "laut_fakten": "Markt- und Analystenerwartungen sehen weitere Erhoehungen bzw. ein Cut erst Ende 2027/Q1 2028; eine cut-Erwartung fuer H1 2027 widerspricht den Quellen.",
+   "worum": "Falsche ECB-Richtung fuer 2027",
+   "quelle": "https://money.usnews.com/investing/news/articles/2026-12-16/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027",
+   "gefunden_von": [
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "Gold traded near $2,750 per ounce, consolidating after the sharp rally in October and November.",
+   "laut_fakten": "Gold notierte zuletzt um ~$4.284/oz.",
+   "worum": "Falscher Goldpreis",
+   "quelle": "https://www.instagram.com/p/Dd1GIBoCoEt",
+   "gefunden_von": [
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "The January 2027 patent cliff for several large biotech products, which will drive M&A activity in the first half of next year",
+   "laut_fakten": "nicht belegt",
+   "worum": "Unbelegter konkreter Zukunftstermin ohne Quelle",
+   "quelle": "",
+   "gefunden_von": [
+    "glm2"
+   ]
+  },
+  {
+   "im_skript": "Brent crude at $78–80 is a re-pricing event, not a trend reversal.",
+   "laut_fakten": "Brent zuletzt ~$84 nach dem -6,6%-Ruecksetzer; $78–80 nicht belegt.",
+   "worum": "Falsche Preisspanne",
+   "quelle": "https://tcmwealthadvisors.com/blog/week-in-perspective-or-from-fed-day-to-thursdays-selloff-14-december-26",
+   "gefunden_von": [
+    "glm2"
+   ]
+  }
+ ],
+ "hinweise": [
+  "Schiedsrichter nicht gelaufen (HTTP Error 400: Bad Request) - strittige Funde bleiben stehen",
+  "Websuche: 22 Fragen, 21 mit Treffern, 98 Links (0 aus Cache)"
+ ]
+}
