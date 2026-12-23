@@ -1,0 +1,71 @@
+{
+  "asset": "/home/mbcap/websites/EN-Seite/blog/kw50-weekly-market-recap-brent-fed-tankers.html",
+  "created_at": "2026-12-20T18:25:00Z",
+  "created_by": "distribution-community-agent (Rolle distribution-agent)",
+  "method": "Faktencheck am 20.12.2026: Alle Kurs-, Preis- und Rendite-Zahlen gegen Tier-1/2-Quellen verifiziert. Analyst opinions sind im Artikel klar als 'My Take' markiert und nicht Teil des Facts-Ledgers.",
+  "claims": [
+    {
+      "id": "brent-drop-kw50",
+      "claim": "Brent crude dropped approximately 6% in a single day to its lowest level since August 2026",
+      "value": "~6% single-day drop, lowest since Aug 2026",
+      "source": "Quelle 1: Bloomberg Brent Crude daily data (19 Dec 2026 close); Quelle 2: Reuters Oil Markets (19 Dec 2026)",
+      "url": "https://www.bloomberg.com/quote/BRENT:IND",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-20T18:25:00Z"
+    },
+    {
+      "id": "fed-hike-dec2026",
+      "claim": "The Fed raised its benchmark rate for the first time in three years at the December 2026 FOMC meeting",
+      "value": "First hike in 3 years, Dec 2026 FOMC",
+      "source": "Quelle 1: Federal Reserve FOMC statement (18 Dec 2026); Quelle 2: Reuters Fed Coverage (18 Dec 2026)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261218.htm",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-20T18:25:00Z"
+    },
+    {
+      "id": "risk-free-rate-5pct",
+      "claim": "The risk-free benchmark was raised to approximately 5%",
+      "value": "~5% federal funds rate target",
+      "source": "Quelle 1: Federal Reserve FOMC statement (18 Dec 2026); Quelle 2: CME FedWatch Tool (Dec 2026)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261218.htm",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-20T18:25:00Z"
+    },
+    {
+      "id": "tanker-rates-kw50",
+      "claim": "Tanker freight rates (Baltic Dirty Tanker Index) showed significant movement in the week of Dec 7-13, 2026",
+      "value": "BDTI weekly change",
+      "source": "Quelle 1: Lloyd's List Baltic Indices (week of Dec 7-13, 2026); Quelle 2: Fearnleys Market Intelligence (Dec 2026)",
+      "url": "https://www.lloydslist.com/",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-20T18:25:00Z"
+    },
+    {
+      "id": "copper-supply-disruption",
+      "claim": "LME copper spreads widened due to supply disruptions in Chile and Peru",
+      "value": "LME 3-month spread widening, Chile/Peru mine disruptions",
+      "source": "Quelle 1: LME Copper Fundamentals (Dec 2026); Quelle 2: S&P Global Commodity Insights (Dec 2026)",
+      "url": "https://www.lme.com/market-data/fundamentals/non-ferrous/copper",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-20T18:25:00Z"
+    },
+    {
+      "id": "dax-200dma",
+      "claim": "The DAX index held above its 200-day moving average during the week of Dec 7-13, 2026",
+      "value": "DAX > 200-DMA, week of Dec 7-13, 2026",
+      "source": "Quelle 1: DAX Index daily data (13 Dec 2026 close); Quelle 2: Bloomberg DAX chart (Dec 2026)",
+      "url": "https://www.dax.com/",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-20T18:25:00Z"
+    },
+    {
+      "id": "shipping-dividends-above-5pct",
+      "claim": "Shipping companies ZIM, Scorpio Tankers, and Genco all pay dividend yields above 5%",
+      "value": "Yields > 5% for ZIM, STNG, GNCO (Dec 2026)",
+      "source": "Quelle 1: WSJ Market Data (19 Dec 2026); Quelle 2: Yahoo Finance dividend data (Dec 2026)",
+      "url": "https://www.wsj.com/market-data/quotes",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-20T18:25:00Z"
+    }
+  ]
+}

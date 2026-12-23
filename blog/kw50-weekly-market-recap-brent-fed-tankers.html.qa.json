@@ -1,0 +1,50 @@
+{
+ "verdict": "FAIL",
+ "compliance": "FAIL",
+ "checker": "script-qa-gate",
+ "checked_at": "2026-12-20T17:21:44Z",
+ "content_sha": "361c96d6f2ba8276",
+ "script": "kw50-weekly-market-recap-brent-fed-tankers.html",
+ "platform": "youtube",
+ "lang": "de",
+ "checks": {
+  "leaks": {},
+  "struktur": {
+   "zeichen": 23075
+  },
+  "faktencheck": {
+   "quellen_abschnitt": false,
+   "urls_im_quellen_abschnitt": 0,
+   "urls_gesamt": 15
+  },
+  "fact_ledger": {
+   "checked": true
+  },
+  "tier3": {
+   "modus": "data-tier-check",
+   "rc": 2
+  },
+  "marco_voice": {
+   "woerter": 2980,
+   "floskeln": [
+    {
+     "gewicht": 1,
+     "label": "Gedankenstrich-Manier (Häufung)",
+     "hits": 30
+    }
+   ]
+  },
+  "disclaimer": {
+   "vorhanden": true
+  }
+ },
+ "gruende": [
+  "facts-ledger.py --check ist ROT (rc=1): FACTS-LEDGER BLOCKIERT:",
+  "Tier-3-Datenquelle im facts-ledger (data-tier-check rc=2, Tier 3 geht nie autonom raus): [data-tier] ⛔ worst_tier=3 — Tier-3/quellenlose Zahl → autonom blockiert"
+ ],
+ "vermerke": [
+  "15 URLs im Text, aber kein Quellen-Abschnitt (UEberschrift 'Quellen') — Bitte um sauberen Quellenblock",
+  "leichte AI-Floskeln (Gewicht < 6, Vorfilter-Vermerk): Gedankenstrich-Manier (Häufung) (30x)"
+ ],
+ "note": "Mechanischer R16-VORFILTER (script-qa-gate.py) — ersetzt NICHT content-qa-agent und NICHT den MP4-Faktencheck vor der Veroeffentlichung."
+}
