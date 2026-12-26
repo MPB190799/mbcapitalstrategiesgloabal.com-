@@ -66,13 +66,15 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [Tanker Dividend Safety 2026: Which Payouts Are Covered?](https://mbcapitalstrategiesglobal.com/blog/tanker-dividend-safety-2026.html) — payout coverage per operator, as of 30.11.2026
 - [Hard Asset Dividends vs Treasuries — September 2026 Spread](https://mbcapitalstrategiesglobal.com/blog/hard-asset-dividend-spread-vs-treasuries-september-2026.html) — spread table with dated sources
 - [Bonds vs P2P Lending 2026](https://mbcapitalstrategiesglobal.com/blog/bonds-vs-p2p-lending-2026.html) — yield comparison with dated figures and risk trade-offs
-- [The Dividend Snowball Explained](https://mbcapitalstrategiesglobal.com/blog/dividend-snowball-explained.html) — worked reinvestment example: $10,000 at 4% yield, 5% growth, 20 years
-- [Hard Assets Investing Guide 2026](https://mbcapitalstrategiesglobal.com/blog/hard-assets-investing-guide.html) — shipping, mining, energy & pipelines; gold above $6,280/oz (+~65% YTD), dry-bulk orderbook near 10% of fleet, as of early November 2026
+- [The Dividend Snowball Explained](https://mbcapitalstrategiesglobal.com/blog/dividend-snowball-explained.html)
+- [Hard Assets Investing Guide 2026](https://mbcapitalstrategiesglobal.com/blog/hard-assets-investing-guide.html) — shipping, mining, energy & pipelines
 - [My Real Hard-Asset Portfolio](https://mbcapitalstrategiesglobal.com/pages/portfolio.html) — real-money portfolio (Trade Republic, Scalable Capital, CapTrader via Parqet); ~€120,700, 17.5% XIRR, €4,922 net dividends over last 12 months, as of 26 November 2026
 
 ### Glossary (key terms)
 - [TCE Rate](https://mbcapitalstrategiesglobal.com/glossary/tce-rate.html) — Time-Charter Equivalent, core shipping metric
 - [VLCC](https://mbcapitalstrategiesglobal.com/glossary/vlcc.html) — Very Large Crude Carrier explained
+- [VLGC](https://mbcapitalstrategiesglobal.com/glossary/vlgc.html) — LPG tanker, rates & dividends
+- [Tanker Market 2026](https://mbcapitalstrategiesglobal.com/glossary/tanker-market.html) — VLCC supply squeeze
 - [Shipping Rates (TCE)](https://mbcapitalstrategiesglobal.com/glossary/shipping-rates.html) — VLCC & Suezmax TCE rates, the number that sets tanker dividends
 - [Freight Rates](https://mbcapitalstrategiesglobal.com/glossary/freight-rates.html) — voyage vs time charter, Worldscale points, rate drivers 2026
 - [Scrubber (EGCS)](https://mbcapitalstrategiesglobal.com/glossary/scrubber.html) — IMO 2020 compliance & fuel spread
