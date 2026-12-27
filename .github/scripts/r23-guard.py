@@ -233,6 +233,32 @@ DIVIDEND_GUIDANCE_EXCLUSION = re.compile(
     re.I
 )
 
+# DIDAKTISCHES-BEISPIEL-AUSSCHLUSS (27.12.2026, code-pruefer-Fund, Auftrag a-20261226T200453Z):
+# Das EPS-Muster matchte die Beispiel-Tabelle eines KGV-Lehrartikels ("Zyklus-Spitze vs.
+# Zyklus-Boden", EPS (TTM) $3,50/$0,80, KGV 7,1/18,8) — fiktive Unterrichtswerte OHNE Emittent
+# und OHNE Meldeperiode. R23 schuetzt GEMELDETE Emittentenzahlen, keine Rechenbeispiele.
+# Zwei Bedingungen muessen BEIDE erfuellt sein, sonst kein Ausschluss (fail-closed):
+#   (a) Dokument enthaelt UEBERHAUPT keine Meldeperiode (Q[1-4]/H1/H2/FY 20xx, Quartal,
+#       Halbjahr, Geschaeftsjahr, quarterly, interim, Jahresergebnis) — ein echter
+#       Quartals-/Halbjahres-Artikel hat Periodenkontext und bleibt hart geflaggt;
+#   (b) ein Didaktik-Marker (Zyklus-Spitze/-Boden, fiktiv, hypothetisch, Beispielrechnung,
+#       angenommen, Lehrbeispiel). Bare Jahreszahlen ("(2025)") zaehlen bewusst NICHT als
+#       Periode — didaktische Spaltenkoepfe namen sonst den Ausschluss.
+# Bewusst nur im "EPS"-Zweig wie PAYOUT_POLICY_EXCLUSION; die Q-/Quartalsbericht-/Guidance-
+# Muster benoetigen Periodenkontext M im Muster selbst und treffen didaktische Tabellen dort
+# nicht (gemessen am KGV-Artikel 27.12.: einziger Treffer war der EPS-Marker).
+_PERIOD_MELDE_CTX = re.compile(
+    r"\b(?:Q[1-4]|H[12]|FY)[\s’’/-]?(?:20)?2\d\b"
+    r"|quartals?|quarter(?:ly)?|halb\s?jahr\w*|gesch(?:ä|ae)ftsjahr\w*"
+    r"|interim|jahresergebnis|jahr(?:es)?ergebnis|quartalsergebnis",
+    re.I,
+)
+DIDACTIC_EXCLUSION = re.compile(
+    r"zyklus[- ]?(?:spitze|boden)|fiktiv\w*|hypothetisch\w*"
+    r"|beispielrechnung|lehrbeispiel|angenommen[,;\s]",
+    re.I,
+)
+
 
 def embargo_days():
     """Die Sperrfrist steht an EINER Stelle (knowledge/depot-earnings-radar.md §2a):
@@ -384,6 +410,12 @@ def scan_file(path):
                 # echter Ergebnis-Treffer uebrig bleibt (Politik != gemeldete Zahl).
                 cleaned = PAYOUT_POLICY_EXCLUSION.sub(" ", body_text)
                 if not _hat_frischen_treffer(rx, cleaned):
+                    continue
+                # Didaktisches Rechenbeispiel ohne Emittent/Periode ist kein R23-Detail
+                # (27.12.2026, siehe DIDACTIC_EXCLUSION-Kommentar oben). Fail-closed:
+                # irgendein Periodenkontext im Dokument oder fehlender Didaktik-Marker
+                # hebt den Ausschluss wieder auf.
+                if not _PERIOD_MELDE_CTX.search(body_text) and DIDACTIC_EXCLUSION.search(body_text):
                     continue
             if trading_statement_freetier and label in ("gemeldetes EPS/HEPS (Zahl)", "Guidance-Zahl (konkret)"):
                 continue  # bewusst freigegebene Handelsmitteilungs-Schlagzeile, siehe Marker oben
