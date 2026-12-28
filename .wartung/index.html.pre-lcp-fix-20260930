@@ -883,7 +883,7 @@ a.trust-item:hover .trust-lab{color:var(--accent)}
            had NO equivalent conversion path in the hero at all — flagged in the 2026-06-25 audit).
            Swapped the hero-ctas YouTube link (duplicate of the sector-nav YouTube link already
            shown on screens >480px, see hero-sector-nav below) for a generic broker-comparison CTA
-           (IBKR/CapTrader comparison page — allowed on EN per marco-profile.md EN-IBKR-exception
+           (broker comparison page — allowed on EN per marco-profile.md EN-IBKR-exception
            19.06.2026, DE stays blackout). Same element count/height => no CLS, no fold-position
            regression. Mobile (<=480px) media query below updated so hero-sector-nav's YouTube
            link (previously hidden as "already present above") now stays visible, since the

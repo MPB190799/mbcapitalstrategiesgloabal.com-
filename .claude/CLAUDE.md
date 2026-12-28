@@ -66,6 +66,10 @@ nicht wiederherstellen, nicht auf `index` setzen und nicht in Menüs, Listen, `l
 Neue Begriffe kommen in `pages/glossary.html`, nicht auf eigene Seiten. Leitzins, Gold- und Ölpreis nur mit Datum und
 Link zur Primärquelle nennen (Fehler bis 28.12.: „Fed senkt“ und „Gold über $6,280“, beides falsch).
 
+**12. Depotzahlen nur aus Trade Republic und Scalable Capital (seit 28.12.2026).** Alle Depotwerte, Gewichte, Renditen und
+Dividenden auf der englischen Seite beziehen sich ausschließlich auf diese beiden Konten (Parqet, mit Stand-Datum). Zahlen aus
+Auswertungen mit einem anderen Kontenumfang, auch von der deutschen Seite, nicht übernehmen.
+
 **Automatisch abgesichert (läuft vor jedem Deploy, `.claude/scripts/post-publish.sh`):**
 `fix-names.py` → `add-sources.py` (EN-Seite: über `.github/workflows/post-publish.yml`, das Ergebnis wird zurück-committet). Das ersetzt die Regeln oben NICHT,
 sondern fängt nur bekannte Fehler ab.

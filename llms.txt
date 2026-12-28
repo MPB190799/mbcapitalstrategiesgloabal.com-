@@ -39,7 +39,7 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 ### Start here
 - [The Dividend Snowball Explained](https://mbcapitalstrategiesglobal.com/blog/dividend-snowball-explained.html)
 - [Hard Assets Investing: How the Cash Reaches You](https://mbcapitalstrategiesglobal.com/blog/hard-assets-investing-guide.html) — shipping, mining, energy & pipelines
-- [My Real Hard-Asset Portfolio](https://mbcapitalstrategiesglobal.com/pages/portfolio.html) — real-money portfolio (Trade Republic, Scalable Capital, CapTrader via Parqet); ~€120,700, 17.5% XIRR, €4,922 net dividends over last 12 months, as of 26 November 2026
+- [My Real Hard-Asset Portfolio](https://mbcapitalstrategiesglobal.com/pages/portfolio.html) — real-money portfolio (Trade Republic, Scalable Capital via Parqet); ~€104,600, 16.6% XIRR, €4,824 net dividends over last 12 months, as of 26 November 2026
 
 ### Written for this site
 - [Break-Even Freight Rate Explained: The Dividend Line](https://mbcapitalstrategiesglobal.com/blog/break-even-freight-rate-explained.html)
@@ -83,8 +83,8 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [Japanese Energy Dividends: INPEX, Mitsubishi, Mitsui Tax](https://mbcapitalstrategiesglobal.com/pages/japanese-energy-resources-dividends-us-investors.html)
 - [How I Research Dividend Stocks: My Methodology](https://mbcapitalstrategiesglobal.com/pages/methodik.html)
 - [MLP vs C-Corp Pipelines: K-1, UBTI, IRAs, Foreign Investors](https://mbcapitalstrategiesglobal.com/pages/mlp-vs-c-corp-k1-ubti-ira.html)
-- [My Dividend Income 2022–2026: €48 to €6,083 a Year (Real Data)](https://mbcapitalstrategiesglobal.com/pages/my-dividend-income-2022-2026.html)
-- [My Winners and Losers Since 2022: 41 Real Positions, Ranked](https://mbcapitalstrategiesglobal.com/pages/my-winners-and-losers-since-2022.html)
+- [My Dividend Income 2022–2026: €48 to €6,027 a Year (Real Data)](https://mbcapitalstrategiesglobal.com/pages/my-dividend-income-2022-2026.html)
+- [My Winners and Losers Since 2022: 46 Real Positions, Ranked](https://mbcapitalstrategiesglobal.com/pages/my-winners-and-losers-since-2022.html)
 - [Oslo or NYSE? Picking the Line for Shipping Dividends](https://mbcapitalstrategiesglobal.com/pages/oslo-vs-nyse-shipping-stocks-which-line.html)
 - [Reclaiming Withholding Tax: Belgium, Norway, Denmark](https://mbcapitalstrategiesglobal.com/pages/reclaim-withholding-tax-belgium-norway-denmark-is-it-worth-it.html)
 - [Shipping Dividends & the Freight Cycle: Why Yields Swing](https://mbcapitalstrategiesglobal.com/pages/shipping-dividends-freight-cycle.html)
@@ -96,7 +96,7 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [Uranium Dividends: Kazatomprom GDRs vs Cameco Tax Guide](https://mbcapitalstrategiesglobal.com/pages/uranium-dividends-kazatomprom-cameco.html)
 - [How US Investors Buy Hard-Asset Dividend Stocks (NYSE)](https://mbcapitalstrategiesglobal.com/pages/us-investors-buy-hard-asset-dividend-stocks.html)
 - [Variable Dividend Policies in Shipping: How Payout Formulas Work](https://mbcapitalstrategiesglobal.com/pages/variable-dividend-policies-shipping.html)
-- [XIRR 17.5% vs TTWROR 10.2%: Why My Two Return Numbers Differ](https://mbcapitalstrategiesglobal.com/pages/xirr-vs-ttwror-my-portfolio-returns-explained.html)
+- [XIRR 16.6% vs TTWROR 10.6%: Why My Two Return Numbers Differ](https://mbcapitalstrategiesglobal.com/pages/xirr-vs-ttwror-my-portfolio-returns-explained.html)
 
 ### About + Trust
 - [About Marco Bozem](https://mbcapitalstrategiesglobal.com/pages/about.html) — Background, portfolio disclosure, lifetime dividends
