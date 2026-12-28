@@ -95,7 +95,7 @@
 <link rel="dns-prefetch" href="https://www.google-analytics.com">
 <link rel="dns-prefetch" href="https://www.youtube.com">
 
-<meta name="description" content="Hard-asset dividend research: shipping tankers, gold miners, oil & gas — with real yield data. TORM, FLEX LNG, Thungela, Harbour Energy tracked weekly." />
+<meta name="description" content="Hard-asset dividend research by a private investor: shipping, mining, energy and pipelines, with real portfolio numbers, tax guides and free calculators." />
 <meta name="keywords" content="dividends, hard assets, shipping stocks, mining stocks, pipeline investments, cashflow investing, MB Capital Strategies, high yield, BDC, tanker stocks, LNG stocks">
 <meta name="author" content="Marco Bozem">
 <!-- CRO 2026-06-28 web-design-agent: Title hook — EN CTR 0.41% vs DE 0.82% gap. Previous generic title missed "hard assets investing" + "dividend yield 2026" search intent (GSC: "hard assets investment" 33 impr pos 41, "highest dividend yield stocks 2026" 40 impr pos 11). New title: category + yield signal + brand. Max 60 chars. -->
@@ -644,11 +644,11 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
            to it stays, it is true and needs no number. -->
       <p id="hero-context-en" style="font-size:11px;color:var(--fg-muted,#c8cfe0);margin:8px auto 20px;font-family:var(--mono,monospace);letter-spacing:.08em;line-height:1.45;max-width:50ch;">Real portfolio · Shipping, Mining &amp; Energy</p>
       <div class="hero-trust" role="list" aria-label="Platform metrics">
-        <a class="trust-item" href="/blog/" role="listitem" aria-label="View all research articles">
+        <a class="trust-item" href="/pages/blog.html" role="listitem" aria-label="View all research articles">
           <span class="trust-num">2022</span>
           <span class="trust-lab">investing<br>since</span>
         </a>
-        <a class="trust-item" href="/tools/" role="listitem" aria-label="View free dividend calculators">
+        <a class="trust-item" href="/pages/calculators.html" role="listitem" aria-label="View free dividend calculators">
           <span class="trust-num">8</span>
           <span class="trust-lab">free<br>calculators</span>
         </a>
@@ -827,7 +827,7 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
         </div>
         <p class="realinv-lede">
           I am a real person investing my own money in hard assets — shipping, mining, energy and pipelines.
-          Every analysis here is backed by positions I actually hold (for example <strong>CMB.Tech ~3.5%, Dorian LPG ~2.8%, TORM ~2.7% and FLEX&nbsp;LNG ~1.6%</strong> of my portfolio).
+          Much of the research here is about companies I own shares in (for example <strong>CMB.Tech ~3.5%, Dorian LPG ~2.8%, TORM ~2.7% and FLEX&nbsp;LNG ~1.6%</strong> of my portfolio).
           The numbers below come straight from my live Parqet tracking — my accounts at Trade Republic, Scalable Capital and CapTrader.
         </p>
         <div class="realinv-stats" role="list" aria-label="Real portfolio track record">
@@ -1045,7 +1045,7 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
       <span class="eyebrow">§04b · Original to this site</span>
       <h2 class="display section-title" id="us-research-h">Written for <em>international investors.</em></h2>
     </div>
-    <p style="color:var(--fg-muted);max-width:60ch;margin:0 0 32px;font-family:var(--serif);font-size:18px;line-height:1.5">Seventeen guides and analyses written for this site — none of them adapted from the German site. My real 2026 dividend and tax numbers, the payout formulas behind shipping dividends, the dividend traps that cost me money, and practical guides for investors buying outside the issuer's home market. Withholding tax by domicile, Oslo Børs and Toronto access, what an ADR quietly costs you, what franking credits are actually worth to a non-Australian, how the freight cycle drives shipping payouts, and why Marshall Islands/Bermuda domiciles change the shipping-dividend tax math entirely.</p>
+    <p style="color:var(--fg-muted);max-width:60ch;margin:0 0 32px;font-family:var(--serif);font-size:18px;line-height:1.5">Guides and analyses written for this site — none of them adapted from the German site. My real 2026 dividend and tax numbers, the payout formulas behind shipping dividends, the dividend traps that cost me money, and practical guides for investors buying outside the issuer's home market. Withholding tax by domicile, Oslo Børs and Toronto access, what an ADR quietly costs you, what franking credits are actually worth to a non-Australian, how the freight cycle drives shipping payouts, and why Marshall Islands/Bermuda domiciles change the shipping-dividend tax math entirely.</p>
     <div class="tools-grid reveal" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px">
       <a class="tool-card" href="pages/my-dividend-income-2022-2026.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Real numbers</div>
@@ -1435,39 +1435,6 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
     });
   }
 
-  const tickerData = [
-    { s: 'XAU', l: 'Gold',       p: 2418.40, c:  0.62 },
-    { s: 'XAG', l: 'Silver',     p:   31.28, c:  1.12 },
-    { s: 'WTI', l: 'Crude',      p:   82.44, c:  0.18 },
-    { s: 'NG',  l: 'Nat Gas',    p:    2.91, c: -0.82 },
-    { s: 'UXC', l: 'Uranium',    p:   94.25, c:  1.54 },
-    { s: 'CU',  l: 'Copper',     p:    4.38, c:  0.41 },
-    { s: 'BDI', l: 'Baltic Dry', p: 1584.00, c: -0.33 },
-    { s: 'HH',  l: 'Henry Hub',  p:    3.02, c:  0.94 },
-  ];
-  const ticker = document.getElementById('ticker');
-  const renderTicker = () => {
-    ticker.innerHTML = tickerData.map(r => `
-      <div class="ticker-row">
-        <span class="ticker-sym">${r.s}</span>
-        <span class="ticker-label">${r.l}</span>
-        <span class="ticker-price">${r.p.toFixed(2)}</span>
-        <span class="ticker-change ${r.c >= 0 ? 'up' : 'down'}">${r.c >= 0 ? '▲' : '▼'} ${Math.abs(r.c).toFixed(2)}%</span>
-      </div>
-    `).join('');
-  };
-  if (ticker) {
-    renderTicker();
-    setInterval(() => {
-      tickerData.forEach(r => {
-        const drift = (Math.random() - 0.48) * 0.12;
-        r.p = Math.max(0.01, r.p * (1 + drift / 100));
-        r.c = r.c + drift;
-      });
-      renderTicker();
-    }, 2200);
-  }
-
   const hb = document.getElementById('navHamburger');
   const mob = document.getElementById('navMobile');
   if (hb && mob) {
@@ -1812,14 +1779,14 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
     {
       "@type": "SiteNavigationElement",
       "name": "Shipping",
-      "url": "https://mbcapitalstrategiesglobal.com/pages/shipping.html",
-      "description": "Tanker, LNG carriers, bulkers — dividend research from the shipping sector"
+      "url": "https://mbcapitalstrategiesglobal.com/pages/shipping-stocks-yield-on-cost-my-portfolio.html",
+      "description": "My eleven shipping stocks: yield on cost and current yield"
     },
     {
       "@type": "SiteNavigationElement",
       "name": "Mining",
-      "url": "https://mbcapitalstrategiesglobal.com/pages/mining.html",
-      "description": "Gold, copper, coal, uranium — hard-asset mining with dividends"
+      "url": "https://mbcapitalstrategiesglobal.com/pages/australian-mining-dividends-franking-credits.html",
+      "description": "Mining dividends and franking credits"
     },
     {
       "@type": "SiteNavigationElement",
@@ -1830,8 +1797,8 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
     {
       "@type": "SiteNavigationElement",
       "name": "Hard Asset Guide",
-      "url": "https://mbcapitalstrategiesglobal.com/pages/hard-asset-guide.html",
-      "description": "Introduction to hard-asset investing for cashflow investors"
+      "url": "https://mbcapitalstrategiesglobal.com/blog/hard-assets-investing-guide.html",
+      "description": "How ships, mines and pipelines turn into dividends"
     },
     {
       "@type": "SiteNavigationElement",
