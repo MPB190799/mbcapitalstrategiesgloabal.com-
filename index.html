@@ -326,8 +326,7 @@ html.promo-active .header{top:47px}
 </style>
 
 <!-- LCP-Fix 2026-10-02 web-design-agent: Non-critical CSS (below-fold sections) loaded async after first paint -->
-<link rel="preload" href="/css/home-below-fold.css?v=2" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/css/home-below-fold.css?v=2"></noscript>
+<link rel="stylesheet" href="/css/home-below-fold.css?v=2">
 
 <!-- AdSense loader disabled 2026-07-11 web-design-agent: EN AdSense not yet approved; unconditional loader was still triggering Google Funding Choices CMP full-page consent modal (wrong-language on many browsers) for ZERO ad revenue -- GA4 confirms 100% bounce/0s engagement on affected pages (e.g. fomc-june-2026-hard-assets-interest-rates.html, 6 sessions). Re-enable together with ins units once EN AdSense approval is granted. ORIGINAL: -->
 <style>ins.adsbygoogle:empty{min-height:250px;display:block}@media(max-width:480px){ins.adsbygoogle:empty{min-height:280px}}</style>
@@ -347,6 +346,8 @@ html.promo-active .header{top:47px}
 </script>
 <!-- Glow-Up 2026-12: Hero-Lesbarkeit + Navigation (Design-Review) -->
 <style id="mbg-home-polish">
+/* wie DE: oben ausrichten, sonst wandert der Text beim Laden nach oben */
+@media (max-width:760px){section.hero{align-items:flex-start}}
 .hero-content{position:relative;isolation:isolate}
 .hero-content::before{content:"";position:absolute;inset:-4% -12%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,color-mix(in srgb,var(--bg) 80%,transparent) 0%,color-mix(in srgb,var(--bg) 55%,transparent) 55%,transparent 100%)}
 .hero-sub,.hero-issue,.hero-trust{text-shadow:0 1px 16px var(--bg),0 0 2px var(--bg)}

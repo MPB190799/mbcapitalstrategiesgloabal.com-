@@ -199,7 +199,7 @@
   <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
 <!-- AdSense loader disabled 2026-07-11 web-design-agent: EN AdSense not yet approved; unconditional loader was still triggering Google Funding Choices CMP full-page consent modal (wrong-language on many browsers) for ZERO ad revenue -- GA4 confirms 100% bounce/0s engagement on affected pages (e.g. fomc-june-2026-hard-assets-interest-rates.html, 6 sessions). Re-enable together with ins units once EN AdSense approval is granted. ORIGINAL: -->
-<link rel="stylesheet" href="/css/glass-global.css?v=3">
+<link rel="stylesheet" href="/css/glass-global.css?v=4">
 </head>
 <body>
     <nav class="navbar" id="navbar">
@@ -231,15 +231,15 @@
         </div>
     </section>
 
-    <section class="page-content">
+    <section role="main" class="page-content">
         <div class="container">
 
             <h2>Send a Message</h2>
             <p>Use the form below to reach out directly. Whether you have questions about shipping stocks, dividend coverage ratios, the 80/20 strategy framework, or want to discuss a specific hard-asset investment thesis — this is the right place. Serious inquiries about research collaboration, affiliate partnerships, or content licensing are also welcome.</p>
 
-            <form class="contact-form" action="mailto:mbcapitalstrategies@gmail.com" method="POST" enctype="text/plain">
+            <form class="contact-form" id="contact-form">
                 <label for="contact-name">Your Name</label>
-                <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                <input type="text" id="contact-name" autocomplete="name" name="name" placeholder="John Doe" required>
 
                 <label for="contact-email">Your Email</label>
                 <input type="email" autocomplete="email" id="contact-email" name="email" placeholder="john@example.com" required>
@@ -252,6 +252,15 @@
 
                 <button type="submit">Send Message</button>
             </form>
+            <script>
+            /* Opens the visitor's mail app with subject and text filled in (a form posting to mailto: is flagged as insecure by browsers) */
+            document.getElementById('contact-form').addEventListener('submit', function (e) {
+              e.preventDefault();
+              var v = function (n) { return document.getElementById('contact-' + n).value.trim(); };
+              location.href = 'mailto:mbcapitalstrategies@gmail.com?subject=' + encodeURIComponent(v('subject')) +
+                '&body=' + encodeURIComponent(v('message') + '\n\n' + v('name') + '\n' + v('email'));
+            });
+            </script>
 
             <p style="text-align:center; margin-top:-0.5rem; margin-bottom:2rem; color:#888; font-size:0.9rem;">Alternatively, email directly: <a href="mailto:mbcapitalstrategies@gmail.com" style="color: var(--gold-primary);">mbcapitalstrategies@gmail.com</a></p>
 

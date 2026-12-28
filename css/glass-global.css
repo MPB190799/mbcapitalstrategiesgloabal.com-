@@ -696,3 +696,14 @@ html body .page-hero .aeo-block, html body .page-hero .aeo-block p { text-align:
 :where(.ob, .article-body, .blog-post-content) :where(h2) { margin: 1.9em 0 .6em; }
 :where(.ob, .article-body, .blog-post-content) :where(h3) { margin: 1.5em 0 .4em; }
 :where(.ob, .article-body, .blog-post-content) :where(.table-wrapper) { margin: 1em 0 1.4em; }
+
+/* Links nicht nur an der Farbe erkennbar machen (WCAG 1.4.1), auch ausserhalb von <main>/<article>.
+   Knoepfe (eigene Klasse oder Hintergrund) bleiben unberuehrt. */
+html body [role="main"] p a:not([class]):not([style*="background"]),
+html body .author-box p a:not([class]),
+html body [class*="mb-newsletter"] p a:not([class]):not([style*="background"]),
+html body .picker-consent a {
+  text-decoration: underline;
+  text-decoration-color: rgba(182,150,48,0.45);
+  text-underline-offset: 3px;
+}
