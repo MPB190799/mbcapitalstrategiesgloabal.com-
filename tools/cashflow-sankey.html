@@ -464,8 +464,8 @@
       host.innerHTML='';
       arr.forEach((r,i)=>{
         const div=document.createElement('div');div.className='row';
-        div.innerHTML=`<input type="text" placeholder="Label" value="${(r.name||'').replace(/"/g,'&quot;')}">
-          <input class="amt" type="number" inputmode="decimal" min="0" placeholder="0" value="${r.amt}">
+        div.innerHTML=`<input type="text" aria-label="Label" placeholder="Label" value="${(r.name||'').replace(/"/g,'&quot;')}">
+          <input class="amt" type="number" aria-label="Amount" inputmode="decimal" min="0" placeholder="0" value="${r.amt}">
           <button class="del" title="delete">×</button>`;
         const [n,a]=div.querySelectorAll('input');
         n.oninput=e=>{arr[i].name=e.target.value;draw();save()};
