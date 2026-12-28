@@ -689,3 +689,10 @@ html body .page-hero .aeo-block, html body .page-hero .aeo-block p { text-align:
 @media (max-width: 700px) {
   html body .page-hero .container > p:not(.post-meta) { text-align: left; }
 }
+
+/* Reading rhythm: the page reset sets every margin to 0. :where() keeps the
+   specificity at zero, so page rules and inline margins still win. */
+:where(.ob, .article-body, .blog-post-content) :where(p, ul, ol) { margin-bottom: 1em; }
+:where(.ob, .article-body, .blog-post-content) :where(h2) { margin: 1.9em 0 .6em; }
+:where(.ob, .article-body, .blog-post-content) :where(h3) { margin: 1.5em 0 .4em; }
+:where(.ob, .article-body, .blog-post-content) :where(.table-wrapper) { margin: 1em 0 1.4em; }

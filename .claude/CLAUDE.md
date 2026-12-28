@@ -58,6 +58,14 @@ Fachlich: Reederei nur als Profiteur einer Rate nennen, wenn sie die Schiffsklas
 (TORM und Scorpio Tankers = Produktentanker, keine VLCCs). `.github/workflows/article-gate.yml` meldet
 Verstöße nach direkten Pushes auf `main` (rot), kann den Push aber nicht verhindern.
 
+**11. Nur eigener englischer Inhalt (seit 28.12.2026).** Google zählt maschinell übersetzte Seiten ohne Mehrwert zu „scaled content abuse“. Deshalb:
+keine Übersetzung oder Umformulierung deutscher Artikel mehr veröffentlichen. Jeder Artikel braucht etwas, das es auf
+der deutschen Seite nicht gibt (eigene Depotdaten, Steuer- oder Handelsfrage internationaler Anleger, eigene Rechnung
+mit verlinkter Primärquelle). Die am 28.12.2026 entfernten Übersetzungen, Einzelglossarseiten und Weiterleitungen
+nicht wiederherstellen, nicht auf `index` setzen und nicht in Menüs, Listen, `llms.txt` oder Sitemaps aufnehmen.
+Neue Begriffe kommen in `pages/glossary.html`, nicht auf eigene Seiten. Leitzins, Gold- und Ölpreis nur mit Datum und
+Link zur Primärquelle nennen (Fehler bis 28.12.: „Fed senkt“ und „Gold über $6,280“, beides falsch).
+
 **Automatisch abgesichert (läuft vor jedem Deploy, `.claude/scripts/post-publish.sh`):**
 `fix-names.py` → `add-sources.py` (EN-Seite: über `.github/workflows/post-publish.yml`, das Ergebnis wird zurück-committet). Das ersetzt die Regeln oben NICHT,
 sondern fängt nur bekannte Fehler ab.

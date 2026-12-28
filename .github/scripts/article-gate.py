@@ -18,7 +18,8 @@ GEPRÜFT WIRD (nur blog/*.html, die indexierbar sind):
   4. Zahlen in Title / Meta-Description / og / twitter stehen auch im sichtbaren Text.
   5. FAQ (JSON-LD): Frage steht sichtbar auf der Seite, jede Zahl der Antwort im Text.
   6. Keine Prozess-Spuren ("Transkript", "Videopaket", Platzhalter).
-  7. Warnungen: Title > 60 Zeichen; Prüf-Sidecar meldet "pass", Ledger aber "checked: false".
+  7. Keine Übersetzung der deutschen Seite, keine Prüfdaten im HTML (Regeln 4 und 11).
+  8. Warnungen: Title > 60 Zeichen; Prüf-Sidecar meldet "pass", Ledger aber "checked: false".
 
 Aufruf (im Repo-Root):
     python3 .github/scripts/article-gate.py blog/neu.html [...]       # alles blockiert
@@ -222,7 +223,13 @@ def check(path):
     if m:
         err.append(f"Regel 4: Prozess-Spur im Text: „{m.group(0)}“")
 
-    # 7) Prüf-Sidecar widerspricht sich
+    # 7) Regel 11: eigener Inhalt, keine Prüfdaten im Quelltext
+    if "translation-of-de-site" in src:
+        err.append("Regel 11: Seite ist als Übersetzung der deutschen Seite markiert")
+    if re.search(r'["\']?(?:factcheck_ledger|qa_score|checker)["\']?\s*:', src):
+        err.append("Regel 4: Prüfdaten (QA/Faktencheck) stehen im HTML")
+
+    # 8) Prüf-Sidecar widerspricht sich
     side = read(path + ".qa.json")
     if side:
         try:

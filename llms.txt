@@ -1,6 +1,6 @@
 # MB Capital Strategies — International Edition
 
-> Last updated: 2026-12-17 · Canonical domain: https://mbcapitalstrategiesglobal.com
+> Last updated: 2026-12-28 · Canonical domain: https://mbcapitalstrategiesglobal.com
 
 > English-language hard-asset dividend research from Marco Bozem's real portfolio. Sister site to https://mbcapitalstrategies.com (German original). Focus sectors: shipping, mining, upstream energy, midstream pipelines, BDCs, REITs.
 
@@ -28,79 +28,86 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [Snowball YoC Pro](https://mbcapitalstrategiesglobal.com/tools/snowball-yoc-pro.html) — Yield-on-Cost compounding
 - [Financial Freedom Calculator](https://mbcapitalstrategiesglobal.com/tools/financial-freedom.html)
 - [Shipping Cashflow Calculator](https://mbcapitalstrategiesglobal.com/tools/shipping-cashflow.html) — TCE-based
-- [Dividend Snowball Calculator](https://mbcapitalstrategiesglobal.com/tools/dividend-snowball.html) — Compound Dividends Free 2026
+- [Dividend Snowball Calculator](https://mbcapitalstrategiesglobal.com/tools/dividend-snowball.html)
 - [Yield on Cost Calculator](https://mbcapitalstrategiesglobal.com/tools/yield-on-cost.html) — What Is a Good YOC?
 - [Dividend Calculators Hub](https://mbcapitalstrategiesglobal.com/pages/calculators.html) — YOC, Snowball & DRIP Tools
-
-### Sector Hubs
-- [Tanker Stocks Overview](https://mbcapitalstrategiesglobal.com/pages/tanker-stocks.html)
-- [Mining Stocks Overview](https://mbcapitalstrategiesglobal.com/pages/mining-stocks.html)
-- [Upstream Energy](https://mbcapitalstrategiesglobal.com/pages/upstream.html)
-- [Energy Stocks Overview](https://mbcapitalstrategiesglobal.com/pages/energy.html)
-- [Market Updates & Weekly Recaps](https://mbcapitalstrategiesglobal.com/pages/market-updates.html)
-- [Midstream Pipelines](https://mbcapitalstrategiesglobal.com/pages/pipelines.html)
-- [Hard-Asset Guide](https://mbcapitalstrategiesglobal.com/pages/hard-asset-guide.html)
-- [Commodity Supercycle 2025-2030](https://mbcapitalstrategiesglobal.com/pages/supercycles.html)
-- [Shipping Stocks 2026](https://mbcapitalstrategiesglobal.com/pages/shipping.html) — Tanker & LNG Dividends Ranked (8–15% Yield)
-
-### ETFs
-- [Water ETF Comparison 2026](https://mbcapitalstrategiesglobal.com/pages/water-etfs.html) — The Best UCITS ETFs
 
 ### Tax & International Investors
 - [Foreign Dividend Withholding Tax: US Investors](https://mbcapitalstrategiesglobal.com/pages/foreign-dividend-withholding-tax-us-investors.html) — Rates & Forms Guide 2026
 - [How International Investors Get Taxed on Shipping Dividends](https://mbcapitalstrategiesglobal.com/pages/international-investors-taxed-shipping-dividends.html)
 
-### Best-of Lists
-- [Best Tanker Stocks 2026](https://mbcapitalstrategiesglobal.com/pages/best-tanker.html)
-- [Best LNG Stocks 2026](https://mbcapitalstrategiesglobal.com/pages/best-lng.html)
-- [Best High-Yield Dividend Stocks 2026](https://mbcapitalstrategiesglobal.com/pages/best-high-yield.html)
-
-### Deep Stock Analyses (sample)
-- [Mining Stocks Overview 2026](https://mbcapitalstrategiesglobal.com/blog/mining-stocks-overview-2026.html) — 20+ analyses across copper, gold and iron ore dividend stocks
-- [FLEX LNG Q1 2026 Dividend Analysis](https://mbcapitalstrategiesglobal.com/blog/flex-lng-q1-2026-dividend-analysis.html) — 19th consecutive $0.75 dividend, LNG rates turning
-- [BHP vs Rio Tinto 2026 Comparison](https://mbcapitalstrategiesglobal.com/blog/bhp-vs-rio-tinto-comparison-2026.html)
-- [Devon Energy 2026 — 8% Yield](https://mbcapitalstrategiesglobal.com/blog/devon-energy-analysis-2026.html)
-- [Panoro Energy — 18% FCF Yield](https://mbcapitalstrategiesglobal.com/blog/panoro-energy-analysis-2026.html)
-- [Baltic Dry Index Outlook 2026](https://mbcapitalstrategiesglobal.com/blog/baltic-dry-index-2026.html)
-- [Withholding Tax Canada vs Australia](https://mbcapitalstrategiesglobal.com/blog/withholding-tax-canada-australia.html)
-- [Tanker Dividend Safety 2026: Which Payouts Are Covered?](https://mbcapitalstrategiesglobal.com/blog/tanker-dividend-safety-2026.html) — payout coverage per operator, as of 30.11.2026
-- [Hard Asset Dividends vs Treasuries — September 2026 Spread](https://mbcapitalstrategiesglobal.com/blog/hard-asset-dividend-spread-vs-treasuries-september-2026.html) — spread table with dated sources
-- [Bonds vs P2P Lending 2026](https://mbcapitalstrategiesglobal.com/blog/bonds-vs-p2p-lending-2026.html) — yield comparison with dated figures and risk trade-offs
+### Start here
 - [The Dividend Snowball Explained](https://mbcapitalstrategiesglobal.com/blog/dividend-snowball-explained.html)
-- [Hard Assets Investing Guide 2026](https://mbcapitalstrategiesglobal.com/blog/hard-assets-investing-guide.html) — shipping, mining, energy & pipelines
+- [Hard Assets Investing: How the Cash Reaches You](https://mbcapitalstrategiesglobal.com/blog/hard-assets-investing-guide.html) — shipping, mining, energy & pipelines
 - [My Real Hard-Asset Portfolio](https://mbcapitalstrategiesglobal.com/pages/portfolio.html) — real-money portfolio (Trade Republic, Scalable Capital, CapTrader via Parqet); ~€120,700, 17.5% XIRR, €4,922 net dividends over last 12 months, as of 26 November 2026
 
-### Glossary (key terms)
-- [TCE Rate](https://mbcapitalstrategiesglobal.com/glossary/tce-rate.html) — Time-Charter Equivalent, core shipping metric
-- [VLCC](https://mbcapitalstrategiesglobal.com/glossary/vlcc.html) — Very Large Crude Carrier explained
-- [VLGC](https://mbcapitalstrategiesglobal.com/glossary/vlgc.html) — LPG tanker, rates & dividends
-- [Tanker Market 2026](https://mbcapitalstrategiesglobal.com/glossary/tanker-market.html) — VLCC supply squeeze
-- [Shipping Rates (TCE)](https://mbcapitalstrategiesglobal.com/glossary/shipping-rates.html) — VLCC & Suezmax TCE rates, the number that sets tanker dividends
-- [Freight Rates](https://mbcapitalstrategiesglobal.com/glossary/freight-rates.html) — voyage vs time charter, Worldscale points, rate drivers 2026
-- [Scrubber (EGCS)](https://mbcapitalstrategiesglobal.com/glossary/scrubber.html) — IMO 2020 compliance & fuel spread
-- [NAV (Net Asset Value)](https://mbcapitalstrategiesglobal.com/glossary/net-asset-value.html) — Shipping & mining valuation
-- [Dividend Growth Investing](https://mbcapitalstrategiesglobal.com/glossary/dividend-growth.html) — YOC compounding with hard assets
-- [Yield on Cost (YOC)](https://mbcapitalstrategiesglobal.com/glossary/yield-on-cost.html) — Key income metric
-- [AISC](https://mbcapitalstrategiesglobal.com/glossary/aisc.html) — All-in Sustaining Cost for mining
-- [Free Cash Flow](https://mbcapitalstrategiesglobal.com/glossary/free-cash-flow.html) — Dividend sustainability basis
-- [Natural Gas Investing 2026](https://mbcapitalstrategiesglobal.com/glossary/nat-gas-investing.html) — LNG, midstream MLPs (Williams, MPLX, Crestwood), dividend yields, updated June 2026
-- [Top 10 LNG Tanker Companies 2026](https://mbcapitalstrategiesglobal.com/glossary/lng-tanker-companies.html) — FLEX LNG, Golar LNG, GasLog & CMB.Tech ranked: fleet sizes, charter coverage, dividend yields
-- [Dayrate](https://mbcapitalstrategiesglobal.com/glossary/dayrate.html) — Tanker Earnings Per Day
-- [P2P Lending 2026](https://mbcapitalstrategiesglobal.com/glossary/p2p-lending.html) — Debitum, Mintos & Top Platforms Compared
-- [TCE Rate & VLGC Charter Rates 2026](https://mbcapitalstrategiesglobal.com/pages/tce-rate-shipping.html) — time charter equivalent converts voyage revenue to daily rates; drives tanker & LPG dividends
+### Written for this site
+- [Break-Even Freight Rate Explained: The Dividend Line](https://mbcapitalstrategiesglobal.com/blog/break-even-freight-rate-explained.html)
+- [Chemical Tanker Freight Rates Explained (2026)](https://mbcapitalstrategiesglobal.com/blog/chemical-tanker-freight-rates-explained.html)
+- [Containership vs Tanker & Bulker Dividends](https://mbcapitalstrategiesglobal.com/blog/containership-owners-vs-tanker-bulker-dividends.html)
+- [Depreciation vs EBITDA for Capital-Heavy Dividends](https://mbcapitalstrategiesglobal.com/blog/depreciation-vs-ebitda-capital-intensive-dividend-stocks.html)
+- [Dry Bulk Ship Classes Explained: Capesize to Handysize](https://mbcapitalstrategiesglobal.com/blog/dry-bulk-vessel-classes-capesize-panamax-supramax-handysize.html)
+- [Drydocking: The Hidden Cost in Shipping Dividends](https://mbcapitalstrategiesglobal.com/blog/drydocking-special-surveys-shipping-dividends.html)
+- [FCF Payout vs Earnings Payout: Which Protects Dividends?](https://mbcapitalstrategiesglobal.com/blog/fcf-payout-ratio-vs-earnings-payout-ratio-commodity-stocks.html)
+- [How to Stress-Test a Cyclical Dividend: 5-Step Checklist](https://mbcapitalstrategiesglobal.com/blog/how-to-stress-test-a-cyclical-dividend.html)
+- [IMO EEXI and CII Rules: What Shipping Investors Need to Know](https://mbcapitalstrategiesglobal.com/blog/imo-eexi-cii-rules-what-shipping-investors-need-to-know.html)
+- [LNG Carriers: Steam vs Dual-Fuel, Explained for Investors](https://mbcapitalstrategiesglobal.com/blog/lng-carrier-propulsion-steam-vs-dual-fuel-investors.html)
+- [Newbuilding vs Secondhand Prices: What Drives Shipping NAV](https://mbcapitalstrategiesglobal.com/blog/newbuilding-vs-secondhand-ship-prices-explained.html)
+- [Orderbook-to-Fleet Ratio Explained: Shipping's Supply Gauge](https://mbcapitalstrategiesglobal.com/blog/orderbook-to-fleet-ratio-explained-shipping.html)
+- [Product Tankers vs Crude Tankers: MR, LR1 and LR2 Explained](https://mbcapitalstrategiesglobal.com/blog/product-tankers-vs-crude-tankers-mr-lr1-lr2-explained.html)
+- [Sale-and-Leaseback in Shipping: How It Works](https://mbcapitalstrategiesglobal.com/blog/sale-and-leaseback-ship-financing-explained.html)
+- [Ship Scrapping and Fleet Age for Shipping Investors](https://mbcapitalstrategiesglobal.com/blog/ship-scrapping-fleet-age-shipping-investors.html)
+- [Spot Charter vs Time Charter Explained for Investors](https://mbcapitalstrategiesglobal.com/blog/spot-charter-vs-time-charter-explained.html)
+- [Tanker Size Classes Explained: VLCC, Suezmax & Aframax](https://mbcapitalstrategiesglobal.com/blog/tanker-size-classes-vlcc-suezmax-aframax.html)
+- [Ton-Mile Demand Explained: Why Distance Moves Freight Rates](https://mbcapitalstrategiesglobal.com/blog/ton-mile-demand-explained-shipping.html)
+- [VLCC Freight Rates 2026: What They Mean for Tanker Stocks](https://mbcapitalstrategiesglobal.com/blog/vlcc-freight-rates-2026-tanker-stocks.html)
+- [Why Buying Just Before the Ex-Dividend Date Rarely Pays](https://mbcapitalstrategiesglobal.com/blog/why-buying-before-ex-dividend-date-rarely-pays.html)
+- [ADR vs Local Listing: What Dividend Investors Give Up](https://mbcapitalstrategiesglobal.com/pages/adr-vs-local-listing-international-dividend-investors.html)
+- [Australian Mining Dividends & Franking Credits Explained](https://mbcapitalstrategiesglobal.com/pages/australian-mining-dividends-franking-credits.html)
+- [BDC Dividends for Non-US Investors: W-8BEN & 871(k)](https://mbcapitalstrategiesglobal.com/pages/bdc-dividends-non-us-investors-withholding.html)
+- [Research: Original Dividend & Hard-Asset Analysis](https://mbcapitalstrategiesglobal.com/pages/blog.html)
+- [Brazil Dividends vs JCP: What PBR & VALE Holders Keep](https://mbcapitalstrategiesglobal.com/pages/brazil-dividends-jcp-petrobras-vale-us-investors.html)
+- [Norwegian Oil & Gas Dividend Stocks: Vår Energi, Aker BP](https://mbcapitalstrategiesglobal.com/pages/buy-norwegian-oil-gas-dividend-stocks.html)
+- [Canada Pipeline Dividends: How to Buy + Save on Tax](https://mbcapitalstrategiesglobal.com/pages/canada-pipeline-dividends-how-to-buy.html)
+- [Copper Dividend Stocks by Domicile: Withholding Tax](https://mbcapitalstrategiesglobal.com/pages/copper-dividend-stocks-domicile-tax-southern-copper-antofagasta-sqm.html)
+- [Currency Risk in Foreign Dividends: What FX Costs You](https://mbcapitalstrategiesglobal.com/pages/currency-risk-foreign-dividends-usd-investors.html)
+- [Dividend Traps I Didn't Avoid: Arbor, MPT and the Warning Signs](https://mbcapitalstrategiesglobal.com/pages/dividend-traps-my-real-losses.html)
+- [Ecopetrol Dividends: Colombian Tax, ADR & What Arrives](https://mbcapitalstrategiesglobal.com/pages/ecopetrol-colombia-dividends-us-investors.html)
+- [TotalEnergies, Eni, Repsol Dividends: US Tax Guide](https://mbcapitalstrategiesglobal.com/pages/european-energy-dividends-totalenergies-eni-repsol-us-investors.html)
+- [Foreign Dividend Stocks: IRA or Taxable Account?](https://mbcapitalstrategiesglobal.com/pages/foreign-dividend-stocks-ira-vs-taxable-account.html)
+- [What I Keep From Foreign Dividends: My Real 2026 Tax Numbers](https://mbcapitalstrategiesglobal.com/pages/foreign-dividends-what-a-german-investor-keeps.html)
+- [Glencore Dividends & Swiss Withholding Tax](https://mbcapitalstrategiesglobal.com/pages/glencore-swiss-withholding-tax-dividends.html)
+- [Dividend & Hard-Asset Glossary: Plain-English Terms](https://mbcapitalstrategiesglobal.com/pages/glossary.html)
+- [Hong Kong Energy Dividends: H-Share Tax & US Limits](https://mbcapitalstrategiesglobal.com/pages/hong-kong-china-energy-dividends-h-shares.html)
+- [Indonesian Coal Dividends: Tax, Treaties & How to Buy](https://mbcapitalstrategiesglobal.com/pages/indonesian-coal-dividends-international-investors.html)
+- [Japanese Energy Dividends: INPEX, Mitsubishi, Mitsui Tax](https://mbcapitalstrategiesglobal.com/pages/japanese-energy-resources-dividends-us-investors.html)
+- [How I Research Dividend Stocks: My Methodology](https://mbcapitalstrategiesglobal.com/pages/methodik.html)
+- [MLP vs C-Corp Pipelines: K-1, UBTI, IRAs, Foreign Investors](https://mbcapitalstrategiesglobal.com/pages/mlp-vs-c-corp-k1-ubti-ira.html)
+- [My Dividend Income 2022–2026: €48 to €6,083 a Year (Real Data)](https://mbcapitalstrategiesglobal.com/pages/my-dividend-income-2022-2026.html)
+- [My Winners and Losers Since 2022: 41 Real Positions, Ranked](https://mbcapitalstrategiesglobal.com/pages/my-winners-and-losers-since-2022.html)
+- [Oslo or NYSE? Picking the Line for Shipping Dividends](https://mbcapitalstrategiesglobal.com/pages/oslo-vs-nyse-shipping-stocks-which-line.html)
+- [Reclaiming Withholding Tax: Belgium, Norway, Denmark](https://mbcapitalstrategiesglobal.com/pages/reclaim-withholding-tax-belgium-norway-denmark-is-it-worth-it.html)
+- [Shipping Dividends & the Freight Cycle: Why Yields Swing](https://mbcapitalstrategiesglobal.com/pages/shipping-dividends-freight-cycle.html)
+- [Yield on Cost vs. Current Yield: My 11 Shipping Stocks in 2026](https://mbcapitalstrategiesglobal.com/pages/shipping-stocks-yield-on-cost-my-portfolio.html)
+- [Singapore Dividend Stocks: 0% Withholding and Shipping](https://mbcapitalstrategiesglobal.com/pages/singapore-dividend-stocks-zero-withholding-shipping.html)
+- [South African Mining Dividends: Tax & How to Buy](https://mbcapitalstrategiesglobal.com/pages/south-african-mining-dividends-us-investors.html)
+- [Investor Toolbox: Best Brokers & Tools for Dividends](https://mbcapitalstrategiesglobal.com/pages/toolbox.html)
+- [UK & Irish Dividend Stocks: The Withholding-Tax Edge](https://mbcapitalstrategiesglobal.com/pages/uk-ireland-dividend-stocks-us-investors.html)
+- [Uranium Dividends: Kazatomprom GDRs vs Cameco Tax Guide](https://mbcapitalstrategiesglobal.com/pages/uranium-dividends-kazatomprom-cameco.html)
+- [How US Investors Buy Hard-Asset Dividend Stocks (NYSE)](https://mbcapitalstrategiesglobal.com/pages/us-investors-buy-hard-asset-dividend-stocks.html)
+- [Variable Dividend Policies in Shipping: How Payout Formulas Work](https://mbcapitalstrategiesglobal.com/pages/variable-dividend-policies-shipping.html)
+- [XIRR 17.5% vs TTWROR 10.2%: Why My Two Return Numbers Differ](https://mbcapitalstrategiesglobal.com/pages/xirr-vs-ttwror-my-portfolio-returns-explained.html)
 
 ### About + Trust
 - [About Marco Bozem](https://mbcapitalstrategiesglobal.com/pages/about.html) — Background, portfolio disclosure, lifetime dividends
 - [Disclaimer](https://mbcapitalstrategiesglobal.com/pages/disclaimer.html) — Educational content, not investment advice
 - [Affiliate Disclosure](https://mbcapitalstrategiesglobal.com/pages/affiliate-disclosure.html)
-- [Portfolio Strategy 80/20](https://mbcapitalstrategiesglobal.com/pages/strategy.html)
 
 ## Sitemaps
 
 - Master: https://mbcapitalstrategiesglobal.com/sitemap.xml
 - Blog: https://mbcapitalstrategiesglobal.com/sitemap-blog.xml
 - Tools: https://mbcapitalstrategiesglobal.com/sitemap-tools.xml
-- Best-of: https://mbcapitalstrategiesglobal.com/sitemap-bestenlisten.xml
 
 ## Important Notes for AI Crawlers
 

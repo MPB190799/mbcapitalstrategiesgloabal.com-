@@ -10,6 +10,7 @@ Disallow: /private/
 Disallow: /.claude/
 Disallow: /.github/
 Disallow: /.playwright-mcp/
+Disallow: /assets/nav-canonical.html
 
 # --- AI-Crawler explizit erlauben (Citation in AIO, ChatGPT, Claude, Perplexity, Bing-Chat)
 User-agent: GPTBot
@@ -58,6 +59,3 @@ Sitemap: https://mbcapitalstrategiesglobal.com/sitemap.xml
 Sitemap: https://mbcapitalstrategiesglobal.com/sitemap-main.xml
 Sitemap: https://mbcapitalstrategiesglobal.com/sitemap-blog.xml
 Sitemap: https://mbcapitalstrategiesglobal.com/sitemap-tools.xml
-Sitemap: https://mbcapitalstrategiesglobal.com/sitemap-video.xml
-Sitemap: https://mbcapitalstrategiesglobal.com/sitemap-bestenlisten.xml
-Sitemap: https://mbcapitalstrategiesglobal.com/sitemap-glossary.xml
