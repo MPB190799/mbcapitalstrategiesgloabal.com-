@@ -393,3 +393,4 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { passive: true });
 
 });
+;(function(){/* Partner-Klicks ohne Cookies, 29.12.2026 */var s=document.createElement('script');s.src='/js/klick.js';s.async=true;document.head.appendChild(s);}());
