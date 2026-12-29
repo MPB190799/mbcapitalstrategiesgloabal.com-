@@ -340,7 +340,7 @@
       <p style="color:#c8cfe0;line-height:1.7;margin-bottom:16px">The Yield on Cost (YOC) Snowball Calculator models the compounding power of dividend reinvestment over time. Unlike standard dividend calculators that track yield on current price, this tool tracks yield relative to your original purchase price — which grows each year as dividends are reinvested.</p>
       <p style="color:#c8cfe0;line-height:1.7;margin-bottom:16px"><strong style="color:#D4AF37;">Why YOC matters more than current yield:</strong> A shipping stock you bought at $20/share that now pays $3.00/share annually has a YOC of 15% — regardless of whether the current stock price makes the current yield 8% or 12%. YOC tracks the return on your actual investment cost, not today's market price. This is the number that tells you how well your original investment decision is working.</p>
       <p style="color:#c8cfe0;line-height:1.7;margin-bottom:16px"><strong style="color:#D4AF37;">Snowball effect:</strong> When dividends are reinvested (DRIP), each reinvestment buys more shares. More shares generate more dividends. Those dividends buy yet more shares. This compounding accelerates dramatically over 10-20 year periods. The calculator shows you the year-by-year snowball growth — both in dividend income and in portfolio value.</p>
-      <p style="color:#c8cfe0;line-height:1.7;margin-bottom:16px"><strong style="color:#D4AF37;">Practical example (Marco's framework):</strong> A position in TORM (TRMD) purchased at average cost $22/share with a variable dividend averaging $2.50/year gives a YOC of approximately 11.4%. Over 10 years with 5% annual dividend growth and full reinvestment, the YOC on original cost can reach 18-22%. The snowball calculator models this trajectory precisely, allowing you to set realistic income targets before making investment decisions.</p>
+      <p style="color:#c8cfe0;line-height:1.7;margin-bottom:16px"><strong style="color:#D4AF37;">Practical example (Marco's framework):</strong> A position in TORM (TRMD) purchased at average cost $22/share with a variable dividend averaging $2.50/year gives a YOC of approximately 11.4%. With 5% annual dividend growth alone, the YOC on original cost rises to about 18.5% after 10 years; full reinvestment lifts it further. Tanker dividends are cyclical, so run the calculator with 0% growth as your base case.</p>
       <p style="color:#c8cfe0;line-height:1.7;margin-bottom:16px"><strong style="color:#D4AF37;">YOC ≥8% quality threshold:</strong> Marco's personal benchmark is YOC ≥8% within 3-5 years of purchase at original cost. This filter ensures the position generates meaningful income relative to capital deployed. For variable-dividend companies (tankers, coal miners), the YOC calculation uses normalized mid-cycle dividends, not peak cycle payouts. Use the calculator to stress-test different rate/commodity scenarios before committing capital.</p>
       <h2 style="color:#D4AF37;font-size:1.15rem;margin:2.5rem 0 0.8rem;border-top:1px solid rgba(212,175,55,0.15);padding-top:1.5rem;">Hard-Asset Dividend Snowball: Real-World Sector Examples</h2>
       <p style="color:#c8cfe0;line-height:1.8;margin-bottom:1.4rem;">The snowball effect is not abstract theory — it plays out differently in each hard-asset sector I follow. Understanding those sector-specific dynamics helps you set more realistic inputs for this calculator and interpret the projections correctly.</p>
@@ -360,9 +360,9 @@
       <h2 style="color:#D4AF37;font-size:1.15rem;margin:2.5rem 0 0.8rem;border-top:1px solid rgba(212,175,55,0.15);padding-top:1.5rem;">The Three Inputs That Matter Most</h2>
       <p style="color:#c8cfe0;line-height:1.8;margin-bottom:1.4rem;">From running this calculator across hundreds of portfolio scenarios, three inputs have the most decisive impact on the final YOC and portfolio value:</p>
       <ol style="color:#c8cfe0;line-height:2;padding-left:1.5rem;margin-bottom:1.4rem;">
-        <li><strong style="color:#e8c95a;">Starting yield (not dividend growth rate):</strong> In hard assets, starting yield dominates outcomes over 20 years because growth rates are moderate and variable. A 9% starting yield with 2% growth beats a 4% starting yield with 8% growth for the first 15 years. At year 20 they converge. This means getting the entry price right — buying at a historically attractive yield — matters enormously.</li>
+        <li><strong style="color:#e8c95a;">Starting yield (not dividend growth rate):</strong> In hard assets, starting yield dominates outcomes over 20 years because growth rates are moderate and variable. A 9% starting yield with 2% growth beats a 4% starting yield with 8% growth for roughly the first 14 years. After that the faster grower pulls ahead. This means getting the entry price right — buying at a historically attractive yield — matters enormously.</li>
         <li><strong style="color:#e8c95a;">Monthly contribution consistency:</strong> The compounding in this calculator accelerates most dramatically when contributions continue through market downturns. Investors who stop buying when yields spike (prices fall) lose the best reinvestment opportunities. Setting a fixed monthly contribution and holding to it through full cycles is how real snowballs are built in practice.</li>
-        <li><strong style="color:#e8c95a;">Reinvestment completeness:</strong> The difference between full DRIP (100% reinvestment) and taking dividends as cash is substantial over 15–20 years. At 7% yield with 5% growth over 20 years, full DRIP produces roughly 2.4x the final portfolio value versus zero reinvestment. Even partial DRIP (50%) captures most of the benefit.</li>
+        <li><strong style="color:#e8c95a;">Reinvestment completeness:</strong> The difference between full DRIP (100% reinvestment) and taking dividends as cash is substantial over 15–20 years. At 7% yield with 5% growth over 20 years, full DRIP produces roughly 3.9x the final portfolio value versus zero reinvestment, before taxes and assuming the share price grows with the dividend. Partial DRIP (50%) still roughly doubles it.</li>
       </ol>
       <p style="color:#c8cfe0;line-height:1.8;margin-bottom:1.4rem;font-style:italic;border-left:3px solid rgba(212,175,55,0.4);padding-left:16px;">All projections are hypothetical and assume constant dividend growth, full reinvestment, and no tax drag. Real outcomes vary with market prices, dividend changes, taxes, and transaction costs. This tool is for illustrative and educational purposes only. Not financial advice. Always verify dividend data from official company filings before making investment decisions.</p>
 
@@ -432,20 +432,18 @@
             tbody.innerHTML = '';
             var portfolio = initInvest;
             var costBasis = initInvest;
-            var effectiveYieldRate = yieldRate;
             var year1Income = 0;
 
             for (var y = 1; y <= years; y++) {
-                // Dividends earned this year based on portfolio and growing yield
-                var annualIncome = portfolio * effectiveYieldRate;
+                // Price grows with the dividend: market yield stays constant, new money earns the entered yield (fix 2026-12-29)
+                var annualIncome = portfolio * yieldRate;
                 if (y === 1) year1Income = annualIncome;
 
                 // Reinvest dividends + add contributions
                 portfolio += annualIncome + annualContrib;
                 costBasis += annualContrib;
 
-                // Yield grows for next year
-                effectiveYieldRate = yieldRate * Math.pow(1 + growthRate, y);
+                portfolio *= (1 + growthRate);
 
                 var yoc = (annualIncome / costBasis) * 100;
                 var monthlyIncome = annualIncome / 12;
@@ -456,7 +454,7 @@
                 tbody.appendChild(tr);
             }
 
-            var lastYearIncome = portfolio * effectiveYieldRate;
+            var lastYearIncome = portfolio * yieldRate;
             var finalIncome = lastYearIncome;
             var finalYOC = costBasis > 0 ? (finalIncome / costBasis) * 100 : 0;
             var incomeMultiple = year1Income > 0 ? (finalIncome / year1Income) : 0;

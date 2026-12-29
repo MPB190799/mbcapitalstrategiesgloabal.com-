@@ -317,6 +317,7 @@
                     <div class="result-row"><span class="result-label">Current Annual Dividend Income</span><span class="result-value" id="curIncome">—</span></div>
                     <div class="result-row"><span class="result-label">Coverage Ratio (now)</span><span class="result-value" id="coverage">—</span></div>
                     <div class="result-row"><span class="result-label">Projected Portfolio at Freedom</span><span class="result-value" id="projPortfolio">—</span></div>
+                    <p style="color:#aaa;font-size:0.8rem;margin-top:0.8rem;">Assumption: share prices rise at the same pace as dividends, so new purchases earn the yield you entered. Before taxes, expenses not adjusted for inflation. Not investment advice.</p>
                 </div>
             </div>
             <p style="margin-top:2rem;"><em>Free financial freedom calculator: determine how many years until your dividend income covers all monthly expenses.</em></p>
@@ -350,7 +351,7 @@
 
         <p style="color:#c8cfe0;line-height:1.8;margin-bottom:1.2rem;">Consider a portfolio of pipeline stocks: Enbridge (ENB) has raised its dividend for 31 consecutive years. At a 3–5% annual growth rate, a $40,000 income stream becomes $65,000 in 12 years without any additional contribution. That is a built-in inflation hedge that fixed-income instruments (bonds, CDs) simply cannot provide.</p>
 
-        <p style="color:#c8cfe0;line-height:1.8;margin-bottom:1.2rem;">In the calculator above, the dividend growth rate input models this compounding effect. Even a modest 3% annual growth rate dramatically shortens the time to financial freedom because the portfolio's income keeps outpacing expenses over time. Set the growth rate to 0% and compare: the difference in years is often 5–8 years on a typical portfolio.</p>
+        <p style="color:#c8cfe0;line-height:1.8;margin-bottom:1.2rem;">In the calculator above, the dividend growth rate input models this compounding effect. Even a modest 3% annual growth rate shortens the time to financial freedom because the portfolio's income keeps outpacing expenses over time. Set the growth rate to 0% and compare: the difference is roughly 2 to 7 years, depending on how much you contribute.</p>
 
         <h3 style="color:#D4AF37;font-size:1.2rem;font-weight:700;margin:1.8rem 0 0.8rem;">How to Use This Calculator: A Practical Walkthrough</h3>
 
@@ -359,7 +360,7 @@
         <ul style="color:#c8cfe0;line-height:1.8;margin-bottom:1.2rem;padding-left:1.5rem;">
             <li style="margin-bottom:0.6rem;"><strong style="color:#f0f4ff;">Monthly Expenses:</strong> Your total monthly outgoing costs — rent/mortgage, food, utilities, healthcare, transport. Be honest; this is your target passive income. Most investors in Western Europe or North America are in the $2,500–$6,000 range.</li>
             <li style="margin-bottom:0.6rem;"><strong style="color:#f0f4ff;">Current Portfolio:</strong> The market value of your invested portfolio today. Not your savings account — just the capital currently deployed in dividend-producing assets.</li>
-            <li style="margin-bottom:0.6rem;"><strong style="color:#f0f4ff;">Monthly Contribution:</strong> What you add to the portfolio each month. This is the biggest lever you control. Increasing monthly contributions from $1,000 to $2,000 often shaves 5–10 years off your timeline.</li>
+            <li style="margin-bottom:0.6rem;"><strong style="color:#f0f4ff;">Monthly Contribution:</strong> What you add to the portfolio each month. This is the biggest lever you control. Increasing monthly contributions from $1,000 to $2,000 shaves roughly 3 years off your timeline in the default example (about 16 instead of 13 years at 3% dividend growth).</li>
             <li style="margin-bottom:0.6rem;"><strong style="color:#f0f4ff;">Average Yield:</strong> The blended yield across your portfolio. A diversified hard-asset portfolio with shipping, pipelines, and mining typically lands between 6% and 10%. Be conservative here — assume a 7% yield if your current mix is unclear.</li>
             <li style="margin-bottom:0.6rem;"><strong style="color:#f0f4ff;">Dividend Growth:</strong> The expected annual percentage increase in your dividends. For stable dividend growers (pipelines, REITs), 3–5% is realistic. For variable-dividend shipping stocks (TORM, Frontline), growth is less predictable — use 2% conservatively.</li>
         </ul>
@@ -474,17 +475,16 @@
             var curIncome = portfolio * yieldRate;
             var coverage = (curIncome / annualExp) * 100;
 
-            // Simulate year by year: portfolio grows via contributions + DRIP, yield grows
+            // Simulate year by year: contributions + DRIP; price grows with the dividend, new money earns the market yield (fix 2026-12-29)
             var p = portfolio;
-            var currentYieldRate = yieldRate;
             var yearsToFreedom = 0;
             var maxYears = 100;
             for (var y = 1; y <= maxYears; y++) {
-                var annualDivIncome = p * currentYieldRate;
+                var annualDivIncome = p * yieldRate;
                 p += monthlyContrib * 12;
                 p += annualDivIncome; // reinvesting dividends
-                currentYieldRate = yieldRate * Math.pow(1 + growthRate, y);
-                var income = p * currentYieldRate;
+                p *= (1 + growthRate);
+                var income = p * yieldRate;
                 if (income >= annualExp) {
                     yearsToFreedom = y;
                     break;
