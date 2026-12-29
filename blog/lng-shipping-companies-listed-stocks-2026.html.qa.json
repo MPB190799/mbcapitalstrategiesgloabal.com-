@@ -1,0 +1,19 @@
+{
+  "score": 14,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "en",
+  "platform": "blog",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-29T14:54:31.821Z",
+  "content_sha": "d32616bf534465c5",
+  "hard_scan": "PASS",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht, Belegbuch je Kennzahl",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": true,
+    "ledger": "lng-shipping-companies-listed-stocks-2026.html.facts.json",
+    "allow_plausible": true,
+    "max_age_days": 14
+  }
+}

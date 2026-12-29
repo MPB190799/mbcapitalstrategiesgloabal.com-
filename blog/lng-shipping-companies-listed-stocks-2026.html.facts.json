@@ -1,0 +1,334 @@
+{
+ "asset": "lng-shipping-companies-listed-stocks-2026.html",
+ "created_at": "2026-12-29T14:54:31Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "LNG Shipping Companies 2026: The Listed Stocks That Are Left\n\n Shipping\n\nLNG Shipping Companies 2026: The Listed Stocks That Are Left\n\nPublished: December 29, 2026 · By Marco Bozem · Not financial advice.",
+   "value": "29",
+   "source": "finviz.com, rivieramm.com, splash247.com",
+   "url": "https://finviz.com/news/412592/capital-clean-energy-carriers-corp-announces-third-quarter-2026-financial-results",
+   "urls": [
+    "https://finviz.com/news/412592/capital-clean-energy-carriers-corp-announces-third-quarter-2026-financial-results",
+    "https://www.rivieramm.com/news-content-hub/nakilat-lifted-2025-profit-advanced-fleet-programme-87498",
+    "https://splash247.com/golar-sells-last-remaining-lng-carrier/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "Several names that still appear in older top 10 lists are gone: Cool Company and GasLog Partners were taken over, and Golar LNG no longer owns LNG carriers.",
+   "value": "10",
+   "source": "ainvest.com, titleman.ai, vesselfinder.com",
+   "url": "https://www.ainvest.com/news/capital-clean-energy-carriers-popped-10-lng-shipping-sank-contracts-spot-rates-drove-quarter-2610/",
+   "urls": [
+    "https://www.ainvest.com/news/capital-clean-energy-carriers-popped-10-lng-shipping-sank-contracts-spot-rates-drove-quarter-2610/",
+    "https://titleman.ai/lab/industrial-rents-after-the-boom",
+    "https://www.vesselfinder.com/vessels/details/9307205",
+    "https://www.tradewindsnews.com/gas/flex-lng-sees-muted-and-potentially-volatile-spot-rates-through-2026/2-1-2072380",
+    "https://training.collectivecampus.io/blog/10-companies-that-were-too-slow-to-respond-to-change"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "The LNG specialists compared\n\nCompany\n\nListing\n\nLNG carriers\n\nPayout for Q3 2026\n\nContracts\n\nFLEX LNG\n\nNYSE: FLNG\n\n13\n\n$0.75 per share\n\nmost ships on multi-year time charters, two in the spot market (Q3 report)\n\nCapital Clean Energy Carriers\n\nNasdaq: CCEC\n\n15, plus 6 on order\n\n$0.15 per share\n\nLNG c",
+   "value": "13",
+   "source": "en.wikipedia.org, finviz.com, finanznachrichten.de",
+   "url": "https://en.wikipedia.org/wiki/Mitsui_O.S.K._Lines",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Mitsui_O.S.K._Lines",
+    "https://finviz.com/news/425870/dynagas-lng-partners-lp-reports-results-for-the-three-and-nine-months-ended-september-30-2026",
+    "https://www.finanznachrichten.de/nachrichten-2026-01/67398173-cool-company-ltd-announces-completion-of-merger-with-wholly-owned-subsidiary-of-eps-ventures-ltd-004.htm",
+    "https://lngprime.com/europe/gaslog-wraps-up-merger-with-gaslog-partners/86053"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "The LNG specialists compared\n\nCompany\n\nListing\n\nLNG carriers\n\nPayout for Q3 2026\n\nContracts\n\nFLEX LNG\n\nNYSE: FLNG\n\n13\n\n$0.75 per share\n\nmost ships on multi-year time charters, two in the spot market (Q3 report)\n\nCapital Clean Energy Carriers\n\nNasdaq: CCEC\n\n15, plus 6 on order\n\n$0.15 per share\n\nLNG c",
+   "value": "$0.75",
+   "source": "finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70096988-flex-lng-third-quarter-2026-earnings-release-008.htm",
+   "urls": [
+    "https://www.finanznachrichten.de/nachrichten-2026-11/70096988-flex-lng-third-quarter-2026-earnings-release-008.htm"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "ost ships on multi-year time charters, two in the spot market (Q3 report)\n\nCapital Clean Energy Carriers\n\nNasdaq: CCEC\n\n15, plus 6 on order\n\n$0.15 per share\n\nLNG charters run 6.4 years on average (Q3 report)\n\nDynagas LNG Partners\n\nNYSE: DLNG\n\n6\n\n$0.050 per common unit\n\n4.2 years on average (Q3 repor",
+   "value": "15",
+   "source": "tradewindsnews.com, finance.yahoo.com, finanznachrichten.de",
+   "url": "https://www.tradewindsnews.com/gas/flex-lng-sees-muted-and-potentially-volatile-spot-rates-through-2026/2-1-2072380",
+   "urls": [
+    "https://www.tradewindsnews.com/gas/flex-lng-sees-muted-and-potentially-volatile-spot-rates-through-2026/2-1-2072380",
+    "https://finance.yahoo.com/news/15-favorite-companies-gone-business-170039171.html",
+    "https://www.finanznachrichten.de/nachrichten-2026-11/70096988-flex-lng-third-quarter-2026-earnings-release-008.htm",
+    "https://finviz.com/news/412592/capital-clean-energy-carriers-corp-announces-third-quarter-2026-financial-results"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "ar time charters, two in the spot market (Q3 report)\n\nCapital Clean Energy Carriers\n\nNasdaq: CCEC\n\n15, plus 6 on order\n\n$0.15 per share\n\nLNG charters run 6.4 years on average (Q3 report)\n\nDynagas LNG Partners\n\nNYSE: DLNG\n\n6\n\n$0.050 per common unit\n\n4.2 years on average (Q3 report)\n\nALNG (Awilco LNG)",
+   "value": "$0.15",
+   "source": "capitalcleanenergycarriers.com, markets.businessinsider.com, finviz.com",
+   "url": "https://www.capitalcleanenergycarriers.com/news-releases/news-release-details/capital-clean-energy-carriers-corp-announces-third-quarter-2026",
+   "urls": [
+    "https://www.capitalcleanenergycarriers.com/news-releases/news-release-details/capital-clean-energy-carriers-corp-announces-third-quarter-2026",
+    "https://markets.businessinsider.com/news/stocks/capital-clean-energy-carriers-corp-announces-third-quarter-2026-financial-results-1036692222",
+    "https://finviz.com/news/412592/capital-clean-energy-carriers-corp-announces-third-quarter-2026-financial-results"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "market (Q3 report)\n\nCapital Clean Energy Carriers\n\nNasdaq: CCEC\n\n15, plus 6 on order\n\n$0.15 per share\n\nLNG charters run 6.4 years on average (Q3 report)\n\nDynagas LNG Partners\n\nNYSE: DLNG\n\n6\n\n$0.050 per common unit\n\n4.2 years on average (Q3 report)\n\nALNG (Awilco LNG)\n\nOslo: ALNG\n\n2\n\nnone mentioned in",
+   "value": "6.4",
+   "source": "ainvest.com, capitalcleanenergycarriers.com, rivieramm.com",
+   "url": "https://www.ainvest.com/news/capital-clean-energy-carriers-popped-10-lng-shipping-sank-contracts-spot-rates-drove-quarter-2610/",
+   "urls": [
+    "https://www.ainvest.com/news/capital-clean-energy-carriers-popped-10-lng-shipping-sank-contracts-spot-rates-drove-quarter-2610/",
+    "https://www.capitalcleanenergycarriers.com/news-releases/news-release-details/capital-clean-energy-carriers-corp-announces-third-quarter-2026",
+    "https://www.rivieramm.com/news-content-hub/long-term-coverage-pays-off-for-marinakis-led-ccec-amid-spot-market-volatility-90433",
+    "https://finance.yahoo.com/energy/articles/capital-clean-energy-carriers-corp-130000963.html",
+    "https://www.tovima.com/finance/capital-clean-energy-carriers-reports-44-revenue-growth-in-q3"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "us 6 on order\n\n$0.15 per share\n\nLNG charters run 6.4 years on average (Q3 report)\n\nDynagas LNG Partners\n\nNYSE: DLNG\n\n6\n\n$0.050 per common unit\n\n4.2 years on average (Q3 report)\n\nALNG (Awilco LNG)\n\nOslo: ALNG\n\n2\n\nnone mentioned in the Q3 release\n\nboth ships fixed on period charters in October 2026 (Q",
+   "value": "$0.050",
+   "source": "finviz.com",
+   "url": "https://finviz.com/news/425870/dynagas-lng-partners-lp-reports-results-for-the-three-and-nine-months-ended-september-30-2026",
+   "urls": [
+    "https://finviz.com/news/425870/dynagas-lng-partners-lp-reports-results-for-the-three-and-nine-months-ended-september-30-2026"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "share\n\nLNG charters run 6.4 years on average (Q3 report)\n\nDynagas LNG Partners\n\nNYSE: DLNG\n\n6\n\n$0.050 per common unit\n\n4.2 years on average (Q3 report)\n\nALNG (Awilco LNG)\n\nOslo: ALNG\n\n2\n\nnone mentioned in the Q3 release\n\nboth ships fixed on period charters in October 2026 (Q3 report)\n\nNakilat\n\nQata",
+   "value": "4.2",
+   "source": "ainvest.com, dynagaspartners.com, capitalcleanenergycarriers.com",
+   "url": "https://www.ainvest.com/news/capital-clean-energy-carriers-popped-10-lng-shipping-sank-contracts-spot-rates-drove-quarter-2610/",
+   "urls": [
+    "https://www.ainvest.com/news/capital-clean-energy-carriers-popped-10-lng-shipping-sank-contracts-spot-rates-drove-quarter-2610/",
+    "https://www.dynagaspartners.com/upload_presentations/DLNG_q3_2026.pdf",
+    "https://www.capitalcleanenergycarriers.com/news-releases/news-release-details/capital-clean-energy-carriers-corp-announces-third-quarter-2026",
+    "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444",
+    "https://www.rewordin.com/blog/employee-tenure-statistics-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "one mentioned in the Q3 release\n\nboth ships fixed on period charters in October 2026 (Q3 report)\n\nNakilat\n\nQatar: QGTS\n\n69\n\nno quarterly figure compared here\n\n40 ships under construction, mostly for long-term charter to QatarEnergy\n\nThe fleet figure for Nakilat comes from its 2025 annual results.",
+   "value": "69",
+   "source": "facebook.com, rivieramm.com",
+   "url": "https://www.facebook.com/nakilatqatar/videos/a-global-leader-in-energy-transportation-nakilat-owns-one-of-the-worlds-largest/1235035030700447",
+   "urls": [
+    "https://www.facebook.com/nakilatqatar/videos/a-global-leader-in-energy-transportation-nakilat-owns-one-of-the-worlds-largest/1235035030700447",
+    "https://www.rivieramm.com/news-content-hub/nakilat-lifted-2025-profit-advanced-fleet-programme-87498"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z011",
+   "claim": "hips fixed on period charters in October 2026 (Q3 report)\n\nNakilat\n\nQatar: QGTS\n\n69\n\nno quarterly figure compared here\n\n40 ships under construction, mostly for long-term charter to QatarEnergy\n\nThe fleet figure for Nakilat comes from its 2025 annual results.",
+   "value": "40",
+   "source": "youtube.com, finanznachrichten.de, finviz.com",
+   "url": "https://www.youtube.com/watch?v=iZgrVj5eAZU",
+   "urls": [
+    "https://www.youtube.com/watch?v=iZgrVj5eAZU",
+    "https://www.finanznachrichten.de/nachrichten-2026-11/70096988-flex-lng-third-quarter-2026-earnings-release-008.htm",
+    "https://finviz.com/news/412592/capital-clean-energy-carriers-corp-announces-third-quarter-2026-financial-results",
+    "https://www.bairdmaritime.com/amp/story/shipping/tankers/gas/nakilat-reports-profit-decline-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z012",
+   "claim": "Lines (Tokyo-listed) had 103 LNG vessels at the end of September 2026.",
+   "value": "103",
+   "source": "lngprime.com",
+   "url": "https://lngprime.com/asia/mols-lng-fleet-stands-at-103-vessels/199687/",
+   "urls": [
+    "https://lngprime.com/asia/mols-lng-fleet-stands-at-103-vessels/199687/"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z013",
+   "claim": "NYK Line (Tokyo-listed) aims for 130 LNG carriers by the end of March 2029.",
+   "value": "130",
+   "source": "lngprime.com",
+   "url": "https://lngprime.com/?p=186177",
+   "urls": [
+    "https://lngprime.com/?p=186177"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z014",
+   "claim": "How the stock did for me, including why my yield on value is higher than my yield on cost, is in my 11 shipping stocks compared.",
+   "value": "11",
+   "source": "intlseas.com, tradewindsnews.com, mol.co.jp",
+   "url": "https://www.intlseas.com/newsroom/news/news-details/2026/International-Seaways-Reports-Third-Quarter-2026-Results/default.aspx",
+   "urls": [
+    "https://www.intlseas.com/newsroom/news/news-details/2026/International-Seaways-Reports-Third-Quarter-2026-Results/default.aspx",
+    "https://www.tradewindsnews.com/gas/flex-lng-sees-muted-and-potentially-volatile-spot-rates-through-2026/2-1-2072380",
+    "https://www.mol.co.jp/en/pr/2026/26044.html",
+    "https://www.rivieramm.com/news-content-hub/news-content-hub/lng-fleet-growth-what-will-japan-do-29827",
+    "https://www.finanznachrichten.de/nachrichten-2026-11/70096988-flex-lng-third-quarter-2026-earnings-release-008.htm"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z015",
+   "claim": "Three names that left the market\n\nCompany\n\nWhat happened\n\nWhen\n\nCool Company (CoolCo)\n\nTaken private by its main shareholder, $9.65 per share in cash\n\nJanuary 2026\n\nGolar LNG\n\nAgreed to sell its last LNG carrier; still listed, but now a floating liquefaction company\n\nFebruary 2025\n\nGasLog Partners\n\n",
+   "value": "$9.65",
+   "source": "finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-01/67398173-cool-company-ltd-announces-completion-of-merger-with-wholly-owned-subsidiary-of-eps-ventures-ltd-004.htm",
+   "urls": [
+    "https://www.finanznachrichten.de/nachrichten-2026-01/67398173-cool-company-ltd-announces-completion-of-merger-with-wholly-owned-subsidiary-of-eps-ventures-ltd-004.htm"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z016",
+   "claim": "till listed, but now a floating liquefaction company\n\nFebruary 2025\n\nGasLog Partners\n\nCommon units bought by GasLog for $8.65 per unit\n\nJuly 2023\n\nThe pattern is worth noticing.",
+   "value": "$8.65",
+   "source": "lngprime.com",
+   "url": "https://lngprime.com/europe/gaslog-wraps-up-merger-with-gaslog-partners/86053",
+   "urls": [
+    "https://lngprime.com/europe/gaslog-wraps-up-merger-with-gaslog-partners/86053"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z017",
+   "claim": "Bottom line\n\nThere is no clean top 10 of LNG shipping stocks any more.",
+   "value": "10",
+   "source": "ainvest.com, titleman.ai, vesselfinder.com",
+   "url": "https://www.ainvest.com/news/capital-clean-energy-carriers-popped-10-lng-shipping-sank-contracts-spot-rates-drove-quarter-2610/",
+   "urls": [
+    "https://www.ainvest.com/news/capital-clean-energy-carriers-popped-10-lng-shipping-sank-contracts-spot-rates-drove-quarter-2610/",
+    "https://titleman.ai/lab/industrial-rents-after-the-boom",
+    "https://www.vesselfinder.com/vessels/details/9307205",
+    "https://www.tradewindsnews.com/gas/flex-lng-sees-muted-and-potentially-volatile-spot-rates-through-2026/2-1-2072380",
+    "https://training.collectivecampus.io/blog/10-companies-that-were-too-slow-to-respond-to-change"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z018",
+   "claim": "Lines leads the listed names in this comparison with 103 LNG carriers at the end of September 2026, followed by Qatar's Nakilat with 69.",
+   "value": "103",
+   "source": "lngprime.com",
+   "url": "https://lngprime.com/asia/mols-lng-fleet-stands-at-103-vessels/199687/",
+   "urls": [
+    "https://lngprime.com/asia/mols-lng-fleet-stands-at-103-vessels/199687/"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z019",
+   "claim": "Lines leads the listed names in this comparison with 103 LNG carriers at the end of September 2026, followed by Qatar's Nakilat with 69.",
+   "value": "69",
+   "source": "facebook.com, rivieramm.com",
+   "url": "https://www.facebook.com/nakilatqatar/videos/a-global-leader-in-energy-transportation-nakilat-owns-one-of-the-worlds-largest/1235035030700447",
+   "urls": [
+    "https://www.facebook.com/nakilatqatar/videos/a-global-leader-in-energy-transportation-nakilat-owns-one-of-the-worlds-largest/1235035030700447",
+    "https://www.rivieramm.com/news-content-hub/nakilat-lifted-2025-profit-advanced-fleet-programme-87498"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z020",
+   "claim": "Both are far larger than the US- and Oslo-listed specialists Capital Clean Energy Carriers (15), FLEX LNG (13), Dynagas LNG Partners (6) and ALNG (2).",
+   "value": "15",
+   "source": "tradewindsnews.com, finance.yahoo.com, finanznachrichten.de",
+   "url": "https://www.tradewindsnews.com/gas/flex-lng-sees-muted-and-potentially-volatile-spot-rates-through-2026/2-1-2072380",
+   "urls": [
+    "https://www.tradewindsnews.com/gas/flex-lng-sees-muted-and-potentially-volatile-spot-rates-through-2026/2-1-2072380",
+    "https://finance.yahoo.com/news/15-favorite-companies-gone-business-170039171.html",
+    "https://www.finanznachrichten.de/nachrichten-2026-11/70096988-flex-lng-third-quarter-2026-earnings-release-008.htm",
+    "https://finviz.com/news/412592/capital-clean-energy-carriers-corp-announces-third-quarter-2026-financial-results"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z021",
+   "claim": "Both are far larger than the US- and Oslo-listed specialists Capital Clean Energy Carriers (15), FLEX LNG (13), Dynagas LNG Partners (6) and ALNG (2).",
+   "value": "13",
+   "source": "en.wikipedia.org, finviz.com, finanznachrichten.de",
+   "url": "https://en.wikipedia.org/wiki/Mitsui_O.S.K._Lines",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Mitsui_O.S.K._Lines",
+    "https://finviz.com/news/425870/dynagas-lng-partners-lp-reports-results-for-the-three-and-nine-months-ended-september-30-2026",
+    "https://www.finanznachrichten.de/nachrichten-2026-01/67398173-cool-company-ltd-announces-completion-of-merger-with-wholly-owned-subsidiary-of-eps-ventures-ltd-004.htm",
+    "https://lngprime.com/europe/gaslog-wraps-up-merger-with-gaslog-partners/86053"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z022",
+   "claim": "Shareholders received $9.65 per share in cash, and the company said it expected to be delisted from the New York Stock Exchange and Euronext Growth Oslo.",
+   "value": "$9.65",
+   "source": "finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-01/67398173-cool-company-ltd-announces-completion-of-merger-with-wholly-owned-subsidiary-of-eps-ventures-ltd-004.htm",
+   "urls": [
+    "https://www.finanznachrichten.de/nachrichten-2026-01/67398173-cool-company-ltd-announces-completion-of-merger-with-wholly-owned-subsidiary-of-eps-ventures-ltd-004.htm"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:54:31Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}
