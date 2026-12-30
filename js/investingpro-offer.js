@@ -3,7 +3,7 @@
    Ausserhalb jeder Phase bleibt ueberall der dauerhafte 15-%-Text stehen. */
 (function () {
   var PHASEN = [
-    { name: 'New Year Sale', rabatt: '55%', bisText: 'January 28, 2027', von: '2026-12-17T18:00:00Z', bis: '2027-01-28T23:59:59Z' }
+    { name: 'New Year Sale', rabatt: 'up to 55%', bisText: 'January 28, 2027', von: '2026-12-17T18:00:00Z', bis: '2027-01-28T23:59:59Z' }
   ];
   var jetzt = Date.now();
   var p = PHASEN.filter(function (x) { return jetzt >= Date.parse(x.von) && jetzt <= Date.parse(x.bis); })[0];
@@ -11,7 +11,7 @@
   function alle(s, f) { Array.prototype.forEach.call(document.querySelectorAll(s), f); }
   function start() {
     alle('[data-ip]', function (e) { var w = p[e.getAttribute('data-ip')]; if (w) e.textContent = w; });
-    alle('.ip-sale', function (e) { e.style.display = ''; });
+    alle('.ip-sale,.ipro-hinweis', function (e) { e.style.display = ''; });
     alle('.ip-evergreen', function (e) { e.style.display = 'none'; });
     alle('a[href*="investing-referral.com"]', function (a) {
       if (a.closest('.ip-sale')) return;

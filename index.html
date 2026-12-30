@@ -948,6 +948,13 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
 
 
 <!-- FREE TOOLS -->
+<!-- InvestingPro-Aktion (30.12.2026): nur waehrend einer laufenden Phase sichtbar, Daten aus js/investingpro-offer.js -->
+<section class="ipro-hinweis" style="display:none;padding:32px 0" aria-label="Advertisement: InvestingPro">
+  <div style="width:calc(100% - 40px);max-width:1180px;margin:0 auto"><a href="/investingpro/" style="background:rgba(10,10,10,.86);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;padding:22px 28px;border:1px solid var(--accent,#cfb06a);border-radius:16px;text-decoration:none;color:var(--fg)">
+    <span><small style="display:block;opacity:.75;letter-spacing:.08em">Advertisement &middot; affiliate</small><strong style="font-size:1.15rem">InvestingPro <span data-ip="name">New Year Sale</span>: <span data-ip="rabatt">up to 55%</span> off until <span data-ip="bisText">January 28, 2027</span></strong></span>
+    <span style="color:var(--accent,#cfb06a);font-weight:600">What it does &rarr;</span></a></div>
+</section>
+
 <section id="tools" aria-labelledby="tools-h">
   <div class="wrap">
     <div class="section-head reveal">
@@ -2112,5 +2119,6 @@ try{
 </script>
 <!-- 3D compass: small module file; it lazy-loads Three.js itself after load+idle (LCP stays the static WebP) -->
 <script src="js/compass-3d.js?v=3d4-handy" type="module"></script>
+<script src="/js/investingpro-offer.js" defer></script>
 </body>
 </html>
