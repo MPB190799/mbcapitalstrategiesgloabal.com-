@@ -504,8 +504,13 @@
       if (!live) {
         live = true;
         /* Erst NACH dem ersten echten Frame umschalten: Bild ausblenden */
-        backdrop.classList.add('is-3d');
-        document.body.classList.add('compass-3d-live');
+        /* In zwei Bildern: erst die Neigung loesen, dann auf fixed wechseln. Beides zugleich
+           zaehlte der Browser als Layout-Sprung (CLS 0,24). */
+        backdrop.classList.add('pre-3d');
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          backdrop.classList.add('is-3d');
+          document.body.classList.add('compass-3d-live');
+        }));
       }
     };
     requestAnimationFrame(frame);

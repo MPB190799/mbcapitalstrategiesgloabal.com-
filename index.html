@@ -489,6 +489,7 @@ a.trust-item:hover .trust-lab{color:var(--accent)}
    glint stay in the DOM as LCP/fallback and are only hidden. Without WebGL, with
    reduced-motion or Save-Data the class is never set — everything stays as before.
    The 2D tilt (rotateX) is dropped in 3D mode — the model carries its own tilt. */
+.compass-backdrop.pre-3d{transform:translate(-50%,-50%);transition:none}
 .compass-backdrop.is-3d{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);transition:none}
 .compass-backdrop.is-3d .compass-img{opacity:0;animation:none;transition:opacity .7s ease .1s}
 .compass-backdrop.is-3d .compass-svg-overlay,.compass-backdrop.is-3d .compass-ring,.compass-backdrop.is-3d .compass-glint{display:none}
@@ -2127,7 +2128,7 @@ try{
 })();
 </script>
 <!-- 3D compass: small module file; it lazy-loads Three.js itself after load+idle (LCP stays the static WebP) -->
-<script src="js/compass-3d.js?v=3d4-handy" type="module"></script>
+<script src="js/compass-3d.js?v=3d5" type="module"></script>
 <script src="/js/investingpro-offer.js" defer></script>
 </body>
 </html>
