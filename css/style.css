@@ -2816,3 +2816,5 @@ button:focus-visible,
 
 [id^="google_anchor"],.gad-anchor-container{display:none!important}
 ins.adsbygoogle[data-anchor-shown="true"]{display:none!important}
+
+.page-hero .aeo-block p{max-width:none;text-align:left}
