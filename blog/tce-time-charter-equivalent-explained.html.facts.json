@@ -1,0 +1,385 @@
+{
+ "asset": "tce-time-charter-equivalent-explained.html",
+ "created_at": "2026-12-30T09:14:12Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "TCE in Shipping Explained: Time Charter Equivalent\n\n Shipping\n\nTCE in Shipping: Time Charter Equivalent Explained\n\nPublished: December 30, 2026 · By Marco Bozem · Not financial advice.",
+   "value": "30",
+   "source": "ml-eu.globenewswire.com, nalog.gov.ru, hellenicshippingnews.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://www.nalog.gov.ru/",
+    "https://www.hellenicshippingnews.com/frontline-sees-spot-tces-for-the-full-third-quarter-of-2023-to-be-lower-than-the-tces-currently-contracted/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "Deducted, in $ thousand: voyage expenses and commission 226,396, administrative income and other non-vessel items 4,185.",
+   "value": "226,396",
+   "source": "ml-eu.globenewswire.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "Deducted, in $ thousand: voyage expenses and commission 226,396, administrative income and other non-vessel items 4,185.",
+   "value": "4,185",
+   "source": "ml-eu.globenewswire.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "For the spot voyages the division looks like this:\n\nSpot voyages, Q3 2026\n\nTCE income, $ thousand\n\nDays\n\nTCE per day\n\nVLCC\n\n313,232\n\n2,109\n\n$148,500\n\nSuezmax\n\n165,496\n\n1,615\n\n$102,500\n\nLR2 / Aframax\n\n100,431\n\n1,481\n\n$67,800\n\nSpot TCE is only half the story\n\nSome of the VLCCs and Suezmaxes were on ti",
+   "value": "313,232",
+   "source": "ml-eu.globenewswire.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "For the spot voyages the division looks like this:\n\nSpot voyages, Q3 2026\n\nTCE income, $ thousand\n\nDays\n\nTCE per day\n\nVLCC\n\n313,232\n\n2,109\n\n$148,500\n\nSuezmax\n\n165,496\n\n1,615\n\n$102,500\n\nLR2 / Aframax\n\n100,431\n\n1,481\n\n$67,800\n\nSpot TCE is only half the story\n\nSome of the VLCCs and Suezmaxes were on ti",
+   "value": "2,109",
+   "source": "ml-eu.globenewswire.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "For the spot voyages the division looks like this:\n\nSpot voyages, Q3 2026\n\nTCE income, $ thousand\n\nDays\n\nTCE per day\n\nVLCC\n\n313,232\n\n2,109\n\n$148,500\n\nSuezmax\n\n165,496\n\n1,615\n\n$102,500\n\nLR2 / Aframax\n\n100,431\n\n1,481\n\n$67,800\n\nSpot TCE is only half the story\n\nSome of the VLCCs and Suezmaxes were on ti",
+   "value": "$148,500",
+   "source": "ml-eu.globenewswire.com, facebook.com, frontierpicks.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://www.facebook.com/groups/616885411769284/posts/24312301258467700",
+    "https://frontierpicks.com/dossiers/FRO/",
+    "https://www.ainvest.com/news/tanker-stocks-are-already-pricing-the-hormuz-fire-out-2612",
+    "https://www.frontlineplc.cy/fro-third-quarter-and-nine-months-2026-results"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "For the spot voyages the division looks like this:\n\nSpot voyages, Q3 2026\n\nTCE income, $ thousand\n\nDays\n\nTCE per day\n\nVLCC\n\n313,232\n\n2,109\n\n$148,500\n\nSuezmax\n\n165,496\n\n1,615\n\n$102,500\n\nLR2 / Aframax\n\n100,431\n\n1,481\n\n$67,800\n\nSpot TCE is only half the story\n\nSome of the VLCCs and Suezmaxes were on ti",
+   "value": "165,496",
+   "source": "ml-eu.globenewswire.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "For the spot voyages the division looks like this:\n\nSpot voyages, Q3 2026\n\nTCE income, $ thousand\n\nDays\n\nTCE per day\n\nVLCC\n\n313,232\n\n2,109\n\n$148,500\n\nSuezmax\n\n165,496\n\n1,615\n\n$102,500\n\nLR2 / Aframax\n\n100,431\n\n1,481\n\n$67,800\n\nSpot TCE is only half the story\n\nSome of the VLCCs and Suezmaxes were on ti",
+   "value": "1,615",
+   "source": "ml-eu.globenewswire.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "For the spot voyages the division looks like this:\n\nSpot voyages, Q3 2026\n\nTCE income, $ thousand\n\nDays\n\nTCE per day\n\nVLCC\n\n313,232\n\n2,109\n\n$148,500\n\nSuezmax\n\n165,496\n\n1,615\n\n$102,500\n\nLR2 / Aframax\n\n100,431\n\n1,481\n\n$67,800\n\nSpot TCE is only half the story\n\nSome of the VLCCs and Suezmaxes were on ti",
+   "value": "$102,500",
+   "source": "ml-eu.globenewswire.com, tickertrends.io",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://tickertrends.io/transcripts/FRO/Q3-earnings-transcript-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "For the spot voyages the division looks like this:\n\nSpot voyages, Q3 2026\n\nTCE income, $ thousand\n\nDays\n\nTCE per day\n\nVLCC\n\n313,232\n\n2,109\n\n$148,500\n\nSuezmax\n\n165,496\n\n1,615\n\n$102,500\n\nLR2 / Aframax\n\n100,431\n\n1,481\n\n$67,800\n\nSpot TCE is only half the story\n\nSome of the VLCCs and Suezmaxes were on ti",
+   "value": "100,431",
+   "source": "ml-eu.globenewswire.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z011",
+   "claim": "For the spot voyages the division looks like this:\n\nSpot voyages, Q3 2026\n\nTCE income, $ thousand\n\nDays\n\nTCE per day\n\nVLCC\n\n313,232\n\n2,109\n\n$148,500\n\nSuezmax\n\n165,496\n\n1,615\n\n$102,500\n\nLR2 / Aframax\n\n100,431\n\n1,481\n\n$67,800\n\nSpot TCE is only half the story\n\nSome of the VLCCs and Suezmaxes were on ti",
+   "value": "1,481",
+   "source": "ml-eu.globenewswire.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z012",
+   "claim": "For the spot voyages the division looks like this:\n\nSpot voyages, Q3 2026\n\nTCE income, $ thousand\n\nDays\n\nTCE per day\n\nVLCC\n\n313,232\n\n2,109\n\n$148,500\n\nSuezmax\n\n165,496\n\n1,615\n\n$102,500\n\nLR2 / Aframax\n\n100,431\n\n1,481\n\n$67,800\n\nSpot TCE is only half the story\n\nSome of the VLCCs and Suezmaxes were on ti",
+   "value": "$67,800",
+   "source": "ml-eu.globenewswire.com, gurufocus.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://www.gurufocus.com/news/9213231/frontline-plc-fro-q3-2026-earnings-call-highlights-record-q4-bookings-at-562600-per-day-and-44-billion-cash-generation-potential"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z013",
+   "claim": "That changes the average:\n\nQ3 2026, per day\n\nSpot TCE\n\nTime charter TCE\n\nTotal TCE\n\nVLCC\n\n$148,500\n\n$88,600\n\n$125,900\n\nSuezmax\n\n$102,500\n\n$84,600\n\n$101,500\n\nHeadlines usually quote the spot figure.",
+   "value": "$148,500",
+   "source": "ml-eu.globenewswire.com, facebook.com, frontierpicks.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://www.facebook.com/groups/616885411769284/posts/24312301258467700",
+    "https://frontierpicks.com/dossiers/FRO/",
+    "https://www.ainvest.com/news/tanker-stocks-are-already-pricing-the-hormuz-fire-out-2612",
+    "https://www.frontlineplc.cy/fro-third-quarter-and-nine-months-2026-results"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z014",
+   "claim": "That changes the average:\n\nQ3 2026, per day\n\nSpot TCE\n\nTime charter TCE\n\nTotal TCE\n\nVLCC\n\n$148,500\n\n$88,600\n\n$125,900\n\nSuezmax\n\n$102,500\n\n$84,600\n\n$101,500\n\nHeadlines usually quote the spot figure.",
+   "value": "$88,600",
+   "source": "ml-eu.globenewswire.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z015",
+   "claim": "That changes the average:\n\nQ3 2026, per day\n\nSpot TCE\n\nTime charter TCE\n\nTotal TCE\n\nVLCC\n\n$148,500\n\n$88,600\n\n$125,900\n\nSuezmax\n\n$102,500\n\n$84,600\n\n$101,500\n\nHeadlines usually quote the spot figure.",
+   "value": "$125,900",
+   "source": "ml-eu.globenewswire.com, discussion.fool.com, au.investing.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://discussion.fool.com/t/frontline-fro-q3-2026-results/127506",
+    "https://au.investing.com/news/stock-market-news/frontline-q3-2026-slides-tanker-boom-drives-record-profitability-93CH-4787051"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z016",
+   "claim": "That changes the average:\n\nQ3 2026, per day\n\nSpot TCE\n\nTime charter TCE\n\nTotal TCE\n\nVLCC\n\n$148,500\n\n$88,600\n\n$125,900\n\nSuezmax\n\n$102,500\n\n$84,600\n\n$101,500\n\nHeadlines usually quote the spot figure.",
+   "value": "$102,500",
+   "source": "ml-eu.globenewswire.com, tickertrends.io",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://tickertrends.io/transcripts/FRO/Q3-earnings-transcript-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z017",
+   "claim": "That changes the average:\n\nQ3 2026, per day\n\nSpot TCE\n\nTime charter TCE\n\nTotal TCE\n\nVLCC\n\n$148,500\n\n$88,600\n\n$125,900\n\nSuezmax\n\n$102,500\n\n$84,600\n\n$101,500\n\nHeadlines usually quote the spot figure.",
+   "value": "$84,600",
+   "source": "ml-eu.globenewswire.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z018",
+   "claim": "That changes the average:\n\nQ3 2026, per day\n\nSpot TCE\n\nTime charter TCE\n\nTotal TCE\n\nVLCC\n\n$148,500\n\n$88,600\n\n$125,900\n\nSuezmax\n\n$102,500\n\n$84,600\n\n$101,500\n\nHeadlines usually quote the spot figure.",
+   "value": "$101,500",
+   "source": "ml-eu.globenewswire.com, discussion.fool.com, au.investing.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://discussion.fool.com/t/frontline-fro-q3-2026-results/127506",
+    "https://au.investing.com/news/stock-market-news/frontline-q3-2026-slides-tanker-boom-drives-record-profitability-93CH-4787051"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z019",
+   "claim": "For the VLCCs that was $148,500, but more than a third of the VLCC days were on time charter, so the class earned $125,900 on average.",
+   "value": "$148,500",
+   "source": "ml-eu.globenewswire.com, facebook.com, frontierpicks.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://www.facebook.com/groups/616885411769284/posts/24312301258467700",
+    "https://frontierpicks.com/dossiers/FRO/",
+    "https://www.ainvest.com/news/tanker-stocks-are-already-pricing-the-hormuz-fire-out-2612",
+    "https://www.frontlineplc.cy/fro-third-quarter-and-nine-months-2026-results"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z020",
+   "claim": "For the VLCCs that was $148,500, but more than a third of the VLCC days were on time charter, so the class earned $125,900 on average.",
+   "value": "$125,900",
+   "source": "ml-eu.globenewswire.com, discussion.fool.com, au.investing.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://discussion.fool.com/t/frontline-fro-q3-2026-results/127506",
+    "https://au.investing.com/news/stock-market-news/frontline-q3-2026-slides-tanker-boom-drives-record-profitability-93CH-4787051"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z021",
+   "claim": "At the end of the quarter it counted 667 contracted ballast days for its VLCCs.",
+   "value": "667",
+   "source": "ml-eu.globenewswire.com, bairdmaritime.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://www.bairdmaritime.com/shipping/tankers/frontline-books-record-tanker-rates"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z022",
+   "claim": "In its November report Frontline showed contracted VLCC spot TCE of $562,600 per day for 68% of the fourth-quarter spot days.",
+   "value": "$562,600",
+   "source": "ml-eu.globenewswire.com, facebook.com, shipuniverse.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://www.facebook.com/groups/616885411769284/posts/24312301258467700",
+    "https://www.shipuniverse.com/news/frontline-lands-reported-24-million-vlcc-fixture-as-tanker-owners-hold-out-for-higher-rates/",
+    "https://frontierpicks.com/dossiers/FRO/",
+    "https://www.ainvest.com/news/missile-riyadh-rate-hike-disguise-2611/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z023",
+   "claim": "In its November report Frontline showed contracted VLCC spot TCE of $562,600 per day for 68% of the fourth-quarter spot days.",
+   "value": "68%",
+   "source": "ml-eu.globenewswire.com, shipuniverse.com, facebook.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://www.shipuniverse.com/news/580000-a-day-for-a-supertanker-10-numbers-behind-the-vlcc-freight-boom",
+    "https://www.facebook.com/groups/616885411769284/posts/24312301258467700",
+    "https://www.seatrade-maritime.com/tankers/dht-books-68-of-vlcc-q4-spot-days-at-a-staggering-579-900-average",
+    "https://frontierpicks.com/dossiers/FRO/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z024",
+   "claim": "Compare it with the break-even rate: Frontline put its average cash break-even for VLCCs at $24,100 per day over the following twelve months.",
+   "value": "$24,100",
+   "source": "ml-eu.globenewswire.com, shipuniverse.com, finance.yahoo.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://www.shipuniverse.com/news/frontline-lands-reported-24-million-vlcc-fixture-as-tanker-owners-hold-out-for-higher-rates/",
+    "https://finance.yahoo.com/quote/FRO.OL/earnings/FRO.OL-Q3-2026-earnings_call-537262.html",
+    "https://preprod.thefly.com/fro/transcripts",
+    "https://tickertrends.io/transcripts/FRO/Q3-earnings-transcript-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z025",
+   "claim": "Frontline, for example, divided the spot TCE income of its VLCCs by 2,109 spot days and reported $148,500 per day for the third quarter of 2026.",
+   "value": "2,109",
+   "source": "ml-eu.globenewswire.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z026",
+   "claim": "Frontline, for example, divided the spot TCE income of its VLCCs by 2,109 spot days and reported $148,500 per day for the third quarter of 2026.",
+   "value": "$148,500",
+   "source": "ml-eu.globenewswire.com, facebook.com, frontierpicks.com",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+   "urls": [
+    "https://ml-eu.globenewswire.com/Resource/Download/eb120ac0-6993-4a84-a348-1fee115c4c8d",
+    "https://www.facebook.com/groups/616885411769284/posts/24312301258467700",
+    "https://frontierpicks.com/dossiers/FRO/",
+    "https://www.ainvest.com/news/tanker-stocks-are-already-pricing-the-hormuz-fire-out-2612",
+    "https://www.frontlineplc.cy/fro-third-quarter-and-nine-months-2026-results"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:14:12Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}
