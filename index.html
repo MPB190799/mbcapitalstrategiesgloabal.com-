@@ -258,7 +258,7 @@ html{scroll-behavior:smooth;overflow-anchor:none}
 html,body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;transition:background var(--t-med),color var(--t-med)}
 .display{font-family:var(--serif);font-weight:400;line-height:.92;letter-spacing:-.02em;font-feature-settings:"liga","dlig"}
 .display em{font-style:italic;color:var(--accent)}
-.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:10px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:10px}
 .eyebrow::before{content:"";width:22px;height:1px;background:var(--accent);display:inline-block}
 .lede{font-family:var(--serif);font-weight:300;font-size:clamp(20px,2vw,28px);line-height:1.4;color:var(--fg-muted);max-width:58ch;letter-spacing:-.005em}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
@@ -326,7 +326,7 @@ html.promo-active .header{top:47px}
 </style>
 
 <!-- LCP-Fix 2026-10-02 web-design-agent: Non-critical CSS (below-fold sections) loaded async after first paint -->
-<link rel="stylesheet" href="/css/home-below-fold.css?v=2">
+<link rel="stylesheet" href="/css/home-below-fold.css?v=3">
 
 <!-- AdSense loader disabled 2026-07-11 web-design-agent: EN AdSense not yet approved; unconditional loader was still triggering Google Funding Choices CMP full-page consent modal (wrong-language on many browsers) for ZERO ad revenue -- GA4 confirms 100% bounce/0s engagement on affected pages (e.g. fomc-june-2026-hard-assets-interest-rates.html, 6 sessions). Re-enable together with ins units once EN AdSense approval is granted. ORIGINAL: -->
 <style>ins.adsbygoogle:empty{min-height:250px;display:block}@media(max-width:480px){ins.adsbygoogle:empty{min-height:280px}}</style>
@@ -358,7 +358,7 @@ html.promo-active .header{top:47px}
 @media (max-width:600px){#hero-issue-sector-rule-en,#hero-issue-sector-en{display:none}.hero-issue span{white-space:nowrap}}
 .compass-cardinals > .cdir{display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:rgba(12,11,9,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 .compass-cardinals > .cdir b{font-family:var(--serif);font-style:italic;font-size:16px;font-weight:500;color:var(--fg)}
-.compass-cardinals > .cdir small{display:block;color:var(--fg-muted);font-family:var(--mono);font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.compass-cardinals > .cdir small{display:block;color:var(--fg-muted);font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
 </style>
 </head>
 <body>
@@ -441,7 +441,7 @@ html.promo-active .header{top:47px}
    "8 Free Calculators" / cardinal labels, worst on the muted trust-lab text. Text-shadow makes the
    3 key trust numbers legible regardless of what's behind them, no layout change. */
 .hero-trust .trust-num{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,46px);line-height:1;color:var(--accent);letter-spacing:-.02em;font-feature-settings:"lnum";text-shadow:0 2px 10px rgba(0,0,0,.55)}
-.hero-trust .trust-lab{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-muted);line-height:1.45;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.hero-trust .trust-lab{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-muted);line-height:1.45;text-shadow:0 1px 6px rgba(0,0,0,.7)}
 /* CRO 2026-07-05 web-design-agent: clickable trust stats -> surface internal linking (blog/tools) */
 a.trust-item{text-decoration:none;color:inherit;transition:transform var(--t-fast)}
 a.trust-item:hover{transform:translateY(-2px)}
@@ -452,14 +452,14 @@ a.trust-item:hover .trust-lab{color:var(--accent)}
 .hero-ctas .btn:first-child{background:var(--accent);color:var(--bg);border-color:var(--accent)}
 .hero-ctas .btn:first-child::before{display:none}
 .hero-ctas .btn:first-child:hover{background:var(--accent-bright);border-color:var(--accent-bright);color:var(--bg)}
-.btn-link{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-muted);position:relative;padding:6px 0;transition:color var(--t-fast)}
+.btn-link{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-muted);position:relative;padding:6px 0;transition:color var(--t-fast)}
 .btn-link::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;opacity:.3;transition:opacity var(--t-fast)}
 .btn-link:hover{color:var(--accent)}
 .btn-link:hover::after{opacity:.8}
 .hero-meta-card{display:flex;flex-direction:column;gap:2px;text-align:center;margin-top:14px}
 .hero-meta-name{font-family:var(--serif);font-size:18px;color:var(--fg);font-style:italic}
-.hero-meta-role{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-dim)}
-.hero-issue{display:inline-flex;align-items:baseline;gap:14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.hero-meta-role{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-dim)}
+.hero-issue{display:inline-flex;align-items:baseline;gap:14px;font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
 .hero-issue .issue-rule{flex:0 0 32px;height:1px;background:var(--accent);align-self:center}
 .hero-issue .issue-no{color:var(--fg-muted);letter-spacing:.18em}
 .hero-rule{height:1px;background:linear-gradient(90deg,transparent,var(--border-strong) 20%,var(--border-strong) 80%,transparent);margin:64px 0 0}
@@ -509,10 +509,10 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
 .compass-cardinals{position:relative;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:32px auto 0;max-width:760px}
 .compass-cardinals a{display:flex;align-items:center;gap:10px;line-height:1.1;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:rgba(12,11,9,.55);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);transition:all var(--t-fast);text-decoration:none;box-shadow:0 4px 18px -8px rgba(0,0,0,.5);position:relative;overflow:hidden}
 .compass-cardinals a:hover{border-color:var(--accent);background:rgba(12,11,9,.85);transform:translateY(-2px);box-shadow:0 12px 32px -10px rgba(212,175,55,.4),0 0 0 1px rgba(212,175,55,.18)}
-.compass-cardinals a::before{content:attr(data-cardinal);font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--accent);width:18px;text-align:center;flex-shrink:0}
+.compass-cardinals a::before{content:attr(data-cardinal);font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--accent);width:18px;text-align:center;flex-shrink:0}
 .compass-cardinals a b{font-family:var(--serif);font-style:italic;font-size:16px;font-weight:500;color:var(--fg);letter-spacing:-.01em;text-transform:none}
 .compass-cardinals a:hover b{color:var(--accent-bright)}
-.compass-cardinals a small{display:block;color:var(--fg-muted);font-family:var(--mono);font-size:9px;letter-spacing:.18em;text-transform:uppercase;margin-top:2px}
+.compass-cardinals a small{display:block;color:var(--fg-muted);font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-top:2px}
 .compass-cardinals a:hover small{color:var(--accent)}
 .compass-cardinals a .cdir{display:flex;flex-direction:column}
 
@@ -523,7 +523,7 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
 .hero-signature-pill .sig-avatar img{width:100%;height:100%;object-fit:cover;object-position:center 28%}
 .hero-signature-pill .sig-text{display:flex;flex-direction:column;gap:1px;line-height:1.1}
 .hero-signature-pill .sig-name{font-family:var(--serif);font-size:14px;color:var(--fg);font-style:italic}
-.hero-signature-pill .sig-role{font-family:var(--mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-muted)}
+.hero-signature-pill .sig-role{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-muted)}
 
 @media (prefers-reduced-motion:reduce){
   .compass-backdrop .compass-img,.compass-backdrop::before{animation:none}
@@ -535,7 +535,9 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
 @media (max-width:760px){
   /* CRO 2026-06-27: tighten trust section vertical margin (28→12px) to save ~32px on mobile (part of CTAs-above-fold fix) */
   .hero-trust{gap:18px;margin:12px 0;padding:18px 0}
-  .hero-trust .trust-item{min-width:90px}
+  .hero-trust .trust-item{min-width:0;flex:1 1 0}
+  .hero-trust .trust-lab{letter-spacing:.02em}
+  .hero-trust{flex-wrap:nowrap}
   /* CRO 2026-08-03 web-design-agent: DE-parity port (DE 2026-07-19 fix, never ported to EN).
      Live Playwright/OpenClaw audit at 390x844 shows the "160+"/"8"/"YOC 6,93%" trust-stat row
      still sits directly on the brightest part of the compass face — the 2026-07-03 opacity
@@ -643,7 +645,7 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
            subscriber-count claim rather than swap in "17+" (too small to read as a trust signal,
            would just trade one credibility problem for another); the sector/portfolio claim next
            to it stays, it is true and needs no number. -->
-      <p id="hero-context-en" style="font-size:11px;color:var(--fg-muted,#c8cfe0);margin:8px auto 20px;font-family:var(--mono,monospace);letter-spacing:.08em;line-height:1.45;max-width:50ch;">Real portfolio · Shipping, Mining &amp; Energy</p>
+      <p id="hero-context-en" style="font-size:12px;color:var(--fg-muted,#c8cfe0);margin:8px auto 20px;font-family:var(--mono,monospace);letter-spacing:.08em;line-height:1.45;max-width:50ch;">Real portfolio · Shipping, Mining &amp; Energy</p>
       <div class="hero-trust" role="list" aria-label="Platform metrics">
         <a class="trust-item" href="/pages/blog.html" role="listitem" aria-label="View all research articles">
           <span class="trust-num">2022</span>
@@ -781,7 +783,7 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
 .realinv-id-text{display:flex;flex-direction:column;gap:4px}
 .realinv-name{font-family:var(--serif);font-size:clamp(28px,3.4vw,40px);line-height:1;letter-spacing:-.015em;color:var(--fg)}
 .realinv-name em{font-style:italic;color:var(--accent)}
-.realinv-creds{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--fg-muted);line-height:1.55}
+.realinv-creds{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--fg-muted);line-height:1.55}
 .realinv-creds b{color:var(--accent);font-weight:500}
 .realinv-lede{font-size:15.5px;color:var(--fg-muted);line-height:1.7;max-width:46ch;margin-bottom:28px}
 .realinv-lede strong{color:var(--fg);font-weight:500}
@@ -789,7 +791,7 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
 .realinv-stat{background:var(--surface);padding:22px 18px}
 .realinv-stat .rs-num{font-family:var(--serif);font-size:clamp(30px,3.6vw,40px);line-height:1;color:var(--fg);letter-spacing:-.02em}
 .realinv-stat .rs-num span{font-size:.42em;color:var(--accent);font-family:var(--mono);margin-left:3px;letter-spacing:.04em}
-.realinv-stat .rs-lab{margin-top:12px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-muted);line-height:1.5}
+.realinv-stat .rs-lab{margin-top:12px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-muted);line-height:1.5}
 .realinv-ctas{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
 .realinv-ctas .btn:first-child{background:var(--accent);color:var(--bg);border-color:var(--accent)}
 .realinv-ctas .btn:first-child::before{display:none}
@@ -797,9 +799,10 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
 .realinv-video{position:relative}
 .realinv-video .rv-frame{position:relative;aspect-ratio:16/9;border:1px solid var(--border-strong);border-radius:12px;overflow:hidden;background:#000;box-shadow:0 24px 60px -20px rgba(0,0,0,.7)}
 .realinv-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.realinv-video .rv-cap{margin-top:14px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-dim);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.realinv-video .rv-cap{margin-top:14px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-dim);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .realinv-video .rv-cap a{color:var(--accent)}
-.realinv-disclaimer{margin-top:26px;font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--fg-dim);line-height:1.6;border-top:1px solid var(--border);padding-top:18px}
+.realinv-video .rv-cap a{display:inline-block;padding:5px 0}
+.realinv-disclaimer{margin-top:26px;font-family:var(--mono);font-size:12px;letter-spacing:.05em;color:var(--fg-dim);line-height:1.6;border-top:1px solid var(--border);padding-top:18px}
 .realinv-disclaimer b{color:var(--fg-muted);font-weight:500}
 @media (max-width:920px){.realinv-grid{grid-template-columns:1fr;gap:40px}.realinv-video{order:-1}}
 @media (max-width:480px){.realinv-stats{grid-template-columns:1fr;}.realinv-photo{width:64px;height:64px}}
@@ -964,48 +967,48 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
     <p style="color:var(--fg-muted);max-width:60ch;margin:0 0 48px;font-family:var(--serif);font-size:18px;line-height:1.5">Free tools for cashflow investors. Yield-on-Cost, Snowball projection, Shipping cash flow and more. No signup needed. All calculations run in your browser; nothing you enter is sent to us.</p>
     <div class="tools-grid reveal" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px">
       <a class="tool-card" href="tools/dividend-calculator.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast),transform var(--t-fast);text-decoration:none">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">01 · Basic</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">01 · Basic</div>
         <h3 style="font-family:var(--serif);font-size:22px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Dividend Calculator</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Gross dividend, withholding tax, net cashflow per position.</p>
       </a>
       <a class="tool-card" href="tools/yield-on-cost.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">02 · YOC</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">02 · YOC</div>
         <h3 style="font-family:var(--serif);font-size:22px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Yield on Cost Calculator</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">YOC at purchase price + 10-year projection with cashflow table.</p>
       </a>
       <a class="tool-card" href="tools/dividend-snowball.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">03 · Snowball</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">03 · Snowball</div>
         <h3 style="font-family:var(--serif);font-size:22px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Dividend Snowball</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Simulate reinvestment + growth — see the compounding effect over 30 years.</p>
       </a>
       <a class="tool-card" href="tools/drip-calculator.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">04 · DRIP</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">04 · DRIP</div>
         <h3 style="font-family:var(--serif);font-size:22px;font-weight:500;margin:8px 0 6px;color:var(--fg)">DRIP Calculator</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Dividend reinvest in share-mode, with price path simulation.</p>
       </a>
       <a class="tool-card" href="tools/dividend-growth.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">05 · Growth</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">05 · Growth</div>
         <h3 style="font-family:var(--serif);font-size:22px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Dividend Growth</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">DGR projection: conservative, realistic and optimistic in one chart.</p>
       </a>
       <a class="tool-card" href="tools/financial-freedom.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">06 · FIRE</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">06 · FIRE</div>
         <h3 style="font-family:var(--serif);font-size:22px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Financial Freedom</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">When do dividends cover your living expenses? Get the exact answer.</p>
       </a>
       <a class="tool-card" href="tools/shipping-cashflow.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">07 · Shipping</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">07 · Shipping</div>
         <h3 style="font-family:var(--serif);font-size:22px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Shipping Cash Flow</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Model TCE rates, daily rates and per-vessel cash flow for tanker investors.</p>
       </a>
       <a class="tool-card" href="tools/snowball-yoc-pro.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast);position:relative">
-        <span style="position:absolute;top:14px;right:14px;font-family:var(--mono);font-size:9px;letter-spacing:.18em;color:var(--bg);background:var(--accent);padding:2px 8px;border-radius:2px">PRO</span>
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">08 · YOC PRO</div>
+        <span style="position:absolute;top:14px;right:14px;font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--bg);background:var(--accent);padding:2px 8px;border-radius:2px">PRO</span>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">08 · YOC PRO</div>
         <h3 style="font-family:var(--serif);font-size:22px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Snowball YOC PRO</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Multi-stock portfolio with taxes, growth and FX in a single model.</p>
       </a>
     </div>
-    <p style="margin-top:32px;color:var(--fg-dim);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase">→ All calculators: <a href="pages/calculators.html" style="color:var(--accent)">browse the full toolbox</a></p>
+    <p style="margin-top:32px;color:var(--fg-dim);font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase">→ All calculators: <a href="pages/calculators.html" style="color:var(--accent)">browse the full toolbox</a></p>
   </div>
 </section>
 
@@ -1056,106 +1059,106 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
     <p style="color:var(--fg-muted);max-width:60ch;margin:0 0 32px;font-family:var(--serif);font-size:18px;line-height:1.5">Guides and analyses written for this site — none of them adapted from the German site. My real 2026 dividend and tax numbers, the payout formulas behind shipping dividends, the dividend traps that cost me money, and practical guides for investors buying outside the issuer's home market. Withholding tax by domicile, Oslo Børs and Toronto access, what an ADR quietly costs you, what franking credits are actually worth to a non-Australian, how the freight cycle drives shipping payouts, and why Marshall Islands/Bermuda domiciles change the shipping-dividend tax math entirely.</p>
     <div class="tools-grid reveal" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px">
       <a class="tool-card" href="pages/my-dividend-income-2022-2026.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Real numbers</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Real numbers</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">My Dividend Income 2022–2026</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">From €48 to €6,027 a year — before and after tax, and why the tax rate rose from 5% to 27%.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/shipping-stocks-yield-on-cost-my-portfolio.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Real numbers</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Real numbers</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">My 11 Shipping Stocks: Yield on Cost vs. Current Yield</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">€2,181 in 2026 dividends: 18.2% on what I paid, 9.6% on today's value — position by position.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/my-winners-and-losers-since-2022.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Real numbers</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Real numbers</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">My Winners and Losers Since 2022</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">46 real positions ranked: Okeanis +264%, Frontline +189% — and Arbor Realty −88%.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/xirr-vs-ttwror-my-portfolio-returns-explained.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Real numbers</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Real numbers</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">16.6% or 10.6% a Year?</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Why my portfolio has two different returns (XIRR vs. time-weighted) and which one to quote.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/foreign-dividends-what-a-german-investor-keeps.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Real numbers</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Real numbers</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">What I Actually Keep From Foreign Dividends</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">My 2026 broker data: €6,027 gross, €1,609 tax, by company and domicile — and why Belgium cost me 42%.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/reclaim-withholding-tax-belgium-norway-denmark-is-it-worth-it.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Tax</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Tax</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Reclaiming Withholding Tax: Worth It?</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Belgium, Norway, Denmark: how the refunds work and what's at stake in my portfolio (€76 in 2026).</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/variable-dividend-policies-shipping.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Shipping</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Shipping</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">How Shipping Payout Formulas Work</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Hafnia's leverage ladder, TORM's 58–74% payouts, and how to estimate the next dividend.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/dividend-traps-my-real-losses.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Lessons</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">New · Lessons</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Dividend Traps I Didn't Avoid</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Arbor Realty −74%, Medical Properties Trust −52% in my portfolio, even after dividends — and six warning signs.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-11-26">Published Nov 26, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/us-investors-buy-hard-asset-dividend-stocks.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">US Guide</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">US Guide</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">How US Investors Buy Hard Asset Dividend Stocks</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Brokerage access, ticker mapping (ADRs vs. foreign ordinaries), and account setup for US-based investors.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-24">Published Jul 24, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-24">Published Jul 24, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/foreign-dividend-withholding-tax-us-investors.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Tax Guide</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Tax Guide</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Foreign Dividend Withholding Tax</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">What US investors actually pay on Norwegian, UK and EU dividend stocks — treaty rates, reclaim process.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-24">Published Jul 24, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-24">Published Jul 24, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/buy-norwegian-oil-gas-dividend-stocks.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Market Access</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Market Access</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Buy Norwegian Oil &amp; Gas Dividend Stocks</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Oslo Børs access for US brokers, ADR alternatives, and why Norwegian energy dividends differ from US majors.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-24">Published Jul 24, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-24">Published Jul 24, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/shipping-dividends-freight-cycle.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Cycle Mechanics</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Cycle Mechanics</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Shipping Dividends &amp; the Freight Cycle</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Why tanker and bulker dividend yields swing 3–4x within a single freight cycle — and how to time entries.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-24">Published Jul 24, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-24">Published Jul 24, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/canada-pipeline-dividends-how-to-buy.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Market Access</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Market Access</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">Canada Pipeline Dividends: How to Actually Buy Them</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Enbridge, TC Energy and Pembina all trade on the NYSE — but your tax bill depends on which line you buy on.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-30">Updated Jul 30, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-30">Updated Jul 30, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/australian-mining-dividends-franking-credits.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Tax Guide</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Tax Guide</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">What Franking Credits Are Worth to You</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">BHP, Rio and Fortescue yield well — but the part Australians prize is worth nothing to a foreign holder.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-29">Published Jul 29, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-29">Published Jul 29, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/adr-vs-local-listing-international-dividend-investors.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Structure</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Structure</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">ADR vs. Local Listing: What You Give Up</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Custody fees, FX spreads and indirect voting — the costs an ADR ticker doesn't put on the screen.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-29">Published Jul 29, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-29">Published Jul 29, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/uk-ireland-dividend-stocks-us-investors.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Tax Guide</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Tax Guide</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">The UK and Irish Withholding-Tax Edge</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">The UK charges 0% on dividends — a permanent edge over most of Europe. Ireland's 25% has an exemption worth filing for.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-29">Published Jul 29, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-29">Published Jul 29, 2026</time></div>
       </a>
       <a class="tool-card" href="pages/international-investors-taxed-shipping-dividends.html" style="display:block;padding:22px;border:1px solid var(--border);background:var(--surface);transition:border-color var(--t-fast)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Tax Guide</div>
+        <div style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">Tax Guide</div>
         <h3 style="font-family:var(--serif);font-size:20px;font-weight:500;margin:8px 0 6px;color:var(--fg)">How Shipping Dividends Are Actually Taxed</h3>
         <p style="color:var(--fg-muted);font-size:14px;line-height:1.5;margin:0">Marshall Islands and Bermuda withhold 0% — the real question is PFIC risk, which almost nobody checks.</p>
-        <div data-card-date style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-30">Published Jul 30, 2026</time></div>
+        <div data-card-date style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fg-dim,#6b7a99);margin-top:10px;text-transform:uppercase"><time datetime="2026-07-30">Published Jul 30, 2026</time></div>
       </a>
     </div>
   </div>
@@ -1177,7 +1180,7 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
       <span class="eyebrow">§05 · Latest</span>
       <h2 class="display section-title">Research &amp; <em>analysis.</em></h2>
       <!-- AEO/Freshness 2026-06-21 web-design-agent: freshness date updated 20→21 June. -->
-      <p style="font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--fg-dim,#6b7a99);margin:6px 0 0;text-transform:uppercase;">Updated: <time datetime="2026-12-30">December 30, 2026</time></p>
+      <p style="font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--fg-dim,#6b7a99);margin:6px 0 0;text-transform:uppercase;">Updated: <time datetime="2026-12-30">December 30, 2026</time></p>
     </div>
     <div class="insights-list reveal">
       <!-- webseite-aktuell-modul.py 2026-12-30: datengetrieben aus datePublished, nicht handpflegen. -->
@@ -1246,14 +1249,14 @@ canvas.compass-3d-canvas{position:absolute;inset:0;width:100%;height:100%;displa
              onerror="this.onerror=null;this.src='marco.webp'">
       </picture>
       <div style="flex:1;min-width:220px;">
-        <p style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 8px;">§08 · About the Analyst</p>
+        <p style="font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 8px;">§08 · About the Analyst</p>
         <h2 id="analyst-heading" style="font-size:clamp(1.4rem,2.5vw,1.9rem);font-family:var(--serif);font-weight:400;color:var(--fg);margin:0 0 14px;line-height:1.2;">Marco Bozem — <em style="color:var(--accent);">Hard-Asset Investor</em></h2>
         <p style="margin:0 0 12px;font-size:0.95rem;color:var(--fg-sec);line-height:1.6;">Founder of MB Capital Strategies. I have been investing my own capital since 2022, with a dedicated focus on hard-asset dividend strategies. My portfolio concentrates on shipping stocks, mining, pipelines and energy — companies that pay real cashflow, not just promise it.</p>
         <p style="margin:0 0 20px;font-size:0.9rem;color:var(--fg-muted);line-height:1.55;">All research on this platform is based on my own due diligence — public financials, SEC filings, company investor relations materials. I hold real positions in most analysed companies (CMB.Tech, TORM, FLEX LNG, Thungela, Dorian LPG and others). Skin in the game, not just commentary.</p>
         <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
-          <a href="pages/about.html" style="display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:transparent;border:1px solid #D4AF37;color:#D4AF37;border-radius:4px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s;" onmouseover="this.style.background='#D4AF37';this.style.color='#080810'" onmouseout="this.style.background='transparent';this.style.color='#D4AF37'">Full Profile ↗</a>
-          <a href="pages/portfolio.html" style="display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:transparent;border:1px solid rgba(212,175,55,0.35);color:var(--fg-muted);border-radius:4px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;" onmouseover="this.style.borderColor='#D4AF37';this.style.color='#D4AF37'" onmouseout="this.style.borderColor='rgba(212,175,55,0.35)';this.style.color='var(--fg-muted)'">Live Portfolio →</a>
-          <a href="https://www.linkedin.com/in/marco-bozem-182173295" rel="author noopener" target="_blank" style="display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:transparent;border:1px solid rgba(212,175,55,0.35);color:var(--fg-muted);border-radius:4px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;" onmouseover="this.style.borderColor='#D4AF37';this.style.color='#D4AF37'" onmouseout="this.style.borderColor='rgba(212,175,55,0.35)';this.style.color='var(--fg-muted)'">LinkedIn →</a>
+          <a href="pages/about.html" style="display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:transparent;border:1px solid #D4AF37;color:#D4AF37;border-radius:4px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s;" onmouseover="this.style.background='#D4AF37';this.style.color='#080810'" onmouseout="this.style.background='transparent';this.style.color='#D4AF37'">Full Profile ↗</a>
+          <a href="pages/portfolio.html" style="display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:transparent;border:1px solid rgba(212,175,55,0.35);color:var(--fg-muted);border-radius:4px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;" onmouseover="this.style.borderColor='#D4AF37';this.style.color='#D4AF37'" onmouseout="this.style.borderColor='rgba(212,175,55,0.35)';this.style.color='var(--fg-muted)'">Live Portfolio →</a>
+          <a href="https://www.linkedin.com/in/marco-bozem-182173295" rel="author noopener" target="_blank" style="display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:transparent;border:1px solid rgba(212,175,55,0.35);color:var(--fg-muted);border-radius:4px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;" onmouseover="this.style.borderColor='#D4AF37';this.style.color='#D4AF37'" onmouseout="this.style.borderColor='rgba(212,175,55,0.35)';this.style.color='var(--fg-muted)'">LinkedIn →</a>
         </div>
       </div>
     </div>
