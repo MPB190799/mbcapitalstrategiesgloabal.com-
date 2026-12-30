@@ -74,3 +74,14 @@ Auswertungen mit einem anderen Kontenumfang, auch von der deutschen Seite, nicht
 `fix-names.py` → `add-sources.py` (EN-Seite: über `.github/workflows/post-publish.yml`, das Ergebnis wird zurück-committet). Das ersetzt die Regeln oben NICHT,
 sondern fängt nur bekannte Fehler ab.
 
+
+## Lokale Vorschau ohne Werbung und Analytics (seit 30.12.2026)
+
+Lokale Kopien (127.0.0.1, localhost, file://) laden sonst den AdSense-Code und zählen als Seitenaufrufe im Konto
+(29.12.2026: 277 von 325 Aufrufen, alle aus lokalen Vorschauen, 0 € Einnahmen). Deshalb bei jeder lokalen Vorschau,
+jedem Screenshot und jedem Browser-Test die Werbe- und Analytics-Hosts sperren:
+
+- Playwright: `await context.route(/(googlesyndication|googletagmanager|google-analytics|doubleclick|googleadservices)\./, r => r.abort());`
+- Chromium/Chrome: `--host-resolver-rules="MAP pagead2.googlesyndication.com 0.0.0.0, MAP www.googletagmanager.com 0.0.0.0, MAP *.google-analytics.com 0.0.0.0"`
+
+Die Flotte zählt in Cockpit und Auswertungen ohnehin nur die echte Domain (Filter `DOMAIN_NAME=@mbcapitalstrategies`).
