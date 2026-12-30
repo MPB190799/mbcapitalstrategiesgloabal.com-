@@ -1,0 +1,392 @@
+{
+ "asset": "aisc-all-in-sustaining-cost-explained.html",
+ "created_at": "2026-12-30T09:11:34Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "AISC in Mining Explained: All-In Sustaining Cost\n\n Mining\n\nAISC in Mining: All-In Sustaining Cost Explained\n\nPublished: December 30, 2026 · By Marco Bozem · Not financial advice.",
+   "value": "30",
+   "source": "thomsonreuters.com, sec.gov, macrotrends.net",
+   "url": "https://www.thomsonreuters.com/en/press-releases/2021/november/thomson-reuters-reports-third-quarter-2021-results",
+   "urls": [
+    "https://www.thomsonreuters.com/en/press-releases/2021/november/thomson-reuters-reports-third-quarter-2021-results",
+    "https://www.sec.gov/Archives/edgar/data/756894/000119312513131918/d502385dex994.htm",
+    "https://www.macrotrends.net/1333/historical-gold-prices-100-year-chart",
+    "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf",
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "The last line is my own subtraction, for Barrick $4,243 − $1,911 = $2,332 and for Agnico Eagle $4,264 − $1,648 = $2,616.",
+   "value": "$4,243",
+   "source": "miningvisuals.com, finance.yahoo.com, ainvest.com",
+   "url": "https://www.miningvisuals.com/post/gold-production-aisc-q3-2026",
+   "urls": [
+    "https://www.miningvisuals.com/post/gold-production-aisc-q3-2026",
+    "https://finance.yahoo.com/markets/commodities/articles/barrick-mining-stocks-rise-3-185000204.html",
+    "https://www.ainvest.com/news/golds-demand-held-up-in-2026-the-price-fell-35-percent-anyway-2612",
+    "https://marketplays.com/blog/gold-mining-stocks",
+    "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "The last line is my own subtraction, for Barrick $4,243 − $1,911 = $2,332 and for Agnico Eagle $4,264 − $1,648 = $2,616.",
+   "value": "$1,911",
+   "source": "miningvisuals.com, finance.yahoo.com, barrick.com",
+   "url": "https://www.miningvisuals.com/post/gold-production-aisc-q3-2026",
+   "urls": [
+    "https://www.miningvisuals.com/post/gold-production-aisc-q3-2026",
+    "https://finance.yahoo.com/markets/commodities/articles/barrick-mining-stocks-rise-3-185000204.html",
+    "https://www.barrick.com/English/news/news-details/2026/q3-2026-results/default.aspx",
+    "https://www.ainvest.com/news/golds-demand-held-up-in-2026-the-price-fell-35-percent-anyway-2612",
+    "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "The last line is my own subtraction, for Barrick $4,243 − $1,911 = $2,332 and for Agnico Eagle $4,264 − $1,648 = $2,616.",
+   "value": "$2,332",
+   "source": "finance.yahoo.com, ainvest.com",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/barrick-mining-stocks-rise-3-185000204.html",
+   "urls": [
+    "https://finance.yahoo.com/markets/commodities/articles/barrick-mining-stocks-rise-3-185000204.html",
+    "https://www.ainvest.com/news/golds-demand-held-up-in-2026-the-price-fell-35-percent-anyway-2612"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "The last line is my own subtraction, for Barrick $4,243 − $1,911 = $2,332 and for Agnico Eagle $4,264 − $1,648 = $2,616.",
+   "value": "$4,264",
+   "source": "prnewswire.com",
+   "url": "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html",
+   "urls": [
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "The last line is my own subtraction, for Barrick $4,243 − $1,911 = $2,332 and for Agnico Eagle $4,264 − $1,648 = $2,616.",
+   "value": "$1,648",
+   "source": "bmknews.com, newsbreak.com, finance.yahoo.com",
+   "url": "https://bmknews.com/blog/gold-miners-fell-more-than-gold-agnico-newmont-fed-week",
+   "urls": [
+    "https://bmknews.com/blog/gold-miners-fell-more-than-gold-agnico-newmont-fed-week",
+    "https://www.newsbreak.com/zacks-investment-research-321723880/5000095762637-will-higher-unit-costs-weigh-on-newmont-s-margins-in-q4",
+    "https://finance.yahoo.com/markets/stocks/articles/higher-unit-costs-weigh-newmonts-153900926.html",
+    "https://money.usnews.com/investing/articles/best-gold-stocks-to-buy-now",
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "The last line is my own subtraction, for Barrick $4,243 − $1,911 = $2,332 and for Agnico Eagle $4,264 − $1,648 = $2,616.",
+   "value": "$2,616",
+   "source": "ainvest.com, farmonaut.com",
+   "url": "https://www.ainvest.com/news/newmont-agnico-barrick-cheap-4-300-gold-spot-3-521-2611/",
+   "urls": [
+    "https://www.ainvest.com/news/newmont-agnico-barrick-cheap-4-300-gold-spot-3-521-2611/",
+    "https://farmonaut.com/mining/gold-mining-profit-margin-key-yield-profits-tips"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "Per ounce, Q3 2026\n\nBarrick\n\nAgnico Eagle\n\nRealized gold price\n\n$4,243\n\n$4,264\n\nTotal cash costs\n\n$1,386\n\n$1,133\n\nAISC\n\n$1,911\n\n$1,648\n\nAISC a year earlier\n\n$1,538\n\n$1,331\n\nPrice minus AISC\n\n$2,332\n\n$2,616\n\nTwo things stand out.",
+   "value": "$4,243",
+   "source": "miningvisuals.com, finance.yahoo.com, ainvest.com",
+   "url": "https://www.miningvisuals.com/post/gold-production-aisc-q3-2026",
+   "urls": [
+    "https://www.miningvisuals.com/post/gold-production-aisc-q3-2026",
+    "https://finance.yahoo.com/markets/commodities/articles/barrick-mining-stocks-rise-3-185000204.html",
+    "https://www.ainvest.com/news/golds-demand-held-up-in-2026-the-price-fell-35-percent-anyway-2612",
+    "https://marketplays.com/blog/gold-mining-stocks",
+    "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "Per ounce, Q3 2026\n\nBarrick\n\nAgnico Eagle\n\nRealized gold price\n\n$4,243\n\n$4,264\n\nTotal cash costs\n\n$1,386\n\n$1,133\n\nAISC\n\n$1,911\n\n$1,648\n\nAISC a year earlier\n\n$1,538\n\n$1,331\n\nPrice minus AISC\n\n$2,332\n\n$2,616\n\nTwo things stand out.",
+   "value": "$4,264",
+   "source": "prnewswire.com",
+   "url": "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html",
+   "urls": [
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "Per ounce, Q3 2026\n\nBarrick\n\nAgnico Eagle\n\nRealized gold price\n\n$4,243\n\n$4,264\n\nTotal cash costs\n\n$1,386\n\n$1,133\n\nAISC\n\n$1,911\n\n$1,648\n\nAISC a year earlier\n\n$1,538\n\n$1,331\n\nPrice minus AISC\n\n$2,332\n\n$2,616\n\nTwo things stand out.",
+   "value": "$1,386",
+   "source": "s25.q4cdn.com",
+   "url": "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf",
+   "urls": [
+    "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z011",
+   "claim": "Per ounce, Q3 2026\n\nBarrick\n\nAgnico Eagle\n\nRealized gold price\n\n$4,243\n\n$4,264\n\nTotal cash costs\n\n$1,386\n\n$1,133\n\nAISC\n\n$1,911\n\n$1,648\n\nAISC a year earlier\n\n$1,538\n\n$1,331\n\nPrice minus AISC\n\n$2,332\n\n$2,616\n\nTwo things stand out.",
+   "value": "$1,133",
+   "source": "prnewswire.com",
+   "url": "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html",
+   "urls": [
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z012",
+   "claim": "Per ounce, Q3 2026\n\nBarrick\n\nAgnico Eagle\n\nRealized gold price\n\n$4,243\n\n$4,264\n\nTotal cash costs\n\n$1,386\n\n$1,133\n\nAISC\n\n$1,911\n\n$1,648\n\nAISC a year earlier\n\n$1,538\n\n$1,331\n\nPrice minus AISC\n\n$2,332\n\n$2,616\n\nTwo things stand out.",
+   "value": "$1,911",
+   "source": "miningvisuals.com, finance.yahoo.com, barrick.com",
+   "url": "https://www.miningvisuals.com/post/gold-production-aisc-q3-2026",
+   "urls": [
+    "https://www.miningvisuals.com/post/gold-production-aisc-q3-2026",
+    "https://finance.yahoo.com/markets/commodities/articles/barrick-mining-stocks-rise-3-185000204.html",
+    "https://www.barrick.com/English/news/news-details/2026/q3-2026-results/default.aspx",
+    "https://www.ainvest.com/news/golds-demand-held-up-in-2026-the-price-fell-35-percent-anyway-2612",
+    "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z013",
+   "claim": "Per ounce, Q3 2026\n\nBarrick\n\nAgnico Eagle\n\nRealized gold price\n\n$4,243\n\n$4,264\n\nTotal cash costs\n\n$1,386\n\n$1,133\n\nAISC\n\n$1,911\n\n$1,648\n\nAISC a year earlier\n\n$1,538\n\n$1,331\n\nPrice minus AISC\n\n$2,332\n\n$2,616\n\nTwo things stand out.",
+   "value": "$1,648",
+   "source": "bmknews.com, newsbreak.com, finance.yahoo.com",
+   "url": "https://bmknews.com/blog/gold-miners-fell-more-than-gold-agnico-newmont-fed-week",
+   "urls": [
+    "https://bmknews.com/blog/gold-miners-fell-more-than-gold-agnico-newmont-fed-week",
+    "https://www.newsbreak.com/zacks-investment-research-321723880/5000095762637-will-higher-unit-costs-weigh-on-newmont-s-margins-in-q4",
+    "https://finance.yahoo.com/markets/stocks/articles/higher-unit-costs-weigh-newmonts-153900926.html",
+    "https://money.usnews.com/investing/articles/best-gold-stocks-to-buy-now",
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z014",
+   "claim": "Per ounce, Q3 2026\n\nBarrick\n\nAgnico Eagle\n\nRealized gold price\n\n$4,243\n\n$4,264\n\nTotal cash costs\n\n$1,386\n\n$1,133\n\nAISC\n\n$1,911\n\n$1,648\n\nAISC a year earlier\n\n$1,538\n\n$1,331\n\nPrice minus AISC\n\n$2,332\n\n$2,616\n\nTwo things stand out.",
+   "value": "$1,538",
+   "source": "ainvest.com, s25.q4cdn.com",
+   "url": "https://www.ainvest.com/news/newmont-agnico-barrick-cheap-4-300-gold-spot-3-521-2611/",
+   "urls": [
+    "https://www.ainvest.com/news/newmont-agnico-barrick-cheap-4-300-gold-spot-3-521-2611/",
+    "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z015",
+   "claim": "Per ounce, Q3 2026\n\nBarrick\n\nAgnico Eagle\n\nRealized gold price\n\n$4,243\n\n$4,264\n\nTotal cash costs\n\n$1,386\n\n$1,133\n\nAISC\n\n$1,911\n\n$1,648\n\nAISC a year earlier\n\n$1,538\n\n$1,331\n\nPrice minus AISC\n\n$2,332\n\n$2,616\n\nTwo things stand out.",
+   "value": "$1,331",
+   "source": "prnewswire.com",
+   "url": "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html",
+   "urls": [
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z016",
+   "claim": "Per ounce, Q3 2026\n\nBarrick\n\nAgnico Eagle\n\nRealized gold price\n\n$4,243\n\n$4,264\n\nTotal cash costs\n\n$1,386\n\n$1,133\n\nAISC\n\n$1,911\n\n$1,648\n\nAISC a year earlier\n\n$1,538\n\n$1,331\n\nPrice minus AISC\n\n$2,332\n\n$2,616\n\nTwo things stand out.",
+   "value": "$2,332",
+   "source": "finance.yahoo.com, ainvest.com",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/barrick-mining-stocks-rise-3-185000204.html",
+   "urls": [
+    "https://finance.yahoo.com/markets/commodities/articles/barrick-mining-stocks-rise-3-185000204.html",
+    "https://www.ainvest.com/news/golds-demand-held-up-in-2026-the-price-fell-35-percent-anyway-2612"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z017",
+   "claim": "Per ounce, Q3 2026\n\nBarrick\n\nAgnico Eagle\n\nRealized gold price\n\n$4,243\n\n$4,264\n\nTotal cash costs\n\n$1,386\n\n$1,133\n\nAISC\n\n$1,911\n\n$1,648\n\nAISC a year earlier\n\n$1,538\n\n$1,331\n\nPrice minus AISC\n\n$2,332\n\n$2,616\n\nTwo things stand out.",
+   "value": "$2,616",
+   "source": "ainvest.com, farmonaut.com",
+   "url": "https://www.ainvest.com/news/newmont-agnico-barrick-cheap-4-300-gold-spot-3-521-2611/",
+   "urls": [
+    "https://www.ainvest.com/news/newmont-agnico-barrick-cheap-4-300-gold-spot-3-521-2611/",
+    "https://farmonaut.com/mining/gold-mining-profit-margin-key-yield-profits-tips"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z018",
+   "claim": "AISC rose by about 24% at both companies within a year.",
+   "value": "24%",
+   "source": "news.financial, newsbreak.com, finance.yahoo.com",
+   "url": "https://news.financial/comments/gold-boom-thanks-to-the-peace-dividend-a-look-at-barrick-mining-drc-gold-and-agnico-eagle",
+   "urls": [
+    "https://news.financial/comments/gold-boom-thanks-to-the-peace-dividend-a-look-at-barrick-mining-drc-gold-and-agnico-eagle",
+    "https://www.newsbreak.com/zacks-investment-research-321723880/5000095762637-will-higher-unit-costs-weigh-on-newmont-s-margins-in-q4",
+    "https://finance.yahoo.com/markets/stocks/articles/higher-unit-costs-weigh-newmonts-153900926.html",
+    "https://www.merchantgoldgroup.com/blog-posts/gold-miners-generate-record-2-800-per-ounce-margins-as-aisc-declines-5-while-prices-surge-24",
+    "https://www.miningvisuals.com/post/gold-production-aisc-q3-2026"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z019",
+   "claim": "Why the margin is not the dividend\n\nMultiply that margin by the ounces sold, 810 thousand at Barrick and 825,084 at Agnico Eagle, and compare it with the free cash flow each company reported.",
+   "value": "810",
+   "source": "s25.q4cdn.com, prnewswire.com",
+   "url": "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf",
+   "urls": [
+    "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf",
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z020",
+   "claim": "Why the margin is not the dividend\n\nMultiply that margin by the ounces sold, 810 thousand at Barrick and 825,084 at Agnico Eagle, and compare it with the free cash flow each company reported.",
+   "value": "825,084",
+   "source": "prnewswire.com",
+   "url": "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html",
+   "urls": [
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z021",
+   "claim": "At Barrick about a third of the margin arrived as attributable free cash flow of $642 million, at Agnico Eagle about two fifths, or $852 million.",
+   "value": "$642 million",
+   "source": "peralta.ai, s25.q4cdn.com",
+   "url": "https://www.peralta.ai/equity-research/ABX",
+   "urls": [
+    "https://www.peralta.ai/equity-research/ABX",
+    "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z022",
+   "claim": "At Barrick about a third of the margin arrived as attributable free cash flow of $642 million, at Agnico Eagle about two fifths, or $852 million.",
+   "value": "$852 million",
+   "source": "finviz.com, wealthion.com, finance.yahoo.com",
+   "url": "https://finviz.com/news/430258/five-gold-stocks-rebound-over-15-in-two-weeks-as-buybacks-roll-on",
+   "urls": [
+    "https://finviz.com/news/430258/five-gold-stocks-rebound-over-15-in-two-weeks-as-buybacks-roll-on",
+    "https://www.wealthion.com/learn/gold-mining-stocks-margins-shrink/",
+    "https://finance.yahoo.com/markets/commodities/articles/five-gold-stocks-rebound-over-143800795.html",
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z023",
+   "claim": "Barrick alone reported $601 million of income tax expense and $686 million of project capital for the quarter.",
+   "value": "$601 million",
+   "source": "s25.q4cdn.com",
+   "url": "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf",
+   "urls": [
+    "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z024",
+   "claim": "Barrick alone reported $601 million of income tax expense and $686 million of project capital for the quarter.",
+   "value": "$686 million",
+   "source": "s25.q4cdn.com, prnewswire.com",
+   "url": "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf",
+   "urls": [
+    "https://s25.q4cdn.com/322814910/files/doc_news/2026/11/Barrick-Reports-Third-Quarter-2026-Results.pdf",
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z025",
+   "claim": "Agnico Eagle reports $1,648 with that credit and $1,740 without it.",
+   "value": "$1,648",
+   "source": "bmknews.com, newsbreak.com, finance.yahoo.com",
+   "url": "https://bmknews.com/blog/gold-miners-fell-more-than-gold-agnico-newmont-fed-week",
+   "urls": [
+    "https://bmknews.com/blog/gold-miners-fell-more-than-gold-agnico-newmont-fed-week",
+    "https://www.newsbreak.com/zacks-investment-research-321723880/5000095762637-will-higher-unit-costs-weigh-on-newmont-s-margins-in-q4",
+    "https://finance.yahoo.com/markets/stocks/articles/higher-unit-costs-weigh-newmonts-153900926.html",
+    "https://money.usnews.com/investing/articles/best-gold-stocks-to-buy-now",
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z026",
+   "claim": "Agnico Eagle reports $1,648 with that credit and $1,740 without it.",
+   "value": "$1,740",
+   "source": "prnewswire.com",
+   "url": "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html",
+   "urls": [
+    "https://www.prnewswire.com/news-releases/agnico-eagle-reports-third-quarter-2026-results--strong-free-cash-flow-generation-driven-by-solid-operational-performance-on-track-to-achieve-2026-production-and-cost-guidance-302922624.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T09:11:34Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}
