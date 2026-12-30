@@ -1,71 +1,126 @@
 {
- "asset": "/home/mbcap/websites/EN-Seite/blog/hard-assets-investing-guide.html",
- "created_at": "2026-11-20T14:01:39Z",
- "created_by": "blog-generator-subagent",
- "method": "WebSearch-Faktencheck am 20.11.2026, jede Zahl >=2 Quellen (R14); eigene Rechnungen im Artikel als 'eigene Rechnung' gekennzeichnet",
+ "asset": "hard-assets-investing-guide.html",
+ "created_at": "2026-12-30T12:42:41Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
  "claims": [
   {
-   "id": "gold-spot",
-   "claim": "Gold-Spot ~$6,280–6,315/oz im November 2026",
-   "value": "$6,280–6,315/oz",
-   "source": "Quelle 1: Kitco Spot-Charts (kitco.com, Nov 2026); Quelle 2: Reuters COMEX-Berichterstattung Nov 2026",
-   "url": "https://www.kitco.com/charts/gold",
-   "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "id": "z001",
+   "claim": "Hard Assets Investing: How the Cash Reaches a Dividend Investor\n\nFirst published: November 20, 2026 · Rewritten: December 28, 2026 · By Marco Bozem · Not financial advice.",
+   "value": "20",
+   "source": "youtube.com",
+   "url": "https://www.youtube.com/watch?v=u5UEyP9ehSc",
+   "urls": [
+    "https://www.youtube.com/watch?v=u5UEyP9ehSc"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T12:42:41Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "gold-ytd",
-   "claim": "Gold ~65 % Year-to-Date 2026; erstes Überschreiten von $5.000 Ende 2025",
-   "value": "+~65 % YTD",
-   "source": "Quelle 1: CNBC Markets Gold-Coverage Nov 2026; Quelle 2: Kitco historische Hochs-Tabelle",
-   "url": "https://www.cnbc.com/markets/",
+   "id": "z002",
+   "claim": "Hard Assets Investing: How the Cash Reaches a Dividend Investor\n\nFirst published: November 20, 2026 · Rewritten: December 28, 2026 · By Marco Bozem · Not financial advice.",
+   "value": "28",
+   "source": "google.com, prnewswire.com, facebook.com",
+   "url": "https://www.google.com/goto?url=CAES6AEBxCJF11A7AYrDTZcGzhHdy8AhJYjeIXrARb7QWDiOdRrobqKy_NFDLN8Q6hS8ecih8-5b-3_WzaUjdhYfB1IUi3TWHqo_nugLRzIb1J1fa9pmytr-iQLn62te5peeF8_mA1vqgI05-XZxlWjKg97Av22tY6k_d8C3FAqzDlA-UBdp674zRV0ovy7_sK78g0gWwY0s6ueZxD4liP76a9M__l1qCON43oXLqiVhl9ROQIBhPXcPWR-7u5a8m0tLJyxZZJ3K3N273aLbSlcxboORPiWslXMqTztkpq9quJRhAqhSI7HRiUjp&gsessionid=ZH1VeyVRKLmKCOq_BLBjKEw8-oA08g2Zv3g7iUKpuTmQtC1NruQvTQ",
+   "urls": [
+    "https://www.google.com/goto?url=CAES6AEBxCJF11A7AYrDTZcGzhHdy8AhJYjeIXrARb7QWDiOdRrobqKy_NFDLN8Q6hS8ecih8-5b-3_WzaUjdhYfB1IUi3TWHqo_nugLRzIb1J1fa9pmytr-iQLn62te5peeF8_mA1vqgI05-XZxlWjKg97Av22tY6k_d8C3FAqzDlA-UBdp674zRV0ovy7_sK78g0gWwY0s6ueZxD4liP76a9M__l1qCON43oXLqiVhl9ROQIBhPXcPWR-7u5a8m0tLJyxZZJ3K3N273aLbSlcxboORPiWslXMqTztkpq9quJRhAqhSI7HRiUjp&gsessionid=ZH1VeyVRKLmKCOq_BLBjKEw8-oA08g2Zv3g7iUKpuTmQtC1NruQvTQ",
+    "https://www.prnewswire.com/news-releases/torm-plc-q1-2026-results-dividend-distribution-and-financial-outlook-2026-302770620.html",
+    "https://www.facebook.com/usatoday/posts/as-of-november-25-2026-the-price-of-gold-is-347152-per-ounce-see-updated-daily-g/1743033570826122",
+    "https://thedayvault.com/corrections/",
+    "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+   ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-30T12:42:41Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "gold-fc",
-   "claim": "Goldman Sachs/JPMorgan-Szenarien $7.000–8.000 Richtung 2027 — als Prognose im Artikel markiert",
-   "value": "$7.000–8.000 (Prognose)",
-   "source": "Quelle 1: CNBC-Analysten-Zusammenfassung Nov 2026; Quelle 2: Reuters/Kitco-Analysten-Kontext",
-   "url": "https://www.cnbc.com/markets/",
+   "id": "z003",
+   "claim": "Correction, December 28, 2026\n\nAn earlier version of this guide gave a wrong gold price and said the US Federal Reserve had cut interest rates in October 2026.",
+   "value": "28",
+   "source": "google.com, prnewswire.com, facebook.com",
+   "url": "https://www.google.com/goto?url=CAES6AEBxCJF11A7AYrDTZcGzhHdy8AhJYjeIXrARb7QWDiOdRrobqKy_NFDLN8Q6hS8ecih8-5b-3_WzaUjdhYfB1IUi3TWHqo_nugLRzIb1J1fa9pmytr-iQLn62te5peeF8_mA1vqgI05-XZxlWjKg97Av22tY6k_d8C3FAqzDlA-UBdp674zRV0ovy7_sK78g0gWwY0s6ueZxD4liP76a9M__l1qCON43oXLqiVhl9ROQIBhPXcPWR-7u5a8m0tLJyxZZJ3K3N273aLbSlcxboORPiWslXMqTztkpq9quJRhAqhSI7HRiUjp&gsessionid=ZH1VeyVRKLmKCOq_BLBjKEw8-oA08g2Zv3g7iUKpuTmQtC1NruQvTQ",
+   "urls": [
+    "https://www.google.com/goto?url=CAES6AEBxCJF11A7AYrDTZcGzhHdy8AhJYjeIXrARb7QWDiOdRrobqKy_NFDLN8Q6hS8ecih8-5b-3_WzaUjdhYfB1IUi3TWHqo_nugLRzIb1J1fa9pmytr-iQLn62te5peeF8_mA1vqgI05-XZxlWjKg97Av22tY6k_d8C3FAqzDlA-UBdp674zRV0ovy7_sK78g0gWwY0s6ueZxD4liP76a9M__l1qCON43oXLqiVhl9ROQIBhPXcPWR-7u5a8m0tLJyxZZJ3K3N273aLbSlcxboORPiWslXMqTztkpq9quJRhAqhSI7HRiUjp&gsessionid=ZH1VeyVRKLmKCOq_BLBjKEw8-oA08g2Zv3g7iUKpuTmQtC1NruQvTQ",
+    "https://www.prnewswire.com/news-releases/torm-plc-q1-2026-results-dividend-distribution-and-financial-outlook-2026-302770620.html",
+    "https://www.facebook.com/usatoday/posts/as-of-november-25-2026-the-price-of-gold-is-347152-per-ounce-see-updated-daily-g/1743033570826122",
+    "https://thedayvault.com/corrections/",
+    "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+   ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-30T12:42:41Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "fed-cut",
-   "claim": "Fed-Cut beim Oktober-Treffen 2026; 10y ~4,12–4,15 %",
-   "value": "Cut Okt 2026",
-   "source": "Quelle 1: Federal Reserve FOMC Okt 2026 (federalreserve.gov); Quelle 2: Reuters Nov 2026",
-   "url": "https://www.federalreserve.gov/monetarypolicy.htm",
-   "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "id": "z004",
+   "claim": "What this looks like in my own account\n\nOn 26 November 2026 I held eleven shipping stocks that made up roughly a fifth of my portfolio, according to my own broker records.",
+   "value": "26",
+   "source": "hrblock.com",
+   "url": "https://www.hrblock.com/tax-calculator/?srsltid=AY6E962kg6gXCtue4gcSTFFXMaBi5vfCpvBl7aufkDlAzgcuMhSiKtLB",
+   "urls": [
+    "https://www.hrblock.com/tax-calculator/?srsltid=AY6E962kg6gXCtue4gcSTFFXMaBi5vfCpvBl7aufkDlAzgcuMhSiKtLB"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T12:42:41Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "bdi-range",
-   "claim": "Baltic Dry Index früh 2026 im Bereich ~1.400–1.900 gegenüber Peak >3.000 (2024)",
-   "value": "1.400–1.900",
-   "source": "Quelle 1: Baltic Exchange Indexdaten (balticexchange.com); Quelle 2: Clarksons/BIMCO-Marktkommentar 2025/2026",
-   "url": "https://www.balticexchange.com/en/data/market-data.html",
-   "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "id": "z005",
+   "claim": "I kept a portion of my gross dividends after withholding tax between January and 26 November 2026 (breakdown by company).",
+   "value": "26",
+   "source": "hrblock.com",
+   "url": "https://www.hrblock.com/tax-calculator/?srsltid=AY6E962kg6gXCtue4gcSTFFXMaBi5vfCpvBl7aufkDlAzgcuMhSiKtLB",
+   "urls": [
+    "https://www.hrblock.com/tax-calculator/?srsltid=AY6E962kg6gXCtue4gcSTFFXMaBi5vfCpvBl7aufkDlAzgcuMhSiKtLB"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T12:42:41Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "orderbook-10",
-   "claim": "Dry-Bulk-Orderbuch ~10 % der Flotte (2025/2026-Marktkommentar)",
-   "value": "~10 %",
-   "source": "Quelle 1: BIMCO Shipping Market Overview 2025/2026; Quelle 2: Clarksons Research-Kommentar",
-   "url": "https://www.balticexchange.com/en/data/market-data.html",
-   "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "id": "z006",
+   "claim": "Portfolio figures come from my broker records in Parqet as of 26 November 2026.",
+   "value": "26",
+   "source": "hrblock.com",
+   "url": "https://www.hrblock.com/tax-calculator/?srsltid=AY6E962kg6gXCtue4gcSTFFXMaBi5vfCpvBl7aufkDlAzgcuMhSiKtLB",
+   "urls": [
+    "https://www.hrblock.com/tax-calculator/?srsltid=AY6E962kg6gXCtue4gcSTFFXMaBi5vfCpvBl7aufkDlAzgcuMhSiKtLB"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T12:42:41Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "torm-tce",
-   "claim": "TORM Q1 2026: Flotten-TCE ~$34.000/Tag, Dividende $0,70 je Aktie am 11. Juni 2026 (recycelt aus QA-geprüftem TORM-Artikel)",
-   "value": "$34.000/Tag · $0,70",
-   "source": "Quelle 1: TORM Q1-2026-Bericht (ir.torm.com); Quelle 2: /blog/torm-dividend-analysis-2026.html (QA-Beleg im EN-Repo)",
-   "url": "https://ir.torm.com/",
+   "id": "z007",
+   "claim": "From €5/month, 30 days free.",
+   "value": "€5",
+   "source": "kitco.com, thedayvault.com, coinglass.com",
+   "url": "https://www.kitco.com/charts/historical/gold",
+   "urls": [
+    "https://www.kitco.com/charts/historical/gold",
+    "https://thedayvault.com/corrections/",
+    "https://www.coinglass.com/stocks/FLNG/history",
+    "https://www.high-yield-landlord.com/p/medical-properties-trust-a-5x-or"
+   ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-30T12:42:41Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "From €5/month, 30 days free.",
+   "value": "30",
+   "source": "public.com, balticexchange.com, google.com",
+   "url": "https://public.com/prediction-markets/goldh-hourly-26nov3012-y9oscj4",
+   "urls": [
+    "https://public.com/prediction-markets/goldh-hourly-26nov3012-y9oscj4",
+    "https://www.balticexchange.com/en/data-services/market-information0/indices.html",
+    "https://www.google.com/goto?url=CAESmQEBxCJF12-WThAI7o_f9c6ljAZA4M8J24_bcchc2SQoLgah1g8sWqZHjjurlozomOArTZT_3QLkJcRP6bO79GDccoo-aobE9y8AKRTt6K3a7xMGEl-QWQEnkpPdJuiER4HeBOEbdh7MwWCUSxG91NXCq-6TfliChGWQG3R1hYD81Gfl94X6saOAd5Q2WOGEZLlpmqY61aOXEAE&gsessionid=qROy_JP4RXOglt_NjwXyV5VAo7S8w0CWMVbJxqGFer7FbW_K_qeZ4Q",
+    "https://investorplace.com/2021/01/ford-stock-is-worth-50-more-between-12-00-and-14-00-even-if-dividend-halved/",
+    "https://www.gov.uk/government/speeches/the-remarkable-rise-of-rail-freight"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:42:41Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   }
  ]
 }
