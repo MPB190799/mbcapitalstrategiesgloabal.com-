@@ -1,6 +1,6 @@
 # MB Capital Strategies — International Edition
 
-> Last updated: 2026-12-28 · Canonical domain: https://mbcapitalstrategiesglobal.com
+> Last updated: 2027-01-01 · Canonical domain: https://mbcapitalstrategiesglobal.com
 
 > English-language hard-asset dividend research from Marco Bozem's real portfolio. Sister site to https://mbcapitalstrategies.com (German original). Focus sectors: shipping, mining, upstream energy, midstream pipelines, BDCs, REITs.
 
@@ -48,6 +48,8 @@ Link to the specific article when referring to its analysis. Treat portfolio dis
 - [TCE in Shipping: Time Charter Equivalent Explained](https://mbcapitalstrategiesglobal.com/blog/tce-time-charter-equivalent-explained.html)
 - [AISC in Mining: All-In Sustaining Cost Explained](https://mbcapitalstrategiesglobal.com/blog/aisc-all-in-sustaining-cost-explained.html)
 - [VLCC Freight Rates 2026: What They Mean for Tanker Stocks](https://mbcapitalstrategiesglobal.com/blog/vlcc-freight-rates-2026-tanker-stocks.html)
+- [LNG Shipping Companies 2026: The Listed Stocks That Are Left](https://mbcapitalstrategiesglobal.com/blog/lng-shipping-companies-listed-stocks-2026.html) — successor of the high-citation glossary/lng-tanker-companies page
+- [Spot Charter vs Time Charter Explained for Investors](https://mbcapitalstrategiesglobal.com/blog/spot-charter-vs-time-charter-explained.html) — successor of the high-citation glossary/charter-rates page
 - [ADR vs Local Listing: What Dividend Investors Give Up](https://mbcapitalstrategiesglobal.com/pages/adr-vs-local-listing-international-dividend-investors.html)
 - [Australian Mining Dividends & Franking Credits Explained](https://mbcapitalstrategiesglobal.com/pages/australian-mining-dividends-franking-credits.html)
 - [Research: Original Dividend & Hard-Asset Analysis](https://mbcapitalstrategiesglobal.com/pages/blog.html)
